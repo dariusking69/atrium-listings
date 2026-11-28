@@ -65,7 +65,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 27,
+      "count": 26,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -127,21 +127,21 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -371,7 +371,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 27,
+      "count": 26,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -433,21 +433,21 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -772,7 +772,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 27,
+      "count": 26,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -889,11 +889,11 @@
   "cities": [
     {
       "name": "Richmond",
-      "count": 104
+      "count": 103
     },
     {
       "name": "Orlando",
-      "count": 99
+      "count": 98
     },
     {
       "name": "Winter Garden",
@@ -1101,7 +1101,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 27,
+      "count": 26,
       "cities": [
         "Orlando"
       ]
@@ -1149,17 +1149,17 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 16,
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 15,
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 15,
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -1366,8 +1366,8 @@
       ]
     }
   ],
-  "mfTotal": 550,
-  "total": 805,
+  "mfTotal": 548,
+  "total": 803,
   "groups": [
     {
       "key": "inicio",
