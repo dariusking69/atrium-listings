@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 261,
+      "count": 263,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -101,7 +101,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -292,7 +292,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 143,
+      "count": 145,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -407,7 +407,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -715,7 +715,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 261,
+      "count": 263,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -802,7 +802,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 19,
+      "count": 18,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -920,16 +920,16 @@
       "count": 31
     },
     {
+      "name": "Gainesville",
+      "count": 30
+    },
+    {
       "name": "Deltona",
       "count": 30
     },
     {
       "name": "Kissimmee",
       "count": 29
-    },
-    {
-      "name": "Gainesville",
-      "count": 28
     },
     {
       "name": "Peachtree Corners",
@@ -949,7 +949,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Ocoee",
@@ -1051,7 +1051,7 @@
     },
     {
       "name": "PG4",
-      "count": 6
+      "count": 8
     },
     {
       "name": "PG5",
@@ -1129,7 +1129,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 19,
+      "count": 18,
       "cities": [
         "Winter Springs"
       ]
@@ -1366,8 +1366,8 @@
       ]
     }
   ],
-  "mfTotal": 548,
-  "total": 803,
+  "mfTotal": 547,
+  "total": 804,
   "groups": [
     {
       "key": "inicio",
