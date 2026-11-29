@@ -65,7 +65,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 26,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -371,7 +371,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 26,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -772,7 +772,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 26,
+      "count": 25,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -893,7 +893,7 @@
     },
     {
       "name": "Orlando",
-      "count": 98
+      "count": 97
     },
     {
       "name": "Winter Garden",
@@ -1101,7 +1101,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 26,
+      "count": 25,
       "cities": [
         "Orlando"
       ]
@@ -1366,8 +1366,8 @@
       ]
     }
   ],
-  "mfTotal": 547,
-  "total": 804,
+  "mfTotal": 546,
+  "total": 803,
   "groups": [
     {
       "key": "inicio",
