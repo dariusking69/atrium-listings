@@ -83,7 +83,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 23,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -101,7 +101,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 18,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -146,7 +146,7 @@
     },
     {
       "name": "The Julian",
-      "count": 14,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -389,7 +389,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 23,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -407,7 +407,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 18,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -452,7 +452,7 @@
     },
     {
       "name": "The Julian",
-      "count": 14,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -782,7 +782,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 23,
+      "count": 22,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -802,7 +802,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 18,
+      "count": 19,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -893,7 +893,7 @@
     },
     {
       "name": "Orlando",
-      "count": 97
+      "count": 95
     },
     {
       "name": "Winter Garden",
@@ -949,7 +949,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Ocoee",
@@ -1115,7 +1115,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 23,
+      "count": 22,
       "cities": [
         "Orlando"
       ]
@@ -1129,7 +1129,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 18,
+      "count": 19,
       "cities": [
         "Winter Springs"
       ]
@@ -1164,7 +1164,7 @@
     },
     {
       "name": "The Julian",
-      "count": 14,
+      "count": 13,
       "cities": [
         "Orlando"
       ]
@@ -1366,8 +1366,8 @@
       ]
     }
   ],
-  "mfTotal": 546,
-  "total": 803,
+  "mfTotal": 545,
+  "total": 802,
   "groups": [
     {
       "key": "inicio",
