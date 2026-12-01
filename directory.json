@@ -2,9 +2,9 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 261,
+      "count": 258,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 473-2511",
+      "phone": "(434) 443-6987",
       "cities": [
         "Altamonte Springs",
         "Belleview",
@@ -47,7 +47,7 @@
     },
     {
       "name": "The Hub",
-      "count": 74,
+      "count": 73,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -56,20 +56,11 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 43,
+      "count": 44,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
         "Antioch"
-      ]
-    },
-    {
-      "name": "Barber Park",
-      "count": 24,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -82,12 +73,12 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
+      "name": "Barber Park",
+      "count": 23,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
-        "Winter Springs"
+        "Orlando"
       ]
     },
     {
@@ -100,8 +91,17 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Aston Square",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
@@ -119,20 +119,11 @@
     },
     {
       "name": "Renaissance at Strawberry Creek",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "Ocoee Village",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
-      "phone": "(689) 407-7964",
-      "cities": [
-        "Ocoee"
       ]
     },
     {
@@ -142,6 +133,15 @@
       "phone": "(804) 409-4983",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Ocoee Village",
+      "count": 13,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
+      "phone": "(689) 407-7964",
+      "cities": [
+        "Ocoee"
       ]
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 10,
+      "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -244,6 +244,15 @@
       ]
     },
     {
+      "name": "Southampton Apartments",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
+      "phone": "(703) 420-3619",
+      "cities": [
+        "Triangle"
+      ]
+    },
+    {
       "name": "Mission Club",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
@@ -278,21 +287,12 @@
       "cities": [
         "Charlottesville"
       ]
-    },
-    {
-      "name": "Southampton Apartments",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
-      "phone": "(703) 420-3619",
-      "cities": [
-        "Triangle"
-      ]
     }
   ],
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 143,
+      "count": 139,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 473-2511",
       "cities": [
@@ -335,7 +335,7 @@
     },
     {
       "name": "The Hub",
-      "count": 74,
+      "count": 73,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -353,7 +353,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 43,
+      "count": 44,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -370,15 +370,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 24,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 24,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -388,12 +379,12 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
+      "name": "Barber Park Apartments",
+      "count": 23,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
-        "Winter Springs"
+        "Orlando"
       ]
     },
     {
@@ -406,8 +397,17 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
@@ -425,20 +425,11 @@
     },
     {
       "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "Ocoee Village",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
-      "phone": "(689) 407-7964",
-      "cities": [
-        "Ocoee"
       ]
     },
     {
@@ -448,6 +439,15 @@
       "phone": "(804) 409-4983",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Ocoee Village",
+      "count": 13,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
+      "phone": "(689) 407-7964",
+      "cities": [
+        "Ocoee"
       ]
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 10,
+      "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -493,6 +493,15 @@
       "phone": "(352) 301-4477",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "The Jeffersonian",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(434) 443-6987",
+      "cities": [
+        "Charlottesville"
       ]
     },
     {
@@ -532,15 +541,6 @@
       ]
     },
     {
-      "name": "The Jeffersonian",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(434) 443-6987",
-      "cities": [
-        "Charlottesville"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -556,6 +556,15 @@
       "phone": "(813) 355-9968",
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Southampton Apartments",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
+      "phone": "(703) 420-3619",
+      "cities": [
+        "Triangle"
       ]
     },
     {
@@ -694,15 +703,6 @@
       ]
     },
     {
-      "name": "Southampton Apartments",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
-      "phone": "(703) 420-3619",
-      "cities": [
-        "Triangle"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -715,7 +715,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 261,
+      "count": 258,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -772,22 +772,12 @@
     },
     {
       "name": "Barber Park",
-      "count": 24,
+      "count": 23,
       "communities": [
         "Barber Park Apartments"
       ],
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 20,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -801,8 +791,18 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Aston Square",
-      "count": 20,
+      "count": 19,
       "communities": [
         "Aston Square Apartments"
       ],
@@ -822,7 +822,7 @@
     },
     {
       "name": "Renaissance at Strawberry Creek",
-      "count": 16,
+      "count": 15,
       "communities": [
         "Renaissance at Strawberry Creek Apartments"
       ],
@@ -856,7 +856,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 10,
+      "count": 9,
       "communities": [
         "Timber Pointe Apartments"
       ],
@@ -889,11 +889,11 @@
   "cities": [
     {
       "name": "Richmond",
-      "count": 107
+      "count": 105
     },
     {
       "name": "Orlando",
-      "count": 92
+      "count": 91
     },
     {
       "name": "Winter Garden",
@@ -901,26 +901,22 @@
     },
     {
       "name": "Lake Mary",
-      "count": 72
+      "count": 71
+    },
+    {
+      "name": "Antioch",
+      "count": 44
     },
     {
       "name": "Winter Park",
       "count": 43
     },
     {
-      "name": "Antioch",
-      "count": 43
-    },
-    {
       "name": "Nashville",
-      "count": 41
+      "count": 39
     },
     {
       "name": "Tampa",
-      "count": 31
-    },
-    {
-      "name": "Gainesville",
       "count": 30
     },
     {
@@ -928,20 +924,24 @@
       "count": 30
     },
     {
+      "name": "Gainesville",
+      "count": 29
+    },
+    {
       "name": "Kissimmee",
-      "count": 27
-    },
-    {
-      "name": "Peachtree Corners",
-      "count": 25
-    },
-    {
-      "name": "Jacksonville",
-      "count": 24
+      "count": 26
     },
     {
       "name": "Sandston",
       "count": 24
+    },
+    {
+      "name": "Peachtree Corners",
+      "count": 24
+    },
+    {
+      "name": "Jacksonville",
+      "count": 23
     },
     {
       "name": "Casselberry",
@@ -949,26 +949,26 @@
     },
     {
       "name": "Winter Springs",
-      "count": 20
+      "count": 19
     },
     {
       "name": "Ocoee",
-      "count": 15
-    },
-    {
-      "name": "Macon",
-      "count": 10
+      "count": 13
     },
     {
       "name": "Lakeland",
       "count": 9
     },
     {
-      "name": "Davenport",
-      "count": 6
+      "name": "Macon",
+      "count": 9
     },
     {
       "name": "Charlottesville",
+      "count": 7
+    },
+    {
+      "name": "Davenport",
       "count": 6
     },
     {
@@ -982,6 +982,10 @@
     {
       "name": "DeLand",
       "count": 4
+    },
+    {
+      "name": "Triangle",
+      "count": 3
     },
     {
       "name": "Titusville",
@@ -1020,10 +1024,6 @@
       "count": 1
     },
     {
-      "name": "Triangle",
-      "count": 1
-    },
-    {
       "name": "Wesley Chapel",
       "count": 1
     },
@@ -1043,7 +1043,7 @@
     },
     {
       "name": "PG2",
-      "count": 9
+      "count": 8
     },
     {
       "name": "PG3",
@@ -1051,11 +1051,11 @@
     },
     {
       "name": "PG4",
-      "count": 8
+      "count": 7
     },
     {
       "name": "PG5",
-      "count": 15
+      "count": 14
     },
     {
       "name": "PG7",
@@ -1080,7 +1080,7 @@
     },
     {
       "name": "The Hub",
-      "count": 74,
+      "count": 73,
       "cities": [
         "Richmond"
       ]
@@ -1100,13 +1100,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 24,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 24,
       "cities": [
@@ -1114,10 +1107,10 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 20,
+      "name": "Barber Park Apartments",
+      "count": 23,
       "cities": [
-        "Winter Springs"
+        "Orlando"
       ]
     },
     {
@@ -1128,8 +1121,15 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
-      "count": 20,
+      "count": 19,
       "cities": [
         "Kissimmee"
       ]
@@ -1143,16 +1143,9 @@
     },
     {
       "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 16,
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "name": "Ocoee Village",
       "count": 15,
       "cities": [
-        "Ocoee"
+        "Jacksonville"
       ]
     },
     {
@@ -1160,6 +1153,13 @@
       "count": 15,
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Ocoee Village",
+      "count": 13,
+      "cities": [
+        "Ocoee"
       ]
     },
     {
@@ -1178,7 +1178,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 10,
+      "count": 9,
       "cities": [
         "Macon"
       ]
@@ -1195,6 +1195,13 @@
       "count": 7,
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "The Jeffersonian",
+      "count": 5,
+      "cities": [
+        "Charlottesville"
       ]
     },
     {
@@ -1226,13 +1233,6 @@
       ]
     },
     {
-      "name": "The Jeffersonian",
-      "count": 4,
-      "cities": [
-        "Charlottesville"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 4,
       "cities": [
@@ -1244,6 +1244,13 @@
       "count": 4,
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Southampton Apartments",
+      "count": 3,
+      "cities": [
+        "Triangle"
       ]
     },
     {
@@ -1352,13 +1359,6 @@
       ]
     },
     {
-      "name": "Southampton Apartments",
-      "count": 1,
-      "cities": [
-        "Triangle"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "cities": [
@@ -1366,8 +1366,8 @@
       ]
     }
   ],
-  "mfTotal": 545,
-  "total": 797,
+  "mfTotal": 540,
+  "total": 786,
   "groups": [
     {
       "key": "inicio",
