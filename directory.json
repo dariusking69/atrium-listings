@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 258,
+      "count": 255,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(434) 443-6987",
       "cities": [
@@ -74,7 +74,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 23,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -145,17 +145,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
-      "count": 12,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -163,12 +154,12 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
+      "name": "The Julian",
+      "count": 12,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
-        "Tampa"
+        "Orlando"
       ]
     },
     {
@@ -190,12 +181,30 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Coliseum Lofts",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -214,15 +223,6 @@
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "Champions Village",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -271,15 +271,6 @@
       ]
     },
     {
-      "name": "Raven Place",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7af9437b-43c1-4c68-9f14-e8d155c1da27/large.png",
-      "phone": "(804) 977-2457",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Six Hundred West Main",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/08452386-1292-4c79-b616-940555606fce/large.png",
@@ -287,12 +278,21 @@
       "cities": [
         "Charlottesville"
       ]
+    },
+    {
+      "name": "Raven Place",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7af9437b-43c1-4c68-9f14-e8d155c1da27/large.png",
+      "phone": "(804) 977-2457",
+      "cities": [
+        "Richmond"
+      ]
     }
   ],
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 139,
+      "count": 136,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 473-2511",
       "cities": [
@@ -380,7 +380,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 23,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -451,21 +451,21 @@
       ]
     },
     {
+      "name": "Cranes Landing Apartments",
+      "count": 13,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
+      "cities": [
+        "Winter Park"
+      ]
+    },
+    {
       "name": "The Julian",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing Apartments",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -484,6 +484,15 @@
       "phone": "(804) 977-1161",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -523,15 +532,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Valencia Isle",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
@@ -565,15 +565,6 @@
       "phone": "(703) 420-3619",
       "cities": [
         "Triangle"
-      ]
-    },
-    {
-      "name": "Westshore Flats I",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 285-4812",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -631,15 +622,6 @@
       ]
     },
     {
-      "name": "Raven Place",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7af9437b-43c1-4c68-9f14-e8d155c1da27/large.png",
-      "phone": "(804) 977-2457",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Six Hundred West Main",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/08452386-1292-4c79-b616-940555606fce/large.png",
@@ -694,6 +676,24 @@
       ]
     },
     {
+      "name": "Westshore Flats I",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 285-4812",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
+      "name": "Raven Place",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7af9437b-43c1-4c68-9f14-e8d155c1da27/large.png",
+      "phone": "(804) 977-2457",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Beach Flats",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -715,7 +715,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 258,
+      "count": 255,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -772,7 +772,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 23,
+      "count": 22,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -832,26 +832,12 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 12,
+      "count": 13,
       "communities": [
         "Cranes Landing Apartments"
       ],
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Inicio Tampa",
-      "count": 10,
-      "communities": [
-        "Beach Flats",
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Flats I",
-        "Westshore Marina Flats"
-      ],
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -876,6 +862,20 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "communities": [
+        "Beach Flats",
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Flats I",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Mission Club",
       "count": 3,
       "communities": [
@@ -889,54 +889,50 @@
   "cities": [
     {
       "name": "Richmond",
-      "count": 105
-    },
-    {
-      "name": "Orlando",
-      "count": 91
+      "count": 104
     },
     {
       "name": "Winter Garden",
       "count": 90
     },
     {
+      "name": "Orlando",
+      "count": 89
+    },
+    {
       "name": "Lake Mary",
-      "count": 71
+      "count": 70
+    },
+    {
+      "name": "Winter Park",
+      "count": 44
     },
     {
       "name": "Antioch",
       "count": 44
     },
     {
-      "name": "Winter Park",
-      "count": 43
-    },
-    {
       "name": "Nashville",
       "count": 39
-    },
-    {
-      "name": "Tampa",
-      "count": 30
     },
     {
       "name": "Deltona",
       "count": 30
     },
     {
+      "name": "Kissimmee",
+      "count": 29
+    },
+    {
       "name": "Gainesville",
       "count": 29
     },
     {
-      "name": "Kissimmee",
-      "count": 26
+      "name": "Tampa",
+      "count": 27
     },
     {
       "name": "Sandston",
-      "count": 24
-    },
-    {
-      "name": "Peachtree Corners",
       "count": 24
     },
     {
@@ -944,8 +940,12 @@
       "count": 23
     },
     {
+      "name": "Peachtree Corners",
+      "count": 23
+    },
+    {
       "name": "Casselberry",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Winter Springs",
@@ -989,7 +989,7 @@
     },
     {
       "name": "Titusville",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Oxford",
@@ -1063,7 +1063,7 @@
     },
     {
       "name": "PG8",
-      "count": 4
+      "count": 3
     },
     {
       "name": "PG9",
@@ -1108,7 +1108,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 23,
+      "count": 22,
       "cities": [
         "Orlando"
       ]
@@ -1163,17 +1163,17 @@
       ]
     },
     {
+      "name": "Cranes Landing Apartments",
+      "count": 13,
+      "cities": [
+        "Winter Park"
+      ]
+    },
+    {
       "name": "The Julian",
       "count": 12,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing Apartments",
-      "count": 12,
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -1188,6 +1188,13 @@
       "count": 7,
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 7,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1219,13 +1226,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 4,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Valencia Isle",
       "count": 4,
       "cities": [
@@ -1251,13 +1251,6 @@
       "count": 3,
       "cities": [
         "Triangle"
-      ]
-    },
-    {
-      "name": "Westshore Flats I",
-      "count": 3,
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -1303,13 +1296,6 @@
       ]
     },
     {
-      "name": "Raven Place",
-      "count": 2,
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Six Hundred West Main",
       "count": 2,
       "cities": [
@@ -1352,6 +1338,20 @@
       ]
     },
     {
+      "name": "Westshore Flats I",
+      "count": 1,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
+      "name": "Raven Place",
+      "count": 1,
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Beach Flats",
       "count": 1,
       "cities": [
@@ -1367,7 +1367,7 @@
     }
   ],
   "mfTotal": 540,
-  "total": 786,
+  "total": 782,
   "groups": [
     {
       "key": "inicio",
@@ -1382,7 +1382,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 10
+      "listings": 8
     }
   ]
 }
