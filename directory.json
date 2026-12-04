@@ -64,7 +64,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 24,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -73,7 +73,7 @@
     },
     {
       "name": "Gerwyn Manor",
-      "count": 24,
+      "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
       "phone": "(804) 626-5885",
       "cities": [
@@ -82,7 +82,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 21,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -91,7 +91,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 19,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -109,7 +109,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -162,15 +162,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Timber Pointe",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
@@ -186,6 +177,15 @@
       "phone": "(352) 559-3304",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 24,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -378,7 +378,7 @@
     },
     {
       "name": "Gerwyn Manor",
-      "count": 24,
+      "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
       "phone": "(804) 626-5885",
       "cities": [
@@ -387,7 +387,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 21,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -396,7 +396,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 19,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -414,7 +414,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -467,21 +467,21 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Timber Pointe Apartments",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
         "Macon"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -760,7 +760,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 24,
+      "count": 25,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -770,7 +770,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 21,
+      "count": 20,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -780,7 +780,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 19,
+      "count": 20,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -800,7 +800,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 17,
+      "count": 16,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -900,39 +900,39 @@
     },
     {
       "name": "Nashville",
-      "count": 39
+      "count": 40
+    },
+    {
+      "name": "Peachtree Corners",
+      "count": 35
     },
     {
       "name": "Deltona",
       "count": 30
     },
     {
-      "name": "Kissimmee",
+      "name": "Gainesville",
       "count": 29
     },
     {
-      "name": "Gainesville",
-      "count": 29
+      "name": "Kissimmee",
+      "count": 28
     },
     {
       "name": "Tampa",
       "count": 27
     },
     {
-      "name": "Sandston",
+      "name": "Casselberry",
       "count": 24
     },
     {
-      "name": "Casselberry",
+      "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Peachtree Corners",
-      "count": 22
-    },
-    {
       "name": "Winter Springs",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Jacksonville",
@@ -1084,28 +1084,28 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 24,
+      "count": 25,
       "cities": [
         "Orlando"
       ]
     },
     {
       "name": "Gerwyn Manor",
-      "count": 24,
+      "count": 23,
       "cities": [
         "Sandston"
       ]
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 21,
+      "count": 20,
       "cities": [
         "Orlando"
       ]
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 19,
+      "count": 20,
       "cities": [
         "Casselberry"
       ]
@@ -1119,7 +1119,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 17,
+      "count": 16,
       "cities": [
         "Winter Springs"
       ]
@@ -1160,17 +1160,17 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 9,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Timber Pointe Apartments",
       "count": 9,
       "cities": [
         "Macon"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 8,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1342,8 +1342,8 @@
       ]
     }
   ],
-  "mfTotal": 538,
-  "total": 771,
+  "mfTotal": 536,
+  "total": 783,
   "groups": [
     {
       "key": "inicio",
