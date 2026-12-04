@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 248,
+      "count": 243,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -64,7 +64,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 25,
+      "count": 26,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -82,7 +82,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 20,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -109,7 +109,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 16,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -135,15 +135,6 @@
       ]
     },
     {
-      "name": "Ocoee Village",
-      "count": 13,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
-      "phone": "(689) 407-7964",
-      "cities": [
-        "Ocoee"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -153,12 +144,39 @@
       ]
     },
     {
+      "name": "Ocoee Village",
+      "count": 12,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
+      "phone": "(689) 407-7964",
+      "cities": [
+        "Ocoee"
+      ]
+    },
+    {
+      "name": "Alexander Park",
+      "count": 11,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
       "name": "Renaissance at Strawberry Creek",
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 285-4812",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -195,15 +213,6 @@
       "phone": "(804) 977-1161",
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Inicio Tampa",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 285-4812",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -291,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 129,
+      "count": 124,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -369,7 +378,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 25,
+      "count": 26,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -387,7 +396,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 20,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -414,7 +423,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 16,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -440,8 +449,17 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 12,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ocoee Village",
-      "count": 13,
+      "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
@@ -449,12 +467,12 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
+      "name": "Alexander Park",
+      "count": 11,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
       "cities": [
-        "Orlando"
+        "Kissimmee"
       ]
     },
     {
@@ -575,6 +593,15 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -617,15 +644,6 @@
       "phone": "(434) 231-4999",
       "cities": [
         "Charlottesville"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -692,6 +710,15 @@
       ]
     },
     {
+      "name": "Westshore Marina Flats",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -704,7 +731,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 248,
+      "count": 243,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -760,7 +787,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 25,
+      "count": 26,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -770,7 +797,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 20,
+      "count": 22,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -800,7 +827,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 16,
+      "count": 17,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -829,6 +856,20 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 9,
+      "communities": [
+        "Beach Flats",
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Flats I",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Timber Pointe",
       "count": 9,
       "communities": [
@@ -850,19 +891,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 7,
-      "communities": [
-        "Beach Flats",
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Flats I"
-      ],
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Mission Club",
       "count": 4,
       "communities": [
@@ -880,11 +908,11 @@
     },
     {
       "name": "Orlando",
-      "count": 92
+      "count": 95
     },
     {
       "name": "Winter Garden",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Lake Mary",
@@ -899,28 +927,28 @@
       "count": 43
     },
     {
+      "name": "Kissimmee",
+      "count": 39
+    },
+    {
       "name": "Nashville",
-      "count": 40
+      "count": 39
     },
     {
       "name": "Peachtree Corners",
-      "count": 35
+      "count": 34
+    },
+    {
+      "name": "Gainesville",
+      "count": 30
     },
     {
       "name": "Deltona",
       "count": 30
     },
     {
-      "name": "Gainesville",
-      "count": 29
-    },
-    {
-      "name": "Kissimmee",
-      "count": 28
-    },
-    {
       "name": "Tampa",
-      "count": 27
+      "count": 24
     },
     {
       "name": "Casselberry",
@@ -932,7 +960,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Jacksonville",
@@ -940,7 +968,7 @@
     },
     {
       "name": "Ocoee",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Lakeland",
@@ -1022,7 +1050,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 43
+      "count": 42
     },
     {
       "name": "PG2",
@@ -1034,7 +1062,7 @@
     },
     {
       "name": "PG4",
-      "count": 7
+      "count": 8
     },
     {
       "name": "PG5",
@@ -1084,7 +1112,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 25,
+      "count": 26,
       "cities": [
         "Orlando"
       ]
@@ -1098,7 +1126,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 20,
+      "count": 22,
       "cities": [
         "Orlando"
       ]
@@ -1119,7 +1147,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 16,
+      "count": 17,
       "cities": [
         "Winter Springs"
       ]
@@ -1139,17 +1167,17 @@
       ]
     },
     {
-      "name": "Ocoee Village",
-      "count": 13,
-      "cities": [
-        "Ocoee"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 12,
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Ocoee Village",
+      "count": 12,
+      "cities": [
+        "Ocoee"
       ]
     },
     {
@@ -1244,6 +1272,13 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 3,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "cities": [
@@ -1276,13 +1311,6 @@
       "count": 2,
       "cities": [
         "Charlottesville"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 2,
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -1335,6 +1363,13 @@
       ]
     },
     {
+      "name": "Westshore Marina Flats",
+      "count": 1,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "cities": [
@@ -1342,8 +1377,8 @@
       ]
     }
   ],
-  "mfTotal": 536,
-  "total": 783,
+  "mfTotal": 541,
+  "total": 792,
   "groups": [
     {
       "key": "inicio",
@@ -1358,7 +1393,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 7
+      "listings": 9
     }
   ]
 }
