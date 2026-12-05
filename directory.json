@@ -55,7 +55,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 43,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -64,9 +64,18 @@
     },
     {
       "name": "Barber Park",
-      "count": 26,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 23,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -81,21 +90,21 @@
       ]
     },
     {
-      "name": "Baldwin Park",
-      "count": 22,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Lake Irene",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -105,15 +114,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -153,8 +153,17 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Alexander Park",
-      "count": 11,
+      "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
       "phone": "(863) 880-1638",
       "cities": [
@@ -168,15 +177,6 @@
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 285-4812",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -225,15 +225,6 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -258,6 +249,15 @@
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 43,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -378,9 +378,18 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 26,
+      "count": 25,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 23,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -395,21 +404,21 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 22,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Reserve at Lake Irene",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -419,15 +428,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -468,7 +468,7 @@
     },
     {
       "name": "Alexander Park",
-      "count": 11,
+      "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
       "phone": "(863) 880-1638",
       "cities": [
@@ -539,15 +539,6 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -581,6 +572,15 @@
       "phone": "(813) 355-9968",
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -626,6 +626,15 @@
       "phone": "(407) 258-1332",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Westshore Marina Flats",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -710,15 +719,6 @@
       ]
     },
     {
-      "name": "Westshore Marina Flats",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -787,7 +787,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 26,
+      "count": 25,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -797,7 +797,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 22,
+      "count": 23,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -807,12 +807,22 @@
     },
     {
       "name": "Lake Irene",
-      "count": 20,
+      "count": 19,
       "communities": [
         "Reserve at Lake Irene"
       ],
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 18,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -826,16 +836,6 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Cranes Landing",
       "count": 15,
       "communities": [
@@ -846,18 +846,8 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 10,
-      "communities": [
-        "Renaissance at Strawberry Creek Apartments"
-      ],
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Inicio Tampa",
-      "count": 9,
+      "count": 10,
       "communities": [
         "Beach Flats",
         "Case Residences",
@@ -867,6 +857,16 @@
       ],
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 10,
+      "communities": [
+        "Renaissance at Strawberry Creek Apartments"
+      ],
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -892,7 +892,7 @@
     },
     {
       "name": "Mission Club",
-      "count": 4,
+      "count": 3,
       "communities": [
         "Mission Club Apartments"
       ],
@@ -924,19 +924,19 @@
     },
     {
       "name": "Antioch",
-      "count": 43
-    },
-    {
-      "name": "Kissimmee",
-      "count": 39
+      "count": 41
     },
     {
       "name": "Nashville",
       "count": 39
     },
     {
+      "name": "Kissimmee",
+      "count": 38
+    },
+    {
       "name": "Peachtree Corners",
-      "count": 34
+      "count": 32
     },
     {
       "name": "Gainesville",
@@ -948,11 +948,11 @@
     },
     {
       "name": "Tampa",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Casselberry",
-      "count": 24
+      "count": 23
     },
     {
       "name": "Sandston",
@@ -960,7 +960,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Jacksonville",
@@ -1112,7 +1112,14 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 26,
+      "count": 25,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 23,
       "cities": [
         "Orlando"
       ]
@@ -1125,17 +1132,17 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 22,
+      "name": "Reserve at Lake Irene",
+      "count": 19,
       "cities": [
-        "Orlando"
+        "Casselberry"
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 20,
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
       "cities": [
-        "Casselberry"
+        "Winter Springs"
       ]
     },
     {
@@ -1143,13 +1150,6 @@
       "count": 18,
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -1168,7 +1168,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "cities": [
         "Orlando"
       ]
@@ -1230,13 +1230,6 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 4,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "cities": [
@@ -1262,6 +1255,13 @@
       "count": 4,
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 3,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1297,6 +1297,13 @@
       "count": 3,
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Westshore Marina Flats",
+      "count": 2,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1363,13 +1370,6 @@
       ]
     },
     {
-      "name": "Westshore Marina Flats",
-      "count": 1,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "cities": [
@@ -1377,8 +1377,8 @@
       ]
     }
   ],
-  "mfTotal": 541,
-  "total": 792,
+  "mfTotal": 542,
+  "total": 788,
   "groups": [
     {
       "key": "inicio",
@@ -1393,7 +1393,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 9
+      "listings": 10
     }
   ]
 }
