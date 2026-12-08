@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 244,
+      "count": 246,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -18,6 +18,7 @@
         "Jacksonville",
         "Kissimmee",
         "Lake Mary",
+        "Lake Wales",
         "Lakeland",
         "Melbourne",
         "Ocala",
@@ -90,6 +91,15 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Lake Irene",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
@@ -99,30 +109,21 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -136,7 +137,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -162,21 +163,21 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
-      "count": 10,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -207,6 +208,15 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Coliseum Lofts",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
@@ -216,21 +226,21 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Sutton Fields",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
+      ]
+    },
+    {
+      "name": "Champions Chase",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
       ]
     },
     {
@@ -249,15 +259,6 @@
       "phone": "(689) 219-7477",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Champions Chase",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
       ]
     },
     {
@@ -300,7 +301,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 125,
+      "count": 127,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -315,6 +316,7 @@
         "Jacksonville",
         "Kissimmee",
         "Lake Mary",
+        "Lake Wales",
         "Lakeland",
         "Melbourne",
         "Ocala",
@@ -404,6 +406,15 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Reserve at Lake Irene",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
@@ -413,30 +424,21 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -450,7 +452,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -477,11 +479,20 @@
     },
     {
       "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 10,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -512,15 +523,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Camelot Apartments",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
@@ -548,6 +550,15 @@
       ]
     },
     {
+      "name": "Champions Chase",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -566,37 +577,10 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Janie B Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 355-9968",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
-      "name": "Case Residences",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 591-4130",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
       "cities": [
         "Tampa"
       ]
@@ -647,12 +631,30 @@
       ]
     },
     {
+      "name": "Case Residences",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 591-4130",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Six Hundred West Main",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/08452386-1292-4c79-b616-940555606fce/large.png",
       "phone": "(434) 231-4999",
       "cities": [
         "Charlottesville"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -731,7 +733,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 244,
+      "count": 246,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -758,6 +760,7 @@
         "Jacksonville",
         "Kissimmee",
         "Lake Mary",
+        "Lake Wales",
         "Lakeland",
         "Melbourne",
         "Ocala",
@@ -806,18 +809,8 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 18,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
-      "count": 17,
+      "count": 18,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -826,13 +819,13 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 16,
+      "name": "Lake Irene",
+      "count": 18,
       "communities": [
-        "Mission Club Apartments"
+        "Reserve at Lake Irene"
       ],
       "cities": [
-        "Orlando"
+        "Casselberry"
       ]
     },
     {
@@ -846,6 +839,16 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 15,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 12,
       "communities": [
@@ -856,22 +859,8 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 10,
-      "communities": [
-        "Beach Flats",
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Flats I",
-        "Westshore Marina Flats"
-      ],
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
-      "count": 10,
+      "count": 11,
       "communities": [
         "Renaissance at Strawberry Creek Apartments"
       ],
@@ -899,12 +888,26 @@
       "cities": [
         "Gainesville"
       ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "communities": [
+        "Beach Flats",
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Flats I",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
+      ]
     }
   ],
   "cities": [
     {
       "name": "Orlando",
-      "count": 105
+      "count": 106
     },
     {
       "name": "Richmond",
@@ -916,7 +919,7 @@
     },
     {
       "name": "Lake Mary",
-      "count": 70
+      "count": 69
     },
     {
       "name": "Winter Park",
@@ -928,15 +931,15 @@
     },
     {
       "name": "Nashville",
-      "count": 37
+      "count": 36
+    },
+    {
+      "name": "Kissimmee",
+      "count": 33
     },
     {
       "name": "Gainesville",
       "count": 31
-    },
-    {
-      "name": "Kissimmee",
-      "count": 30
     },
     {
       "name": "Deltona",
@@ -948,7 +951,7 @@
     },
     {
       "name": "Tampa",
-      "count": 25
+      "count": 23
     },
     {
       "name": "Sandston",
@@ -960,11 +963,11 @@
     },
     {
       "name": "Winter Springs",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Jacksonville",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Ocoee",
@@ -983,11 +986,11 @@
       "count": 7
     },
     {
-      "name": "St. Cloud",
-      "count": 5
+      "name": "Davenport",
+      "count": 7
     },
     {
-      "name": "Davenport",
+      "name": "St. Cloud",
       "count": 5
     },
     {
@@ -1013,6 +1016,10 @@
     {
       "name": "Belleview",
       "count": 2
+    },
+    {
+      "name": "Lake Wales",
+      "count": 1
     },
     {
       "name": "Daytona Beach",
@@ -1054,11 +1061,11 @@
     },
     {
       "name": "PG2",
-      "count": 7
+      "count": 6
     },
     {
       "name": "PG3",
-      "count": 8
+      "count": 9
     },
     {
       "name": "PG4",
@@ -1078,7 +1085,7 @@
     },
     {
       "name": "PG9",
-      "count": 10
+      "count": 11
     }
   ],
   "mfProperties": [
@@ -1132,6 +1139,13 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Reserve at Lake Irene",
       "count": 18,
       "cities": [
@@ -1139,24 +1153,17 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 16,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
       "count": 16,
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 15,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1168,7 +1175,7 @@
     },
     {
       "name": "The Julian",
-      "count": 12,
+      "count": 13,
       "cities": [
         "Orlando"
       ]
@@ -1189,9 +1196,16 @@
     },
     {
       "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 10,
+      "count": 11,
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 10,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1206,13 +1220,6 @@
       "count": 7,
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Champions Village",
-      "count": 7,
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -1237,6 +1244,13 @@
       ]
     },
     {
+      "name": "Champions Chase",
+      "count": 5,
+      "cities": [
+        "Davenport"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 4,
       "cities": [
@@ -1251,29 +1265,8 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 4,
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Janie B Apartments",
       "count": 4,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
-      "name": "Case Residences",
-      "count": 3,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 3,
       "cities": [
         "Tampa"
       ]
@@ -1314,10 +1307,24 @@
       ]
     },
     {
+      "name": "Case Residences",
+      "count": 2,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Six Hundred West Main",
       "count": 2,
       "cities": [
         "Charlottesville"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 2,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1377,8 +1384,8 @@
       ]
     }
   ],
-  "mfTotal": 543,
-  "total": 784,
+  "mfTotal": 547,
+  "total": 789,
   "groups": [
     {
       "key": "inicio",
@@ -1393,7 +1400,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 10
+      "listings": 8
     }
   ]
 }
