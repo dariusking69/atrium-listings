@@ -43,9 +43,9 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Winter Garden, FL](https://listings.meetatrium.com/browse/fl/winter-garden.html): 89 rentals
 - [Lake Mary, FL](https://listings.meetatrium.com/browse/fl/lake-mary.html): 70 rentals
 - [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 44 rentals
-- [Kissimmee, FL](https://listings.meetatrium.com/browse/fl/kissimmee.html): 31 rentals
+- [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 31 rentals
 - [Deltona, FL](https://listings.meetatrium.com/browse/fl/deltona.html): 30 rentals
-- [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 30 rentals
+- [Kissimmee, FL](https://listings.meetatrium.com/browse/fl/kissimmee.html): 30 rentals
 - [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 25 rentals
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 22 rentals
 - [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 17 rentals

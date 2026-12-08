@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 243,
+      "count": 244,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -135,15 +135,6 @@
       ]
     },
     {
-      "name": "Aston Square",
-      "count": 13,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -159,6 +150,15 @@
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Aston Square",
+      "count": 12,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 124,
+      "count": 125,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -449,15 +449,6 @@
       ]
     },
     {
-      "name": "Aston Square Apartments",
-      "count": 13,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -473,6 +464,15 @@
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Aston Square Apartments",
+      "count": 12,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -731,7 +731,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 243,
+      "count": 244,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -847,7 +847,7 @@
     },
     {
       "name": "Aston Square",
-      "count": 13,
+      "count": 12,
       "communities": [
         "Aston Square Apartments"
       ],
@@ -931,11 +931,11 @@
       "count": 37
     },
     {
-      "name": "Kissimmee",
+      "name": "Gainesville",
       "count": 31
     },
     {
-      "name": "Gainesville",
+      "name": "Kissimmee",
       "count": 30
     },
     {
@@ -1062,7 +1062,7 @@
     },
     {
       "name": "PG4",
-      "count": 8
+      "count": 9
     },
     {
       "name": "PG5",
@@ -1167,13 +1167,6 @@
       ]
     },
     {
-      "name": "Aston Square Apartments",
-      "count": 13,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 12,
       "cities": [
@@ -1185,6 +1178,13 @@
       "count": 12,
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Aston Square Apartments",
+      "count": 12,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1377,7 +1377,7 @@
       ]
     }
   ],
-  "mfTotal": 544,
+  "mfTotal": 543,
   "total": 784,
   "groups": [
     {
