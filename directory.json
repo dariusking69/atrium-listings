@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 246,
+      "count": 247,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -64,12 +64,12 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Aston Square",
       "count": 23,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
       "cities": [
-        "Orlando"
+        "Kissimmee"
       ]
     },
     {
@@ -91,6 +91,24 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 22,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -100,12 +118,12 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
+      "name": "Mission Club",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
-        "Casselberry"
+        "Orlando"
       ]
     },
     {
@@ -115,15 +133,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -137,7 +146,7 @@
     },
     {
       "name": "The Julian",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -154,15 +163,6 @@
       ]
     },
     {
-      "name": "Aston Square",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
       "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
@@ -176,15 +176,6 @@
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
       "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
-      "name": "Alexander Park",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
-      "phone": "(863) 880-1638",
       "cities": [
         "Kissimmee"
       ]
@@ -223,6 +214,15 @@
       "phone": "(804) 977-1161",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Alexander Park",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -301,7 +301,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 127,
+      "count": 128,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -379,12 +379,12 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Aston Square Apartments",
       "count": 23,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
       "cities": [
-        "Orlando"
+        "Kissimmee"
       ]
     },
     {
@@ -406,6 +406,24 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 22,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -415,12 +433,12 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
+      "name": "Mission Club Apartments",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
-        "Casselberry"
+        "Orlando"
       ]
     },
     {
@@ -430,15 +448,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -452,7 +461,7 @@
     },
     {
       "name": "The Julian",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -469,15 +478,6 @@
       ]
     },
     {
-      "name": "Aston Square Apartments",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek Apartments",
       "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
@@ -491,15 +491,6 @@
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
       "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
-      "name": "Alexander Park",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
-      "phone": "(863) 880-1638",
       "cities": [
         "Kissimmee"
       ]
@@ -529,6 +520,15 @@
       "phone": "(352) 301-4477",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Alexander Park",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -733,7 +733,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 246,
+      "count": 247,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -789,13 +789,13 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Aston Square",
       "count": 23,
       "communities": [
-        "Avenues of Baldwin Park"
+        "Aston Square Apartments"
       ],
       "cities": [
-        "Orlando"
+        "Kissimmee"
       ]
     },
     {
@@ -809,6 +809,26 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 22,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 19,
+      "communities": [
+        "Reserve at Lake Irene"
+      ],
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 18,
       "communities": [
@@ -819,13 +839,13 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 18,
+      "name": "Mission Club",
+      "count": 16,
       "communities": [
-        "Reserve at Lake Irene"
+        "Mission Club Apartments"
       ],
       "cities": [
-        "Casselberry"
+        "Orlando"
       ]
     },
     {
@@ -836,26 +856,6 @@
       ],
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 15,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Aston Square",
-      "count": 12,
-      "communities": [
-        "Aston Square Apartments"
-      ],
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -907,7 +907,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 106
+      "count": 107
     },
     {
       "name": "Richmond",
@@ -930,12 +930,12 @@
       "count": 41
     },
     {
-      "name": "Nashville",
-      "count": 36
+      "name": "Kissimmee",
+      "count": 40
     },
     {
-      "name": "Kissimmee",
-      "count": 33
+      "name": "Nashville",
+      "count": 37
     },
     {
       "name": "Gainesville",
@@ -947,7 +947,7 @@
     },
     {
       "name": "Peachtree Corners",
-      "count": 29
+      "count": 28
     },
     {
       "name": "Tampa",
@@ -994,16 +994,16 @@
       "count": 5
     },
     {
+      "name": "Sanford",
+      "count": 5
+    },
+    {
       "name": "Triangle",
       "count": 4
     },
     {
-      "name": "Sanford",
-      "count": 4
-    },
-    {
       "name": "DeLand",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Oxford",
@@ -1061,7 +1061,7 @@
     },
     {
       "name": "PG2",
-      "count": 6
+      "count": 8
     },
     {
       "name": "PG3",
@@ -1118,10 +1118,10 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Aston Square Apartments",
       "count": 23,
       "cities": [
-        "Orlando"
+        "Kissimmee"
       ]
     },
     {
@@ -1139,6 +1139,20 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 22,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 19,
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 18,
       "cities": [
@@ -1146,10 +1160,10 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 18,
+      "name": "Mission Club Apartments",
+      "count": 16,
       "cities": [
-        "Casselberry"
+        "Orlando"
       ]
     },
     {
@@ -1157,13 +1171,6 @@
       "count": 16,
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 15,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1175,7 +1182,7 @@
     },
     {
       "name": "The Julian",
-      "count": 13,
+      "count": 14,
       "cities": [
         "Orlando"
       ]
@@ -1185,13 +1192,6 @@
       "count": 12,
       "cities": [
         "Ocoee"
-      ]
-    },
-    {
-      "name": "Aston Square Apartments",
-      "count": 12,
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -1384,8 +1384,8 @@
       ]
     }
   ],
-  "mfTotal": 547,
-  "total": 789,
+  "mfTotal": 560,
+  "total": 799,
   "groups": [
     {
       "key": "inicio",
