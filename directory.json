@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 245,
+      "count": 243,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -64,15 +64,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 23,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -82,8 +73,17 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Barber Park",
       "count": 22,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -110,7 +110,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -235,15 +235,6 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 5,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -259,6 +250,15 @@
       "phone": "(689) 219-7477",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Champions Chase",
+      "count": 4,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
       ]
     },
     {
@@ -301,7 +301,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 126,
+      "count": 125,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -379,15 +379,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 23,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -397,8 +388,17 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Barber Park Apartments",
       "count": 22,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -425,7 +425,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -550,15 +550,6 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 5,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -577,12 +568,12 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
+      "name": "Champions Chase",
       "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 355-9968",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
       "cities": [
-        "Tampa"
+        "Davenport"
       ]
     },
     {
@@ -601,6 +592,15 @@
       "phone": "(352) 327-9223",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Janie B Apartments",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(813) 355-9968",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -733,7 +733,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 245,
+      "count": 243,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -790,7 +790,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 23,
+      "count": 22,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -800,7 +800,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 22,
+      "count": 20,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -830,7 +830,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 19,
+      "count": 18,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -907,7 +907,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 106
+      "count": 104
     },
     {
       "name": "Richmond",
@@ -930,11 +930,11 @@
       "count": 41
     },
     {
-      "name": "Nashville",
-      "count": 37
+      "name": "Kissimmee",
+      "count": 36
     },
     {
-      "name": "Kissimmee",
+      "name": "Nashville",
       "count": 36
     },
     {
@@ -950,16 +950,16 @@
       "count": 28
     },
     {
-      "name": "Tampa",
-      "count": 23
-    },
-    {
       "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Casselberry",
+      "name": "Tampa",
       "count": 22
+    },
+    {
+      "name": "Casselberry",
+      "count": 21
     },
     {
       "name": "Winter Springs",
@@ -974,12 +974,12 @@
       "count": 12
     },
     {
-      "name": "Lakeland",
+      "name": "Macon",
       "count": 9
     },
     {
-      "name": "Macon",
-      "count": 9
+      "name": "Lakeland",
+      "count": 8
     },
     {
       "name": "Charlottesville",
@@ -987,7 +987,7 @@
     },
     {
       "name": "Davenport",
-      "count": 7
+      "count": 6
     },
     {
       "name": "St. Cloud",
@@ -1003,7 +1003,7 @@
     },
     {
       "name": "DeLand",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Oxford",
@@ -1057,7 +1057,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 42
+      "count": 43
     },
     {
       "name": "PG2",
@@ -1073,11 +1073,11 @@
     },
     {
       "name": "PG5",
-      "count": 15
+      "count": 14
     },
     {
       "name": "PG7",
-      "count": 12
+      "count": 11
     },
     {
       "name": "PG8",
@@ -1085,7 +1085,7 @@
     },
     {
       "name": "PG9",
-      "count": 11
+      "count": 10
     }
   ],
   "mfProperties": [
@@ -1118,13 +1118,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 23,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 23,
       "cities": [
@@ -1132,8 +1125,15 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Barber Park Apartments",
       "count": 22,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 20,
       "cities": [
         "Orlando"
       ]
@@ -1154,7 +1154,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 19,
+      "count": 18,
       "cities": [
         "Casselberry"
       ]
@@ -1244,13 +1244,6 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 5,
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Southampton Apartments",
       "count": 4,
       "cities": [
@@ -1265,10 +1258,10 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
+      "name": "Champions Chase",
       "count": 4,
       "cities": [
-        "Tampa"
+        "Davenport"
       ]
     },
     {
@@ -1283,6 +1276,13 @@
       "count": 3,
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Janie B Apartments",
+      "count": 3,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1384,8 +1384,8 @@
       ]
     }
   ],
-  "mfTotal": 557,
-  "total": 794,
+  "mfTotal": 551,
+  "total": 786,
   "groups": [
     {
       "key": "inicio",
