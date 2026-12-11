@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 243,
+      "count": 240,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -47,7 +47,7 @@
     },
     {
       "name": "The Hub",
-      "count": 73,
+      "count": 72,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -56,11 +56,20 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 40,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
         "Antioch"
+      ]
+    },
+    {
+      "name": "Barber Park",
+      "count": 24,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -73,30 +82,12 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 22,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Baldwin Park",
-      "count": 20,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Aston Square",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -106,6 +97,15 @@
       "phone": "(689) 300-4121",
       "cities": [
         "Winter Springs"
+      ]
+    },
+    {
+      "name": "Aston Square",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -163,17 +163,17 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 11,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
+      "name": "Inicio Tampa",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
       "cities": [
-        "Jacksonville"
+        "Tampa"
       ]
     },
     {
       "name": "Champions Village",
-      "count": 10,
+      "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
       "phone": "(321) 395-8432",
       "cities": [
@@ -199,17 +199,17 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 8,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
+      "name": "Renaissance at Strawberry Creek",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
       "cities": [
-        "Tampa"
+        "Jacksonville"
       ]
     },
     {
       "name": "Coliseum Lofts",
-      "count": 7,
+      "count": 6,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
       "cities": [
@@ -301,7 +301,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 125,
+      "count": 123,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -311,7 +311,6 @@
         "Davenport",
         "Daytona Beach",
         "DeLand",
-        "Deltona",
         "Gainesville",
         "Jacksonville",
         "Kissimmee",
@@ -344,7 +343,7 @@
     },
     {
       "name": "The Hub",
-      "count": 73,
+      "count": 72,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -362,7 +361,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 40,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -379,6 +378,15 @@
       ]
     },
     {
+      "name": "Barber Park Apartments",
+      "count": 24,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Gerwyn Manor",
       "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -388,30 +396,12 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 22,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Avenues of Baldwin Park",
-      "count": 20,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Aston Square Apartments",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -421,6 +411,15 @@
       "phone": "(689) 300-4121",
       "cities": [
         "Winter Springs"
+      ]
+    },
+    {
+      "name": "Aston Square Apartments",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -478,17 +477,8 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 11,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Champions Village",
-      "count": 10,
+      "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
       "phone": "(321) 395-8432",
       "cities": [
@@ -505,12 +495,12 @@
       ]
     },
     {
-      "name": "Coliseum Lofts",
+      "name": "Renaissance at Strawberry Creek Apartments",
       "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
-      "phone": "(804) 977-1161",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
       "cities": [
-        "Richmond"
+        "Jacksonville"
       ]
     },
     {
@@ -520,6 +510,15 @@
       "phone": "(352) 301-4477",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Coliseum Lofts",
+      "count": 6,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
+      "phone": "(804) 977-1161",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -577,6 +576,15 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -601,15 +609,6 @@
       "phone": "(813) 355-9968",
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "The Hammocks by Butler",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 258-1332",
-      "cities": [
-        "Gainesville"
       ]
     },
     {
@@ -649,19 +648,19 @@
       ]
     },
     {
-      "name": "The William at Westshore",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks at Camelot",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
       "phone": "(352) 559-3304",
+      "cities": [
+        "Gainesville"
+      ]
+    },
+    {
+      "name": "The Hammocks by Butler",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(407) 585-2721",
       "cities": [
         "Gainesville"
       ]
@@ -733,7 +732,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 243,
+      "count": 240,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -790,7 +789,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 22,
+      "count": 24,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -800,22 +799,12 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 20,
+      "count": 21,
       "communities": [
         "Avenues of Baldwin Park"
       ],
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Aston Square",
-      "count": 19,
-      "communities": [
-        "Aston Square Apartments"
-      ],
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -826,6 +815,16 @@
       ],
       "cities": [
         "Winter Springs"
+      ]
+    },
+    {
+      "name": "Aston Square",
+      "count": 19,
+      "communities": [
+        "Aston Square Apartments"
+      ],
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -859,13 +858,17 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 11,
+      "name": "Inicio Tampa",
+      "count": 9,
       "communities": [
-        "Renaissance at Strawberry Creek Apartments"
+        "Beach Flats",
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Flats I",
+        "Westshore Marina Flats"
       ],
       "cities": [
-        "Jacksonville"
+        "Tampa"
       ]
     },
     {
@@ -890,28 +893,24 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 8,
+      "name": "Renaissance at Strawberry Creek",
+      "count": 7,
       "communities": [
-        "Beach Flats",
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Flats I",
-        "Westshore Marina Flats"
+        "Renaissance at Strawberry Creek Apartments"
       ],
       "cities": [
-        "Tampa"
+        "Jacksonville"
       ]
     }
   ],
   "cities": [
     {
       "name": "Orlando",
-      "count": 104
+      "count": 107
     },
     {
       "name": "Richmond",
-      "count": 104
+      "count": 102
     },
     {
       "name": "Winter Garden",
@@ -923,39 +922,39 @@
     },
     {
       "name": "Winter Park",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Antioch",
-      "count": 41
+      "count": 40
     },
     {
       "name": "Kissimmee",
-      "count": 36
+      "count": 35
     },
     {
       "name": "Nashville",
-      "count": 36
-    },
-    {
-      "name": "Gainesville",
-      "count": 31
+      "count": 33
     },
     {
       "name": "Deltona",
-      "count": 30
+      "count": 29
+    },
+    {
+      "name": "Gainesville",
+      "count": 29
     },
     {
       "name": "Peachtree Corners",
-      "count": 28
+      "count": 27
+    },
+    {
+      "name": "Tampa",
+      "count": 23
     },
     {
       "name": "Sandston",
       "count": 23
-    },
-    {
-      "name": "Tampa",
-      "count": 22
     },
     {
       "name": "Casselberry",
@@ -967,7 +966,7 @@
     },
     {
       "name": "Jacksonville",
-      "count": 16
+      "count": 12
     },
     {
       "name": "Ocoee",
@@ -978,11 +977,11 @@
       "count": 9
     },
     {
-      "name": "Lakeland",
-      "count": 8
+      "name": "Charlottesville",
+      "count": 7
     },
     {
-      "name": "Charlottesville",
+      "name": "Lakeland",
       "count": 7
     },
     {
@@ -1057,11 +1056,11 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 43
+      "count": 44
     },
     {
       "name": "PG2",
-      "count": 7
+      "count": 6
     },
     {
       "name": "PG3",
@@ -1069,7 +1068,7 @@
     },
     {
       "name": "PG4",
-      "count": 9
+      "count": 8
     },
     {
       "name": "PG5",
@@ -1085,7 +1084,7 @@
     },
     {
       "name": "PG9",
-      "count": 10
+      "count": 9
     }
   ],
   "mfProperties": [
@@ -1098,7 +1097,7 @@
     },
     {
       "name": "The Hub",
-      "count": 73,
+      "count": 72,
       "cities": [
         "Richmond"
       ]
@@ -1118,6 +1117,13 @@
       ]
     },
     {
+      "name": "Barber Park Apartments",
+      "count": 24,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Gerwyn Manor",
       "count": 23,
       "cities": [
@@ -1125,24 +1131,10 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 22,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Avenues of Baldwin Park",
-      "count": 20,
+      "count": 21,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Aston Square Apartments",
-      "count": 19,
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -1150,6 +1142,13 @@
       "count": 19,
       "cities": [
         "Winter Springs"
+      ]
+    },
+    {
+      "name": "Aston Square Apartments",
+      "count": 19,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1195,15 +1194,8 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 11,
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Champions Village",
-      "count": 10,
+      "count": 9,
       "cities": [
         "Kissimmee"
       ]
@@ -1216,10 +1208,10 @@
       ]
     },
     {
-      "name": "Coliseum Lofts",
+      "name": "Renaissance at Strawberry Creek Apartments",
       "count": 7,
       "cities": [
-        "Richmond"
+        "Jacksonville"
       ]
     },
     {
@@ -1227,6 +1219,13 @@
       "count": 7,
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Coliseum Lofts",
+      "count": 6,
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -1265,6 +1264,13 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 3,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "cities": [
@@ -1283,13 +1289,6 @@
       "count": 3,
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "The Hammocks by Butler",
-      "count": 3,
-      "cities": [
-        "Gainesville"
       ]
     },
     {
@@ -1321,14 +1320,14 @@
       ]
     },
     {
-      "name": "The William at Westshore",
+      "name": "The Hammocks at Camelot",
       "count": 2,
       "cities": [
-        "Tampa"
+        "Gainesville"
       ]
     },
     {
-      "name": "The Hammocks at Camelot",
+      "name": "The Hammocks by Butler",
       "count": 2,
       "cities": [
         "Gainesville"
@@ -1384,8 +1383,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 786,
+  "mfTotal": 547,
+  "total": 775,
   "groups": [
     {
       "key": "inicio",
@@ -1400,7 +1399,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 8
+      "listings": 9
     }
   ]
 }
