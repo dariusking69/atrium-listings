@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 240,
+      "count": 242,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -56,7 +56,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 40,
+      "count": 38,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -65,7 +65,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 25,
+      "count": 24,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -79,15 +79,6 @@
       "phone": "(804) 626-5885",
       "cities": [
         "Sandston"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -109,8 +100,17 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Lake Irene",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -118,17 +118,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
-      "count": 16,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -154,12 +145,30 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ocoee Village",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Oasis at San Marco",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
+      "phone": "(904) 527-2336",
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -217,6 +226,15 @@
       ]
     },
     {
+      "name": "Champions Chase",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -253,15 +271,6 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Mirabella Apartments",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7e7744ef-3324-47db-8d93-72b4debf1662/large.png",
@@ -287,21 +296,12 @@
       "cities": [
         "Richmond"
       ]
-    },
-    {
-      "name": "Oasis at San Marco",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
-      "phone": "(904) 527-2336",
-      "cities": [
-        "Jacksonville"
-      ]
     }
   ],
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 123,
+      "count": 125,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -361,7 +361,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 40,
+      "count": 38,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -379,7 +379,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 25,
+      "count": 24,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -393,15 +393,6 @@
       "phone": "(804) 626-5885",
       "cities": [
         "Sandston"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -423,8 +414,17 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Reserve at Lake Irene",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -432,17 +432,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
-      "count": 16,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -468,12 +459,30 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ocoee Village",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Oasis at San Marco",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
+      "phone": "(904) 527-2336",
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -522,6 +531,15 @@
       ]
     },
     {
+      "name": "Champions Chase",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -564,15 +582,6 @@
       "phone": "(689) 219-7477",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Champions Chase",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
       ]
     },
     {
@@ -711,15 +720,6 @@
       ]
     },
     {
-      "name": "Oasis at San Marco",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
-      "phone": "(904) 527-2336",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -732,7 +732,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 240,
+      "count": 242,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -789,19 +789,9 @@
     },
     {
       "name": "Barber Park",
-      "count": 25,
+      "count": 24,
       "communities": [
         "Barber Park Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 21,
-      "communities": [
-        "Avenues of Baldwin Park"
       ],
       "cities": [
         "Orlando"
@@ -828,8 +818,18 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 19,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Lake Irene",
-      "count": 18,
+      "count": 17,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -839,7 +839,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 16,
+      "count": 17,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -906,7 +906,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 109
+      "count": 105
     },
     {
       "name": "Richmond",
@@ -922,19 +922,19 @@
     },
     {
       "name": "Winter Park",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Antioch",
-      "count": 40
+      "count": 38
+    },
+    {
+      "name": "Peachtree Corners",
+      "count": 36
     },
     {
       "name": "Kissimmee",
       "count": 35
-    },
-    {
-      "name": "Nashville",
-      "count": 31
     },
     {
       "name": "Deltona",
@@ -945,8 +945,8 @@
       "count": 29
     },
     {
-      "name": "Peachtree Corners",
-      "count": 27
+      "name": "Nashville",
+      "count": 28
     },
     {
       "name": "Tampa",
@@ -957,16 +957,16 @@
       "count": 23
     },
     {
-      "name": "Casselberry",
+      "name": "Jacksonville",
       "count": 21
+    },
+    {
+      "name": "Casselberry",
+      "count": 20
     },
     {
       "name": "Winter Springs",
       "count": 19
-    },
-    {
-      "name": "Jacksonville",
-      "count": 12
     },
     {
       "name": "Ocoee",
@@ -977,16 +977,16 @@
       "count": 9
     },
     {
-      "name": "Charlottesville",
-      "count": 7
-    },
-    {
       "name": "Lakeland",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Davenport",
-      "count": 6
+      "count": 7
+    },
+    {
+      "name": "Charlottesville",
+      "count": 7
     },
     {
       "name": "Triangle",
@@ -1006,6 +1006,10 @@
     },
     {
       "name": "Oxford",
+      "count": 2
+    },
+    {
+      "name": "Titusville",
       "count": 2
     },
     {
@@ -1047,10 +1051,6 @@
     {
       "name": "Melbourne",
       "count": 1
-    },
-    {
-      "name": "Titusville",
-      "count": 1
     }
   ],
   "pgs": [
@@ -1080,7 +1080,7 @@
     },
     {
       "name": "PG8",
-      "count": 2
+      "count": 3
     },
     {
       "name": "PG9",
@@ -1118,7 +1118,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 25,
+      "count": 24,
       "cities": [
         "Orlando"
       ]
@@ -1128,13 +1128,6 @@
       "count": 23,
       "cities": [
         "Sandston"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 21,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1152,22 +1145,22 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 18,
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
-      "name": "The Julian",
-      "count": 16,
+      "name": "Avenues of Baldwin Park",
+      "count": 19,
       "cities": [
         "Orlando"
       ]
     },
     {
+      "name": "Reserve at Lake Irene",
+      "count": 17,
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Cranes Landing Apartments",
-      "count": 16,
+      "count": 17,
       "cities": [
         "Winter Park"
       ]
@@ -1187,10 +1180,24 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 15,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ocoee Village",
       "count": 12,
       "cities": [
         "Ocoee"
+      ]
+    },
+    {
+      "name": "Oasis at San Marco",
+      "count": 10,
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -1229,6 +1236,13 @@
       ]
     },
     {
+      "name": "Champions Chase",
+      "count": 5,
+      "cities": [
+        "Davenport"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 5,
       "cities": [
@@ -1254,13 +1268,6 @@
       "count": 4,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Champions Chase",
-      "count": 4,
-      "cities": [
-        "Davenport"
       ]
     },
     {
@@ -1369,13 +1376,6 @@
       ]
     },
     {
-      "name": "Oasis at San Marco",
-      "count": 1,
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "The Hammocks on 34th",
       "count": 1,
       "cities": [
@@ -1383,8 +1383,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 777,
+  "mfTotal": 557,
+  "total": 789,
   "groups": [
     {
       "key": "inicio",
