@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 242,
+      "count": 239,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -29,7 +29,6 @@
         "Sanford",
         "Tampa",
         "Titusville",
-        "Umatilla",
         "Wesley Chapel",
         "Wildwood",
         "Winter Garden",
@@ -47,7 +46,7 @@
     },
     {
       "name": "The Hub",
-      "count": 72,
+      "count": 71,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -56,7 +55,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 38,
+      "count": 37,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -101,7 +100,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -119,7 +118,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -136,19 +135,19 @@
       ]
     },
     {
-      "name": "Mission Club",
+      "name": "The Julian",
       "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "The Julian",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
+      "name": "Mission Club",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -167,6 +166,15 @@
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
       "phone": "(904) 527-2336",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
       ]
@@ -208,15 +216,6 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Coliseum Lofts",
       "count": 6,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
@@ -244,21 +243,21 @@
       ]
     },
     {
-      "name": "Alexander Park",
-      "count": 5,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
-      "phone": "(863) 880-1638",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Sutton Fields",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
+      ]
+    },
+    {
+      "name": "Alexander Park",
+      "count": 4,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -301,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 125,
+      "count": 122,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -325,7 +324,6 @@
         "Sanford",
         "Tampa",
         "Titusville",
-        "Umatilla",
         "Wesley Chapel",
         "Wildwood",
         "Winter Garden",
@@ -343,7 +341,7 @@
     },
     {
       "name": "The Hub",
-      "count": 72,
+      "count": 71,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -361,7 +359,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 38,
+      "count": 37,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -415,7 +413,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -433,7 +431,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -450,19 +448,19 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
+      "name": "The Julian",
       "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "The Julian",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
+      "name": "Mission Club Apartments",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -486,6 +484,15 @@
       ]
     },
     {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
       "name": "Champions Village",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
@@ -501,15 +508,6 @@
       "phone": "(478) 330-3584",
       "cities": [
         "Macon"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -549,15 +547,6 @@
       ]
     },
     {
-      "name": "Alexander Park",
-      "count": 5,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
-      "phone": "(863) 880-1638",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Jeffersonian",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -573,6 +562,15 @@
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
+      ]
+    },
+    {
+      "name": "Alexander Park",
+      "count": 4,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/99bfa549-7c3d-4b0e-9f8f-e514e5177756/large.png",
+      "phone": "(863) 880-1638",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -732,7 +730,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 242,
+      "count": 239,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -770,7 +768,6 @@
         "Sanford",
         "Tampa",
         "Titusville",
-        "Umatilla",
         "Wesley Chapel",
         "Wildwood",
         "Winter Garden",
@@ -819,7 +816,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 19,
+      "count": 18,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -839,7 +836,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 17,
+      "count": 16,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -849,12 +846,22 @@
     },
     {
       "name": "Mission Club",
-      "count": 15,
+      "count": 14,
       "communities": [
         "Mission Club Apartments"
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 10,
+      "communities": [
+        "Renaissance at Strawberry Creek Apartments"
+      ],
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -891,26 +898,16 @@
       "cities": [
         "Gainesville"
       ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 7,
-      "communities": [
-        "Renaissance at Strawberry Creek Apartments"
-      ],
-      "cities": [
-        "Jacksonville"
-      ]
     }
   ],
   "cities": [
     {
       "name": "Orlando",
-      "count": 105
+      "count": 102
     },
     {
       "name": "Richmond",
-      "count": 103
+      "count": 102
     },
     {
       "name": "Winter Garden",
@@ -922,19 +919,19 @@
     },
     {
       "name": "Winter Park",
-      "count": 46
+      "count": 45
     },
     {
       "name": "Antioch",
-      "count": 38
+      "count": 37
     },
     {
       "name": "Peachtree Corners",
-      "count": 36
+      "count": 35
     },
     {
       "name": "Kissimmee",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Deltona",
@@ -946,7 +943,11 @@
     },
     {
       "name": "Nashville",
-      "count": 28
+      "count": 27
+    },
+    {
+      "name": "Jacksonville",
+      "count": 24
     },
     {
       "name": "Tampa",
@@ -957,15 +958,11 @@
       "count": 23
     },
     {
-      "name": "Jacksonville",
-      "count": 21
+      "name": "Winter Springs",
+      "count": 19
     },
     {
       "name": "Casselberry",
-      "count": 20
-    },
-    {
-      "name": "Winter Springs",
       "count": 19
     },
     {
@@ -1045,10 +1042,6 @@
       "count": 1
     },
     {
-      "name": "Umatilla",
-      "count": 1
-    },
-    {
       "name": "Melbourne",
       "count": 1
     }
@@ -1056,7 +1049,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 45
+      "count": 43
     },
     {
       "name": "PG2",
@@ -1097,7 +1090,7 @@
     },
     {
       "name": "The Hub",
-      "count": 72,
+      "count": 71,
       "cities": [
         "Richmond"
       ]
@@ -1146,7 +1139,7 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 19,
+      "count": 18,
       "cities": [
         "Orlando"
       ]
@@ -1160,7 +1153,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 17,
+      "count": 16,
       "cities": [
         "Winter Park"
       ]
@@ -1173,15 +1166,15 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
+      "name": "The Julian",
       "count": 15,
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "The Julian",
-      "count": 15,
+      "name": "Mission Club Apartments",
+      "count": 14,
       "cities": [
         "Orlando"
       ]
@@ -1201,6 +1194,13 @@
       ]
     },
     {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 10,
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
       "name": "Champions Village",
       "count": 9,
       "cities": [
@@ -1212,13 +1212,6 @@
       "count": 9,
       "cities": [
         "Macon"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 7,
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -1383,8 +1376,8 @@
       ]
     }
   ],
-  "mfTotal": 557,
-  "total": 789,
+  "mfTotal": 556,
+  "total": 781,
   "groups": [
     {
       "key": "inicio",
