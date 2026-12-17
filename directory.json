@@ -2,9 +2,9 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 227,
+      "count": 229,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(813) 428-8643",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -22,6 +22,7 @@
         "Melbourne",
         "Ocala",
         "Orlando",
+        "Oviedo",
         "Oxford",
         "Richmond",
         "Saint Cloud",
@@ -89,8 +90,17 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
+      "name": "Baldwin Park",
       "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -125,17 +135,8 @@
       ]
     },
     {
-      "name": "Baldwin Park",
-      "count": 14,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -162,11 +163,20 @@
     },
     {
       "name": "Inicio Tampa",
-      "count": 10,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
       "phone": "(813) 531-9129",
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Timber Pointe",
+      "count": 11,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
+      "phone": "(478) 330-3584",
+      "cities": [
+        "Macon"
       ]
     },
     {
@@ -179,6 +189,15 @@
       ]
     },
     {
+      "name": "Coliseum Lofts",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
+      "phone": "(804) 977-1161",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -188,30 +207,12 @@
       ]
     },
     {
-      "name": "Timber Pointe",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
-      ]
-    },
-    {
       "name": "Camelot Properties",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
       "phone": "(352) 559-3304",
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Coliseum Lofts",
-      "count": 6,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
-      "phone": "(804) 977-1161",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -251,15 +252,6 @@
       ]
     },
     {
-      "name": "Champions Chase",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
-      ]
-    },
-    {
       "name": "Valencia Isle",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
@@ -275,6 +267,15 @@
       "phone": "(352) 327-9223",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Champions Chase",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
+      "cities": [
+        "Davenport"
       ]
     },
     {
@@ -299,9 +300,9 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 111,
+      "count": 113,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(813) 428-8643",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -317,6 +318,7 @@
         "Melbourne",
         "Ocala",
         "Orlando",
+        "Oviedo",
         "Richmond",
         "Saint Cloud",
         "Sanford",
@@ -401,8 +403,17 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
+      "name": "Avenues of Baldwin Park",
       "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -437,17 +448,8 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 14,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -473,12 +475,30 @@
       ]
     },
     {
+      "name": "Timber Pointe Apartments",
+      "count": 11,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
+      "phone": "(478) 330-3584",
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Renaissance at Strawberry Creek Apartments",
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Coliseum Lofts",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
+      "phone": "(804) 977-1161",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -491,30 +511,12 @@
       ]
     },
     {
-      "name": "Timber Pointe Apartments",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
-      ]
-    },
-    {
       "name": "Camelot Apartments",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
       "phone": "(352) 301-4477",
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Coliseum Lofts",
-      "count": 6,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
-      "phone": "(804) 977-1161",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -572,21 +574,21 @@
       ]
     },
     {
+      "name": "Westshore Marina Flats",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks by Butler",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Champions Chase",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
-      "phone": "(863) 204-1180",
-      "cities": [
-        "Davenport"
       ]
     },
     {
@@ -626,12 +628,12 @@
       ]
     },
     {
-      "name": "Westshore Marina Flats",
+      "name": "Champions Chase",
       "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
+      "phone": "(863) 204-1180",
       "cities": [
-        "Tampa"
+        "Davenport"
       ]
     },
     {
@@ -728,7 +730,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 227,
+      "count": 229,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -759,6 +761,7 @@
         "Melbourne",
         "Ocala",
         "Orlando",
+        "Oviedo",
         "Oxford",
         "Richmond",
         "Saint Cloud",
@@ -802,8 +805,18 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
+      "name": "Baldwin Park",
       "count": 18,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 17,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -832,18 +845,8 @@
       ]
     },
     {
-      "name": "Baldwin Park",
-      "count": 14,
-      "communities": [
-        "Avenues of Baldwin Park"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 14,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -853,7 +856,7 @@
     },
     {
       "name": "Inicio Tampa",
-      "count": 10,
+      "count": 11,
       "communities": [
         "Beach Flats",
         "Case Residences",
@@ -866,6 +869,16 @@
       ]
     },
     {
+      "name": "Timber Pointe",
+      "count": 11,
+      "communities": [
+        "Timber Pointe Apartments"
+      ],
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Renaissance at Strawberry Creek",
       "count": 10,
       "communities": [
@@ -873,16 +886,6 @@
       ],
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "Timber Pointe",
-      "count": 9,
-      "communities": [
-        "Timber Pointe Apartments"
-      ],
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -900,11 +903,11 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 96
+      "count": 100
     },
     {
       "name": "Richmond",
-      "count": 95
+      "count": 98
     },
     {
       "name": "Winter Garden",
@@ -920,7 +923,7 @@
     },
     {
       "name": "Winter Park",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Antioch",
@@ -928,7 +931,7 @@
     },
     {
       "name": "Peachtree Corners",
-      "count": 32
+      "count": 30
     },
     {
       "name": "Gainesville",
@@ -943,11 +946,11 @@
       "count": 26
     },
     {
-      "name": "Casselberry",
-      "count": 23
+      "name": "Tampa",
+      "count": 24
     },
     {
-      "name": "Nashville",
+      "name": "Casselberry",
       "count": 23
     },
     {
@@ -959,12 +962,12 @@
       "count": 23
     },
     {
-      "name": "Tampa",
-      "count": 22
+      "name": "Nashville",
+      "count": 21
     },
     {
       "name": "Winter Springs",
-      "count": 18
+      "count": 17
     },
     {
       "name": "Ocoee",
@@ -972,7 +975,7 @@
     },
     {
       "name": "Macon",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Lakeland",
@@ -983,16 +986,16 @@
       "count": 6
     },
     {
-      "name": "Davenport",
-      "count": 5
-    },
-    {
       "name": "Triangle",
       "count": 5
     },
     {
       "name": "St. Cloud",
       "count": 5
+    },
+    {
+      "name": "Davenport",
+      "count": 4
     },
     {
       "name": "Sanford",
@@ -1041,6 +1044,10 @@
     {
       "name": "Wesley Chapel",
       "count": 1
+    },
+    {
+      "name": "Oviedo",
+      "count": 1
     }
   ],
   "pgs": [
@@ -1054,7 +1061,7 @@
     },
     {
       "name": "PG3",
-      "count": 7
+      "count": 8
     },
     {
       "name": "PG4",
@@ -1062,7 +1069,7 @@
     },
     {
       "name": "PG5",
-      "count": 12
+      "count": 13
     },
     {
       "name": "PG7",
@@ -1128,8 +1135,15 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
+      "name": "Avenues of Baldwin Park",
       "count": 18,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 17,
       "cities": [
         "Winter Springs"
       ]
@@ -1156,15 +1170,8 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 14,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 14,
       "cities": [
         "Winter Park"
       ]
@@ -1184,10 +1191,24 @@
       ]
     },
     {
+      "name": "Timber Pointe Apartments",
+      "count": 11,
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Renaissance at Strawberry Creek Apartments",
       "count": 10,
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Coliseum Lofts",
+      "count": 9,
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -1198,24 +1219,10 @@
       ]
     },
     {
-      "name": "Timber Pointe Apartments",
-      "count": 9,
-      "cities": [
-        "Macon"
-      ]
-    },
-    {
       "name": "Camelot Apartments",
       "count": 7,
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Coliseum Lofts",
-      "count": 6,
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -1254,17 +1261,17 @@
       ]
     },
     {
+      "name": "Westshore Marina Flats",
+      "count": 3,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks by Butler",
       "count": 3,
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Champions Chase",
-      "count": 3,
-      "cities": [
-        "Davenport"
       ]
     },
     {
@@ -1296,10 +1303,10 @@
       ]
     },
     {
-      "name": "Westshore Marina Flats",
+      "name": "Champions Chase",
       "count": 2,
       "cities": [
-        "Tampa"
+        "Davenport"
       ]
     },
     {
@@ -1373,8 +1380,8 @@
       ]
     }
   ],
-  "mfTotal": 533,
-  "total": 781,
+  "mfTotal": 542,
+  "total": 788,
   "groups": [
     {
       "key": "inicio",
@@ -1389,7 +1396,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 10
+      "listings": 11
     }
   ]
 }

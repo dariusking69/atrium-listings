@@ -1,6 +1,6 @@
 # Atrium Management Company: available rentals
 
-> Every home and apartment Atrium Management Company currently has for rent: 781 rentals in Florida, Virginia, Tennessee and Georgia. Each listing has its address, monthly rent, bedrooms, bathrooms, square feet, the date it is available, photos and a link to apply online. The data is rebuilt from Atrium's property management system several times a day.
+> Every home and apartment Atrium Management Company currently has for rent: 788 rentals in Florida, Virginia, Tennessee and Georgia. Each listing has its address, monthly rent, bedrooms, bathrooms, square feet, the date it is available, photos and a link to apply online. The data is rebuilt from Atrium's property management system several times a day.
 
 The pages linked below are plain HTML and need no JavaScript. To answer a question about what is available somewhere, open that city's page: it is one small table with a row per rental, cheapest first. Each row links to the rental's own page at https://listings.meetatrium.com/homes/<id>.html, which also carries the same facts as schema.org JSON-LD (RealEstateListing).
 
@@ -38,23 +38,23 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 
 ## Florida
 
-- [Florida](https://listings.meetatrium.com/browse/fl/): 554 rentals
-- [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 96 rentals
+- [Florida](https://listings.meetatrium.com/browse/fl/): 560 rentals
+- [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 100 rentals
 - [Winter Garden, FL](https://listings.meetatrium.com/browse/fl/winter-garden.html): 90 rentals
 - [Lake Mary, FL](https://listings.meetatrium.com/browse/fl/lake-mary.html): 69 rentals
 - [St. Petersburg, FL](https://listings.meetatrium.com/browse/fl/st-petersburg.html): 44 rentals
-- [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 35 rentals
+- [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 36 rentals
 - [Deltona, FL](https://listings.meetatrium.com/browse/fl/deltona.html): 29 rentals
 - [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 29 rentals
 - [Kissimmee, FL](https://listings.meetatrium.com/browse/fl/kissimmee.html): 26 rentals
+- [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 24 rentals
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 23 rentals
 - [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 23 rentals
-- [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 22 rentals
-- [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 18 rentals
+- [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 17 rentals
 - [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 12 rentals
 - [Lakeland, FL](https://listings.meetatrium.com/browse/fl/lakeland.html): 6 rentals
-- [Davenport, FL](https://listings.meetatrium.com/browse/fl/davenport.html): 5 rentals
 - [St. Cloud, FL](https://listings.meetatrium.com/browse/fl/st-cloud.html): 5 rentals
+- [Davenport, FL](https://listings.meetatrium.com/browse/fl/davenport.html): 4 rentals
 - [Sanford, FL](https://listings.meetatrium.com/browse/fl/sanford.html): 4 rentals
 - [DeLand, FL](https://listings.meetatrium.com/browse/fl/deland.html): 3 rentals
 - [Melbourne, FL](https://listings.meetatrium.com/browse/fl/melbourne.html): 3 rentals
@@ -64,29 +64,30 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Clearwater, FL](https://listings.meetatrium.com/browse/fl/clearwater.html): 1 rental
 - [Daytona Beach, FL](https://listings.meetatrium.com/browse/fl/daytona-beach.html): 1 rental
 - [Ocala, FL](https://listings.meetatrium.com/browse/fl/ocala.html): 1 rental
+- [Oviedo, FL](https://listings.meetatrium.com/browse/fl/oviedo.html): 1 rental
 - [Saint Cloud, FL](https://listings.meetatrium.com/browse/fl/saint-cloud.html): 1 rental
 - [Wesley Chapel, FL](https://listings.meetatrium.com/browse/fl/wesley-chapel.html): 1 rental
 - [Wildwood, FL](https://listings.meetatrium.com/browse/fl/wildwood.html): 1 rental
 
 ## Virginia
 
-- [Virginia](https://listings.meetatrium.com/browse/va/): 129 rentals
-- [Richmond, VA](https://listings.meetatrium.com/browse/va/richmond.html): 95 rentals
+- [Virginia](https://listings.meetatrium.com/browse/va/): 132 rentals
+- [Richmond, VA](https://listings.meetatrium.com/browse/va/richmond.html): 98 rentals
 - [Sandston, VA](https://listings.meetatrium.com/browse/va/sandston.html): 23 rentals
 - [Charlottesville, VA](https://listings.meetatrium.com/browse/va/charlottesville.html): 6 rentals
 - [Triangle, VA](https://listings.meetatrium.com/browse/va/triangle.html): 5 rentals
 
 ## Tennessee
 
-- [Tennessee](https://listings.meetatrium.com/browse/tn/): 57 rentals
+- [Tennessee](https://listings.meetatrium.com/browse/tn/): 55 rentals
 - [Antioch, TN](https://listings.meetatrium.com/browse/tn/antioch.html): 34 rentals
-- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 23 rentals
+- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 21 rentals
 
 ## Georgia
 
 - [Georgia](https://listings.meetatrium.com/browse/ga/): 41 rentals
-- [Peachtree Corners, GA](https://listings.meetatrium.com/browse/ga/peachtree-corners.html): 32 rentals
-- [Macon, GA](https://listings.meetatrium.com/browse/ga/macon.html): 9 rentals
+- [Peachtree Corners, GA](https://listings.meetatrium.com/browse/ga/peachtree-corners.html): 30 rentals
+- [Macon, GA](https://listings.meetatrium.com/browse/ga/macon.html): 11 rentals
 
 ## Data
 
