@@ -38,11 +38,11 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 
 ## Florida
 
-- [Florida](https://listings.meetatrium.com/browse/fl/): 560 rentals
-- [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 100 rentals
+- [Florida](https://listings.meetatrium.com/browse/fl/): 559 rentals
+- [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 102 rentals
 - [Winter Garden, FL](https://listings.meetatrium.com/browse/fl/winter-garden.html): 90 rentals
 - [Lake Mary, FL](https://listings.meetatrium.com/browse/fl/lake-mary.html): 69 rentals
-- [St. Petersburg, FL](https://listings.meetatrium.com/browse/fl/st-petersburg.html): 44 rentals
+- [St. Petersburg, FL](https://listings.meetatrium.com/browse/fl/st-petersburg.html): 41 rentals
 - [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 36 rentals
 - [Deltona, FL](https://listings.meetatrium.com/browse/fl/deltona.html): 29 rentals
 - [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 29 rentals
@@ -50,7 +50,7 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 24 rentals
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 23 rentals
 - [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 23 rentals
-- [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 17 rentals
+- [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 16 rentals
 - [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 12 rentals
 - [Lakeland, FL](https://listings.meetatrium.com/browse/fl/lakeland.html): 6 rentals
 - [St. Cloud, FL](https://listings.meetatrium.com/browse/fl/st-cloud.html): 5 rentals
@@ -59,10 +59,10 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [DeLand, FL](https://listings.meetatrium.com/browse/fl/deland.html): 3 rentals
 - [Melbourne, FL](https://listings.meetatrium.com/browse/fl/melbourne.html): 3 rentals
 - [Belleview, FL](https://listings.meetatrium.com/browse/fl/belleview.html): 2 rentals
+- [Daytona Beach, FL](https://listings.meetatrium.com/browse/fl/daytona-beach.html): 2 rentals
 - [Oxford, FL](https://listings.meetatrium.com/browse/fl/oxford.html): 2 rentals
 - [Titusville, FL](https://listings.meetatrium.com/browse/fl/titusville.html): 2 rentals
 - [Clearwater, FL](https://listings.meetatrium.com/browse/fl/clearwater.html): 1 rental
-- [Daytona Beach, FL](https://listings.meetatrium.com/browse/fl/daytona-beach.html): 1 rental
 - [Ocala, FL](https://listings.meetatrium.com/browse/fl/ocala.html): 1 rental
 - [Oviedo, FL](https://listings.meetatrium.com/browse/fl/oviedo.html): 1 rental
 - [Saint Cloud, FL](https://listings.meetatrium.com/browse/fl/saint-cloud.html): 1 rental
@@ -79,9 +79,9 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 
 ## Tennessee
 
-- [Tennessee](https://listings.meetatrium.com/browse/tn/): 55 rentals
+- [Tennessee](https://listings.meetatrium.com/browse/tn/): 56 rentals
 - [Antioch, TN](https://listings.meetatrium.com/browse/tn/antioch.html): 34 rentals
-- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 21 rentals
+- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 22 rentals
 
 ## Georgia
 
