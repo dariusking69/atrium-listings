@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 228,
+      "count": 227,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -72,7 +72,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -81,7 +81,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -90,7 +90,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -107,15 +107,6 @@
       ]
     },
     {
-      "name": "Baldwin Park",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -126,9 +117,18 @@
     },
     {
       "name": "Mission Club",
-      "count": 14,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -161,6 +161,15 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Renaissance at Strawberry Creek",
       "count": 10,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
@@ -176,15 +185,6 @@
       "phone": "(904) 527-2336",
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -215,21 +215,21 @@
       ]
     },
     {
+      "name": "Southampton Apartments",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
+      "phone": "(703) 420-3619",
+      "cities": [
+        "Triangle"
+      ]
+    },
+    {
       "name": "Sutton Fields",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Southampton Apartments",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
-      "phone": "(703) 420-3619",
-      "cities": [
-        "Triangle"
       ]
     },
     {
@@ -299,7 +299,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 112,
+      "count": 111,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -384,7 +384,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -393,7 +393,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -402,7 +402,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -419,15 +419,6 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -438,9 +429,18 @@
     },
     {
       "name": "Mission Club Apartments",
-      "count": 14,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -518,21 +518,21 @@
       ]
     },
     {
+      "name": "Southampton Apartments",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
+      "phone": "(703) 420-3619",
+      "cities": [
+        "Triangle"
+      ]
+    },
+    {
       "name": "Sutton Fields",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Southampton Apartments",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
-      "phone": "(703) 420-3619",
-      "cities": [
-        "Triangle"
       ]
     },
     {
@@ -563,6 +563,15 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 4,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks by Butler",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -578,15 +587,6 @@
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -728,7 +728,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 228,
+      "count": 227,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -783,7 +783,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 22,
+      "count": 21,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -793,7 +793,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 22,
+      "count": 21,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -803,7 +803,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 17,
+      "count": 18,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -822,20 +822,20 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Mission Club",
       "count": 15,
       "communities": [
-        "Avenues of Baldwin Park"
+        "Mission Club Apartments"
       ],
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Mission Club",
+      "name": "Baldwin Park",
       "count": 14,
       "communities": [
-        "Mission Club Apartments"
+        "Avenues of Baldwin Park"
       ],
       "cities": [
         "Orlando"
@@ -852,18 +852,8 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 10,
-      "communities": [
-        "Renaissance at Strawberry Creek Apartments"
-      ],
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Inicio Tampa",
-      "count": 9,
+      "count": 10,
       "communities": [
         "Beach Flats",
         "Case Residences",
@@ -873,6 +863,16 @@
       ],
       "cities": [
         "Tampa"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 10,
+      "communities": [
+        "Renaissance at Strawberry Creek Apartments"
+      ],
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -900,7 +900,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 98
+      "count": 96
     },
     {
       "name": "Richmond",
@@ -916,7 +916,7 @@
     },
     {
       "name": "St. Petersburg",
-      "count": 45
+      "count": 44
     },
     {
       "name": "Winter Park",
@@ -944,11 +944,11 @@
     },
     {
       "name": "Casselberry",
-      "count": 24
+      "count": 23
     },
     {
       "name": "Nashville",
-      "count": 24
+      "count": 23
     },
     {
       "name": "Jacksonville",
@@ -960,11 +960,11 @@
     },
     {
       "name": "Tampa",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Winter Springs",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Ocoee",
@@ -987,12 +987,12 @@
       "count": 5
     },
     {
-      "name": "St. Cloud",
+      "name": "Triangle",
       "count": 5
     },
     {
-      "name": "Triangle",
-      "count": 4
+      "name": "St. Cloud",
+      "count": 5
     },
     {
       "name": "Sanford",
@@ -1066,7 +1066,7 @@
     },
     {
       "name": "PG7",
-      "count": 11
+      "count": 10
     },
     {
       "name": "PG8",
@@ -1115,21 +1115,21 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 22,
+      "count": 21,
       "cities": [
         "Casselberry"
       ]
     },
     {
       "name": "Barber Park Apartments",
-      "count": 22,
+      "count": 21,
       "cities": [
         "Orlando"
       ]
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 17,
+      "count": 18,
       "cities": [
         "Winter Springs"
       ]
@@ -1142,13 +1142,6 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
-      "count": 15,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 15,
       "cities": [
@@ -1157,6 +1150,13 @@
     },
     {
       "name": "Mission Club Apartments",
+      "count": 15,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
       "count": 14,
       "cities": [
         "Orlando"
@@ -1219,17 +1219,17 @@
       ]
     },
     {
+      "name": "Southampton Apartments",
+      "count": 5,
+      "cities": [
+        "Triangle"
+      ]
+    },
+    {
       "name": "Sutton Fields",
       "count": 5,
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Southampton Apartments",
-      "count": 4,
-      "cities": [
-        "Triangle"
       ]
     },
     {
@@ -1247,6 +1247,13 @@
       ]
     },
     {
+      "name": "The William at Westshore",
+      "count": 4,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks by Butler",
       "count": 3,
       "cities": [
@@ -1258,13 +1265,6 @@
       "count": 3,
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "The William at Westshore",
-      "count": 3,
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -1373,8 +1373,8 @@
       ]
     }
   ],
-  "mfTotal": 532,
-  "total": 783,
+  "mfTotal": 533,
+  "total": 781,
   "groups": [
     {
       "key": "inicio",
@@ -1389,7 +1389,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 9
+      "listings": 10
     }
   ]
 }
