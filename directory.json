@@ -919,7 +919,7 @@
     },
     {
       "name": "St. Petersburg",
-      "count": 41
+      "count": 39
     },
     {
       "name": "Winter Park",
@@ -1381,7 +1381,7 @@
     }
   ],
   "mfTotal": 542,
-  "total": 788,
+  "total": 786,
   "groups": [
     {
       "key": "inicio",
