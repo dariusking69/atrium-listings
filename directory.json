@@ -46,7 +46,7 @@
     },
     {
       "name": "The Hub",
-      "count": 68,
+      "count": 67,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -72,21 +72,21 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Barber Park",
-      "count": 21,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -99,10 +99,10 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Mission Club",
       "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -117,21 +117,21 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
         "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -162,21 +162,21 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 11,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Timber Pointe",
       "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
         "Macon"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 10,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -340,21 +340,21 @@
       ]
     },
     {
-      "name": "The Hub",
-      "count": 68,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
-      "phone": "(804) 409-2858",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Proxi  Lake Mary",
       "count": 68,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(386) 204-3046",
       "cities": [
         "Lake Mary"
+      ]
+    },
+    {
+      "name": "The Hub",
+      "count": 67,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
+      "phone": "(804) 409-2858",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -385,21 +385,21 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Barber Park Apartments",
-      "count": 21,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -412,10 +412,10 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Mission Club Apartments",
       "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -430,21 +430,21 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
         "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -556,15 +556,6 @@
       ]
     },
     {
-      "name": "The William at Westshore",
-      "count": 4,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Westshore Marina Flats",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -589,6 +580,15 @@
       "phone": "(321) 395-8432",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -785,18 +785,8 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 21,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Barber Park",
-      "count": 21,
+      "count": 22,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -805,10 +795,20 @@
       ]
     },
     {
-      "name": "Baldwin Park",
+      "name": "Lake Irene",
+      "count": 20,
+      "communities": [
+        "Reserve at Lake Irene"
+      ],
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
+      "name": "Mission Club",
       "count": 17,
       "communities": [
-        "Avenues of Baldwin Park"
+        "Mission Club Apartments"
       ],
       "cities": [
         "Orlando"
@@ -825,6 +825,16 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 16,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 16,
       "communities": [
@@ -832,16 +842,6 @@
       ],
       "cities": [
         "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 15,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -855,8 +855,18 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
+      "name": "Timber Pointe",
       "count": 11,
+      "communities": [
+        "Timber Pointe Apartments"
+      ],
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 10,
       "communities": [
         "Beach Flats",
         "Case Residences",
@@ -866,16 +876,6 @@
       ],
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "Timber Pointe",
-      "count": 11,
-      "communities": [
-        "Timber Pointe Apartments"
-      ],
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -903,26 +903,26 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 101
+      "count": 103
     },
     {
       "name": "Richmond",
-      "count": 98
+      "count": 97
     },
     {
       "name": "Winter Garden",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Lake Mary",
       "count": 69
     },
     {
-      "name": "St. Petersburg",
-      "count": 39
+      "name": "Winter Park",
+      "count": 36
     },
     {
-      "name": "Winter Park",
+      "name": "St. Petersburg",
       "count": 36
     },
     {
@@ -930,11 +930,11 @@
       "count": 33
     },
     {
-      "name": "Peachtree Corners",
-      "count": 30
+      "name": "Gainesville",
+      "count": 29
     },
     {
-      "name": "Gainesville",
+      "name": "Peachtree Corners",
       "count": 29
     },
     {
@@ -947,10 +947,10 @@
     },
     {
       "name": "Tampa",
-      "count": 24
+      "count": 23
     },
     {
-      "name": "Casselberry",
+      "name": "Nashville",
       "count": 23
     },
     {
@@ -962,7 +962,7 @@
       "count": 23
     },
     {
-      "name": "Nashville",
+      "name": "Casselberry",
       "count": 22
     },
     {
@@ -979,7 +979,7 @@
     },
     {
       "name": "Lakeland",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Charlottesville",
@@ -1053,7 +1053,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 39
+      "count": 38
     },
     {
       "name": "PG2",
@@ -1081,7 +1081,7 @@
     },
     {
       "name": "PG9",
-      "count": 7
+      "count": 8
     }
   ],
   "mfProperties": [
@@ -1093,17 +1093,17 @@
       ]
     },
     {
-      "name": "The Hub",
-      "count": 68,
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Proxi  Lake Mary",
       "count": 68,
       "cities": [
         "Lake Mary"
+      ]
+    },
+    {
+      "name": "The Hub",
+      "count": 67,
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -1121,17 +1121,17 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 21,
+      "name": "Barber Park Apartments",
+      "count": 22,
       "cities": [
-        "Casselberry"
+        "Orlando"
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 21,
+      "name": "Reserve at Lake Irene",
+      "count": 20,
       "cities": [
-        "Orlando"
+        "Casselberry"
       ]
     },
     {
@@ -1142,7 +1142,7 @@
       ]
     },
     {
-      "name": "Avenues of Baldwin Park",
+      "name": "Mission Club Apartments",
       "count": 17,
       "cities": [
         "Orlando"
@@ -1156,17 +1156,17 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 16,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 16,
       "cities": [
         "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 15,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1247,13 +1247,6 @@
       ]
     },
     {
-      "name": "The William at Westshore",
-      "count": 4,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Westshore Marina Flats",
       "count": 3,
       "cities": [
@@ -1272,6 +1265,13 @@
       "count": 3,
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 3,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1380,8 +1380,8 @@
       ]
     }
   ],
-  "mfTotal": 542,
-  "total": 784,
+  "mfTotal": 541,
+  "total": 780,
   "groups": [
     {
       "key": "inicio",
@@ -1396,7 +1396,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 11
+      "listings": 10
     }
   ]
 }
