@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 230,
+      "count": 229,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 428-8643",
       "cities": [
@@ -55,7 +55,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 33,
+      "count": 32,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -73,7 +73,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 22,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -82,7 +82,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -91,18 +91,9 @@
     },
     {
       "name": "The Julian",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -114,6 +105,15 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -180,15 +180,6 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Coliseum Lofts",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
@@ -202,6 +193,15 @@
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
       "phone": "(904) 527-2336",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
       ]
@@ -243,15 +243,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Valencia Isle",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
@@ -279,6 +270,15 @@
       ]
     },
     {
+      "name": "Champions Village",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
       "name": "Six Hundred West Main",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/08452386-1292-4c79-b616-940555606fce/large.png",
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 114,
+      "count": 113,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 428-8643",
       "cities": [
@@ -359,7 +359,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 33,
+      "count": 32,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -386,7 +386,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 22,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -395,7 +395,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 20,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -404,18 +404,9 @@
     },
     {
       "name": "The Julian",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -427,6 +418,15 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -484,15 +484,6 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Coliseum Lofts",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
@@ -506,6 +497,15 @@
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
       "phone": "(904) 527-2336",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
       ]
@@ -574,15 +574,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The William at Westshore",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -643,6 +634,15 @@
       "phone": "(352) 268-6987",
       "cities": [
         "Oxford"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -730,7 +730,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 230,
+      "count": 229,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -786,7 +786,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 22,
+      "count": 19,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -796,22 +796,12 @@
     },
     {
       "name": "Lake Irene",
-      "count": 20,
+      "count": 19,
       "communities": [
         "Reserve at Lake Irene"
       ],
       "cities": [
         "Casselberry"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 17,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -822,6 +812,16 @@
       ],
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 16,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -880,7 +880,7 @@
     },
     {
       "name": "Renaissance at Strawberry Creek",
-      "count": 10,
+      "count": 9,
       "communities": [
         "Renaissance at Strawberry Creek Apartments"
       ],
@@ -903,7 +903,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 103
+      "count": 97
     },
     {
       "name": "Richmond",
@@ -923,11 +923,11 @@
     },
     {
       "name": "St. Petersburg",
-      "count": 36
+      "count": 35
     },
     {
       "name": "Antioch",
-      "count": 33
+      "count": 32
     },
     {
       "name": "Gainesville",
@@ -943,7 +943,7 @@
     },
     {
       "name": "Kissimmee",
-      "count": 26
+      "count": 25
     },
     {
       "name": "Tampa",
@@ -954,16 +954,16 @@
       "count": 23
     },
     {
-      "name": "Jacksonville",
-      "count": 23
-    },
-    {
       "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Casselberry",
+      "name": "Jacksonville",
       "count": 22
+    },
+    {
+      "name": "Casselberry",
+      "count": 21
     },
     {
       "name": "Winter Springs",
@@ -1061,7 +1061,7 @@
     },
     {
       "name": "PG3",
-      "count": 9
+      "count": 8
     },
     {
       "name": "PG4",
@@ -1122,27 +1122,20 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 22,
+      "count": 19,
       "cities": [
         "Orlando"
       ]
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 20,
+      "count": 19,
       "cities": [
         "Casselberry"
       ]
     },
     {
       "name": "The Julian",
-      "count": 18,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
       "count": 17,
       "cities": [
         "Orlando"
@@ -1153,6 +1146,13 @@
       "count": 17,
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 16,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1198,13 +1198,6 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 10,
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Coliseum Lofts",
       "count": 9,
       "cities": [
@@ -1213,6 +1206,13 @@
     },
     {
       "name": "Oasis at San Marco",
+      "count": 9,
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
       "count": 9,
       "cities": [
         "Jacksonville"
@@ -1258,13 +1258,6 @@
       "count": 3,
       "cities": [
         "Gainesville"
-      ]
-    },
-    {
-      "name": "Champions Village",
-      "count": 3,
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -1314,6 +1307,13 @@
       "count": 2,
       "cities": [
         "Oxford"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 2,
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -1380,8 +1380,8 @@
       ]
     }
   ],
-  "mfTotal": 541,
-  "total": 780,
+  "mfTotal": 533,
+  "total": 769,
   "groups": [
     {
       "key": "inicio",
