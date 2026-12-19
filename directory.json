@@ -934,12 +934,12 @@
       "count": 29
     },
     {
-      "name": "Peachtree Corners",
+      "name": "Deltona",
       "count": 29
     },
     {
-      "name": "Deltona",
-      "count": 29
+      "name": "Peachtree Corners",
+      "count": 28
     },
     {
       "name": "Kissimmee",
@@ -1381,7 +1381,7 @@
     }
   ],
   "mfTotal": 533,
-  "total": 767,
+  "total": 766,
   "groups": [
     {
       "key": "inicio",

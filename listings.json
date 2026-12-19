@@ -9249,55 +9249,6 @@
     "community": ""
   },
   {
-    "id": 7196,
-    "uuid": "a7793cbb-0ec7-465b-a3f9-625114969c99",
-    "address": "2510 Tree Corners Parkway, Peachtree Corners, GA 30092",
-    "street": "2510 Tree Corners Parkway",
-    "city": "Peachtree Corners",
-    "rent": "$1,299",
-    "rent_val": 1299,
-    "specs": "2 bd, 2 ba, 1,200 Sq. Ft.",
-    "beds": 2.0,
-    "baths": 2.0,
-    "sqft": 1200,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/3a2ec544-e809-4af7-83e4-ae3fe3dce33e/large.png",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/a7793cbb-0ec7-465b-a3f9-625114969c99",
-    "lat": 33.9514488,
-    "lng": -84.2438168,
-    "title": "The Dunwoody Floorplan",
-    "description": "Experience luxurious apartment living in this spacious 1200-square-foot, 2-bedroom, 2-bathroom apartment featuring a stylish and inviting layout. The spacious living room offers a cozy fireplace, creating the perfect setting for relaxing or entertaining. The modern kitchen showcases stainless steel appliances and beautiful white cabinetry, creating a bright and sophisticated space. Enjoy the added convenience of an in-unit washer and dryer, along with a versatile sunroom that\u2019s perfect for a home office, reading nook, or relaxing retreat. With modern finishes, thoughtful features, and plenty of space to make your own, this luxurious apartment is the perfect place to call home. Schedule your tour today and experience the comfort and style for yourself!\n\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,299 \n\n\n\n\n\n Application Fee: $95 \n\n\n\n Available Now",
-    "terms": [
-      "Rent: $1,299",
-      "Application Fee: $95",
-      "Available Now"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/3a2ec544-e809-4af7-83e4-ae3fe3dce33e/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/eae6652e-3451-4440-8dfc-c479f6cf5307/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/a9df3f9d-aff6-41e8-87ad-860cce69222f/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/3e4d43a2-0247-44ad-8785-a79b734da2bb/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/2d22c960-dca0-4a99-b52b-b4b85f5bcfce/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/39013d46-b2ca-4bf1-ac7b-d48505a2fd1f/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/af611d29-69d5-4585-a699-6073b6d4fd9b/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=a7793cbb-0ec7-465b-a3f9-625114969c99&source=Website",
-    "property": "",
-    "logo": "",
-    "phone": "",
-    "available": "NOW",
-    "zip": "30092",
-    "state": "GA",
-    "unit": "",
-    "pg": "",
-    "mf": false,
-    "cg": [],
-    "community": ""
-  },
-  {
     "id": 7195,
     "uuid": "75b6cb05-287e-4675-ac99-a7e338c662c2",
     "address": "2010 Tree Corners Parkway, Peachtree Corners, GA 30092",
