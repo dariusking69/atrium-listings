@@ -9336,55 +9336,6 @@
     "community": ""
   },
   {
-    "id": 7176,
-    "uuid": "2ee732cb-c60d-4d16-9e78-e8e64645234e",
-    "address": "1503 Tree Corners Parkway, Peachtree Corners, GA 30092",
-    "street": "1503 Tree Corners Parkway",
-    "city": "Peachtree Corners",
-    "rent": "$1,125",
-    "rent_val": 1125,
-    "specs": "1 bd, 1 ba, 917 Sq. Ft.",
-    "beds": 1.0,
-    "baths": 1.0,
-    "sqft": 917,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/789c7dc4-2957-4dfc-8234-c34dfe2e0b13/large.png",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/2ee732cb-c60d-4d16-9e78-e8e64645234e",
-    "lat": 33.9523237,
-    "lng": -84.2457631,
-    "title": "The Nocross Floorplan",
-    "description": "Experience luxurious apartment living in this spacious 917-square-foot, 1-bedroom, 1-bathroom apartment featuring a stylish and inviting layout. The spacious living room offers a cozy fireplace, creating the perfect setting for relaxing or entertaining. The modern kitchen showcases stainless steel appliances and beautiful white cabinetry, creating a bright and sophisticated space. Enjoy the added convenience of an in-unit washer and dryer, along with two versatile sunroom that\u2019s perfect for a home office, reading nook, or relaxing retreat. With modern finishes, thoughtful features, and plenty of space to make your own, this luxurious apartment is the perfect place to call home. Schedule your tour today and experience the comfort and style for yourself!\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,125 \n\n\n\n\n\n Application Fee: $95 \n\n\n\n Available Now",
-    "terms": [
-      "Rent: $1,125",
-      "Application Fee: $95",
-      "Available Now"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/789c7dc4-2957-4dfc-8234-c34dfe2e0b13/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/14576fb7-003e-4ab4-9820-792ff0eaa29c/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/09d732e4-9fc0-4cc5-9023-9036ef7a9438/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/804ff984-472c-4518-bd2e-0fceb20a4acd/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/e7903f2f-f202-4636-b741-715de87d918e/large.png",
-      "https://images.cdn.appfolio.com/atriummanagement/images/f18ff67b-c1be-41a0-9b1a-abb57d3a8804/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/a90535c0-0220-4470-b6af-1e64de62af8d/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=2ee732cb-c60d-4d16-9e78-e8e64645234e&source=Website",
-    "property": "",
-    "logo": "",
-    "phone": "",
-    "available": "NOW",
-    "zip": "30092",
-    "state": "GA",
-    "unit": "",
-    "pg": "",
-    "mf": false,
-    "cg": [],
-    "community": ""
-  },
-  {
     "id": 7171,
     "uuid": "782e9977-649c-42aa-a367-5e0145026532",
     "address": "227 S Armenia Ave Unit 15, Tampa, FL 33609",
