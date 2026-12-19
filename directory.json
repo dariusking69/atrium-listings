@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 428-8643",
       "cities": [
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 113,
+      "count": 112,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(813) 428-8643",
       "cities": [
@@ -730,7 +730,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -950,12 +950,12 @@
       "count": 23
     },
     {
-      "name": "Nashville",
+      "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Sandston",
-      "count": 23
+      "name": "Nashville",
+      "count": 22
     },
     {
       "name": "Jacksonville",
@@ -1018,10 +1018,6 @@
       "count": 2
     },
     {
-      "name": "Titusville",
-      "count": 2
-    },
-    {
       "name": "Belleview",
       "count": 2
     },
@@ -1043,6 +1039,10 @@
     },
     {
       "name": "Wesley Chapel",
+      "count": 1
+    },
+    {
+      "name": "Titusville",
       "count": 1
     },
     {
@@ -1077,7 +1077,7 @@
     },
     {
       "name": "PG8",
-      "count": 5
+      "count": 4
     },
     {
       "name": "PG9",
@@ -1381,7 +1381,7 @@
     }
   ],
   "mfTotal": 533,
-  "total": 769,
+  "total": 767,
   "groups": [
     {
       "key": "inicio",
