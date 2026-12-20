@@ -72,6 +72,15 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -123,15 +132,6 @@
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -385,6 +385,15 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -436,15 +445,6 @@
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -776,6 +776,16 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 19,
       "communities": [
@@ -823,16 +833,6 @@
       ],
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 16,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -957,7 +957,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 16
+      "count": 19
     },
     {
       "name": "Ocoee",
@@ -1111,6 +1111,13 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
       "count": 19,
       "cities": [
@@ -1150,13 +1157,6 @@
       "count": 16,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 16,
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -1363,8 +1363,8 @@
       ]
     }
   ],
-  "mfTotal": 531,
-  "total": 760,
+  "mfTotal": 534,
+  "total": 763,
   "groups": [
     {
       "key": "inicio",
