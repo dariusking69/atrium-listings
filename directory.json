@@ -172,7 +172,7 @@
     },
     {
       "name": "Inicio Tampa",
-      "count": 10,
+      "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
       "phone": "(813) 531-9129",
       "cities": [
@@ -682,15 +682,6 @@
       ]
     },
     {
-      "name": "Westshore Flats I",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 285-4812",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Raven Place",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7af9437b-43c1-4c68-9f14-e8d155c1da27/large.png",
@@ -866,12 +857,11 @@
     },
     {
       "name": "Inicio Tampa",
-      "count": 10,
+      "count": 9,
       "communities": [
         "Beach Flats",
         "Case Residences",
         "The William at Westshore",
-        "Westshore Flats I",
         "Westshore Marina Flats"
       ],
       "cities": [
@@ -946,15 +936,11 @@
       "count": 25
     },
     {
-      "name": "Tampa",
-      "count": 23
-    },
-    {
       "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Nashville",
+      "name": "Tampa",
       "count": 22
     },
     {
@@ -963,6 +949,10 @@
     },
     {
       "name": "Casselberry",
+      "count": 21
+    },
+    {
+      "name": "Nashville",
       "count": 21
     },
     {
@@ -1345,13 +1335,6 @@
       ]
     },
     {
-      "name": "Westshore Flats I",
-      "count": 1,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Raven Place",
       "count": 1,
       "cities": [
@@ -1380,8 +1363,8 @@
       ]
     }
   ],
-  "mfTotal": 532,
-  "total": 762,
+  "mfTotal": 531,
+  "total": 760,
   "groups": [
     {
       "key": "inicio",
@@ -1396,7 +1379,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 10
+      "listings": 9
     }
   ]
 }

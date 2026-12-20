@@ -1,6 +1,6 @@
 # Atrium Management Company: available rentals
 
-> Every home and apartment Atrium Management Company currently has for rent: 762 rentals in Florida, Virginia, Tennessee and Georgia. Each listing has its address, monthly rent, bedrooms, bathrooms, square feet, the date it is available, photos and a link to apply online. The data is rebuilt from Atrium's property management system several times a day.
+> Every home and apartment Atrium Management Company currently has for rent: 760 rentals in Florida, Virginia, Tennessee and Georgia. Each listing has its address, monthly rent, bedrooms, bathrooms, square feet, the date it is available, photos and a link to apply online. The data is rebuilt from Atrium's property management system several times a day.
 
 The pages linked below are plain HTML and need no JavaScript. To answer a question about what is available somewhere, open that city's page: it is one small table with a row per rental, cheapest first. Each row links to the rental's own page at https://listings.meetatrium.com/homes/<id>.html, which also carries the same facts as schema.org JSON-LD (RealEstateListing).
 
@@ -38,7 +38,7 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 
 ## Florida
 
-- [Florida](https://listings.meetatrium.com/browse/fl/): 540 rentals
+- [Florida](https://listings.meetatrium.com/browse/fl/): 539 rentals
 - [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 96 rentals
 - [Winter Garden, FL](https://listings.meetatrium.com/browse/fl/winter-garden.html): 89 rentals
 - [Lake Mary, FL](https://listings.meetatrium.com/browse/fl/lake-mary.html): 69 rentals
@@ -47,8 +47,8 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Deltona, FL](https://listings.meetatrium.com/browse/fl/deltona.html): 29 rentals
 - [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 29 rentals
 - [Kissimmee, FL](https://listings.meetatrium.com/browse/fl/kissimmee.html): 25 rentals
-- [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 23 rentals
 - [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 22 rentals
+- [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 22 rentals
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 21 rentals
 - [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 16 rentals
 - [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 12 rentals
@@ -79,9 +79,9 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 
 ## Tennessee
 
-- [Tennessee](https://listings.meetatrium.com/browse/tn/): 54 rentals
+- [Tennessee](https://listings.meetatrium.com/browse/tn/): 53 rentals
 - [Antioch, TN](https://listings.meetatrium.com/browse/tn/antioch.html): 32 rentals
-- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 22 rentals
+- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 21 rentals
 
 ## Georgia
 
