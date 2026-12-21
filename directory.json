@@ -72,12 +72,12 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
+      "name": "Lake Irene",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
       "cities": [
-        "Winter Springs"
+        "Casselberry"
       ]
     },
     {
@@ -90,21 +90,30 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Aston Square",
-      "count": 17,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -117,17 +126,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Baldwin Park",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -171,15 +171,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Coliseum Lofts",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
@@ -216,6 +207,15 @@
       ]
     },
     {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "Southampton Apartments",
       "count": 5,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/a41e3897-a2de-478c-891e-9045ef29b4c0/large.png",
@@ -244,11 +244,20 @@
     },
     {
       "name": "Valencia Isle",
-      "count": 3,
+      "count": 4,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
       "phone": "(689) 219-7477",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -267,15 +276,6 @@
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "Champions Village",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
       ]
     },
     {
@@ -385,12 +385,12 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
+      "name": "Reserve at Lake Irene",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
       "cities": [
-        "Winter Springs"
+        "Casselberry"
       ]
     },
     {
@@ -403,21 +403,30 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
-      "count": 17,
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -430,17 +439,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Avenues of Baldwin Park",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -556,6 +556,15 @@
       ]
     },
     {
+      "name": "Valencia Isle",
+      "count": 4,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
+      "phone": "(689) 219-7477",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Westshore Marina Flats",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -574,21 +583,21 @@
       ]
     },
     {
+      "name": "Champions Village",
+      "count": 3,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
       "name": "The William at Westshore",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
       "phone": "(727) 513-0814",
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "Valencia Isle",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/1afadc51-d75b-4599-9af2-f4ac3cb27684/large.png",
-      "phone": "(689) 219-7477",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -637,15 +646,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Case Residences",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -688,15 +688,6 @@
       "phone": "(804) 977-2457",
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Beach Flats",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 591-4193",
-      "cities": [
-        "Tampa"
       ]
     },
     {
@@ -776,13 +767,13 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 19,
+      "name": "Lake Irene",
+      "count": 20,
       "communities": [
-        "The Avenues at Winter Springs"
+        "Reserve at Lake Irene"
       ],
       "cities": [
-        "Winter Springs"
+        "Casselberry"
       ]
     },
     {
@@ -796,23 +787,23 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 19,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Aston Square",
-      "count": 17,
+      "count": 19,
       "communities": [
         "Aston Square Apartments"
       ],
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 18,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -827,7 +818,7 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 16,
+      "count": 15,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -856,19 +847,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "communities": [
-        "Beach Flats",
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Marina Flats"
-      ],
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
       "count": 9,
       "communities": [
@@ -887,6 +865,18 @@
       ],
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "communities": [
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
       ]
     }
   ],
@@ -928,27 +918,27 @@
       "count": 29
     },
     {
-      "name": "Peachtree Corners",
-      "count": 26
+      "name": "Kissimmee",
+      "count": 28
     },
     {
-      "name": "Kissimmee",
-      "count": 25
+      "name": "Peachtree Corners",
+      "count": 24
+    },
+    {
+      "name": "Casselberry",
+      "count": 23
     },
     {
       "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Tampa",
-      "count": 22
-    },
-    {
       "name": "Jacksonville",
       "count": 22
     },
     {
-      "name": "Casselberry",
+      "name": "Tampa",
       "count": 21
     },
     {
@@ -957,7 +947,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Ocoee",
@@ -1063,7 +1053,7 @@
     },
     {
       "name": "PG7",
-      "count": 9
+      "count": 8
     },
     {
       "name": "PG8",
@@ -1111,10 +1101,10 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 19,
+      "name": "Reserve at Lake Irene",
+      "count": 20,
       "cities": [
-        "Winter Springs"
+        "Casselberry"
       ]
     },
     {
@@ -1125,17 +1115,24 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
+      "name": "Aston Square Apartments",
       "count": 19,
       "cities": [
-        "Casselberry"
+        "Kissimmee"
       ]
     },
     {
-      "name": "Aston Square Apartments",
+      "name": "The Avenues at Winter Springs",
+      "count": 18,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
       "count": 17,
       "cities": [
-        "Kissimmee"
+        "Orlando"
       ]
     },
     {
@@ -1146,15 +1143,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 16,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Avenues of Baldwin Park",
-      "count": 16,
+      "count": 15,
       "cities": [
         "Orlando"
       ]
@@ -1237,6 +1227,13 @@
       ]
     },
     {
+      "name": "Valencia Isle",
+      "count": 4,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Westshore Marina Flats",
       "count": 3,
       "cities": [
@@ -1251,17 +1248,17 @@
       ]
     },
     {
+      "name": "Champions Village",
+      "count": 3,
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
       "name": "The William at Westshore",
       "count": 3,
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "Valencia Isle",
-      "count": 3,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1300,13 +1297,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 2,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Case Residences",
       "count": 2,
       "cities": [
@@ -1342,13 +1332,6 @@
       ]
     },
     {
-      "name": "Beach Flats",
-      "count": 1,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks off 6th",
       "count": 1,
       "cities": [
@@ -1363,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 533,
-  "total": 762,
+  "mfTotal": 536,
+  "total": 763,
   "groups": [
     {
       "key": "inicio",
@@ -1379,7 +1362,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 9
+      "listings": 8
     }
   ]
 }
