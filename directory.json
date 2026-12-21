@@ -99,15 +99,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -121,6 +112,15 @@
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -412,15 +412,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -434,6 +425,15 @@
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -897,7 +897,7 @@
     },
     {
       "name": "Orlando",
-      "count": 96
+      "count": 95
     },
     {
       "name": "Winter Garden",
@@ -1132,13 +1132,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 17,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 17,
       "cities": [
@@ -1147,6 +1140,13 @@
     },
     {
       "name": "Mission Club Apartments",
+      "count": 16,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "The Julian",
       "count": 16,
       "cities": [
         "Orlando"
@@ -1363,8 +1363,8 @@
       ]
     }
   ],
-  "mfTotal": 534,
-  "total": 763,
+  "mfTotal": 533,
+  "total": 762,
   "groups": [
     {
       "key": "inicio",
