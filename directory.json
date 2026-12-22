@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 231,
+      "count": 228,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -63,6 +63,15 @@
       ]
     },
     {
+      "name": "Timber Pointe",
+      "count": 30,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
+      "phone": "(478) 330-3584",
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Gerwyn Manor",
       "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -90,6 +99,24 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -99,26 +126,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Mission Club",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
       "cities": [
@@ -135,6 +144,15 @@
       ]
     },
     {
+      "name": "Cranes Landing",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
+      "cities": [
+        "Winter Park"
+      ]
+    },
+    {
       "name": "The Nest",
       "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
@@ -144,30 +162,12 @@
       ]
     },
     {
-      "name": "Cranes Landing",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
-      ]
-    },
-    {
-      "name": "Timber Pointe",
-      "count": 11,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 115,
+      "count": 116,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -358,6 +358,15 @@
       ]
     },
     {
+      "name": "Timber Pointe Apartments",
+      "count": 33,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
+      "phone": "(478) 330-3584",
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Preakness Apartments",
       "count": 32,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -403,6 +412,24 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -412,26 +439,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Mission Club Apartments",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
       "cities": [
@@ -448,6 +457,15 @@
       ]
     },
     {
+      "name": "Cranes Landing Apartments",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
+      "cities": [
+        "Winter Park"
+      ]
+    },
+    {
       "name": "The Nest",
       "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
@@ -457,30 +475,12 @@
       ]
     },
     {
-      "name": "Cranes Landing Apartments",
-      "count": 12,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
         "Ocoee"
-      ]
-    },
-    {
-      "name": "Timber Pointe Apartments",
-      "count": 11,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -574,15 +574,6 @@
       ]
     },
     {
-      "name": "The Hammocks by Butler",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
-      "cities": [
-        "Gainesville"
-      ]
-    },
-    {
       "name": "Champions Village",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
@@ -619,30 +610,12 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 355-9968",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Champions Chase",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/f16438ee-18ff-4909-b813-d81ac269ebd8/large.png",
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "Keys at Wildwood",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(352) 268-6987",
-      "cities": [
-        "Oxford"
       ]
     },
     {
@@ -673,6 +646,15 @@
       ]
     },
     {
+      "name": "The Hammocks by Butler",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(407) 585-2721",
+      "cities": [
+        "Gainesville"
+      ]
+    },
+    {
       "name": "The Hammocks on 20th",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -688,6 +670,24 @@
       "phone": "(804) 977-2457",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Keys at Wildwood",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(352) 268-6987",
+      "cities": [
+        "Oxford"
+      ]
+    },
+    {
+      "name": "Janie B Apartments",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(813) 355-9968",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 231,
+      "count": 228,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -767,6 +767,16 @@
       ]
     },
     {
+      "name": "Timber Pointe",
+      "count": 30,
+      "communities": [
+        "Timber Pointe Apartments"
+      ],
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Lake Irene",
       "count": 21,
       "communities": [
@@ -787,6 +797,16 @@
       ]
     },
     {
+      "name": "Ave. at Winter Springs",
+      "count": 19,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 19,
       "communities": [
@@ -797,18 +817,8 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Mission Club",
-      "count": 17,
+      "count": 18,
       "communities": [
         "Mission Club Apartments"
       ],
@@ -828,22 +838,12 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 12,
+      "count": 14,
       "communities": [
         "Cranes Landing Apartments"
       ],
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Timber Pointe",
-      "count": 11,
-      "communities": [
-        "Timber Pointe Apartments"
-      ],
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 98
+      "count": 99
     },
     {
       "name": "Richmond",
@@ -899,11 +899,19 @@
     },
     {
       "name": "Winter Park",
-      "count": 35
+      "count": 37
     },
     {
       "name": "St. Petersburg",
       "count": 35
+    },
+    {
+      "name": "Macon",
+      "count": 33
+    },
+    {
+      "name": "Peachtree Corners",
+      "count": 32
     },
     {
       "name": "Antioch",
@@ -915,7 +923,7 @@
     },
     {
       "name": "Kissimmee",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Deltona",
@@ -923,10 +931,6 @@
     },
     {
       "name": "Casselberry",
-      "count": 24
-    },
-    {
-      "name": "Peachtree Corners",
       "count": 24
     },
     {
@@ -938,24 +942,20 @@
       "count": 22
     },
     {
-      "name": "Tampa",
+      "name": "Nashville",
       "count": 21
     },
     {
-      "name": "Nashville",
-      "count": 20
+      "name": "Winter Springs",
+      "count": 19
     },
     {
-      "name": "Winter Springs",
-      "count": 17
+      "name": "Tampa",
+      "count": 19
     },
     {
       "name": "Ocoee",
       "count": 12
-    },
-    {
-      "name": "Macon",
-      "count": 11
     },
     {
       "name": "Lakeland",
@@ -990,10 +990,6 @@
       "count": 3
     },
     {
-      "name": "Oxford",
-      "count": 2
-    },
-    {
       "name": "Daytona Beach",
       "count": 2
     },
@@ -1003,6 +999,10 @@
     },
     {
       "name": "Saint Cloud",
+      "count": 1
+    },
+    {
+      "name": "Oxford",
       "count": 1
     },
     {
@@ -1045,11 +1045,11 @@
     },
     {
       "name": "PG4",
-      "count": 9
+      "count": 10
     },
     {
       "name": "PG5",
-      "count": 13
+      "count": 11
     },
     {
       "name": "PG7",
@@ -1087,6 +1087,13 @@
       ]
     },
     {
+      "name": "Timber Pointe Apartments",
+      "count": 33,
+      "cities": [
+        "Macon"
+      ]
+    },
+    {
       "name": "Cardinal Village",
       "count": 29,
       "cities": [
@@ -1115,6 +1122,20 @@
       ]
     },
     {
+      "name": "The Avenues at Winter Springs",
+      "count": 19,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 19,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
       "count": 19,
       "cities": [
@@ -1122,22 +1143,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 18,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Mission Club Apartments",
-      "count": 17,
+      "count": 18,
       "cities": [
         "Orlando"
       ]
@@ -1150,6 +1157,13 @@
       ]
     },
     {
+      "name": "Cranes Landing Apartments",
+      "count": 14,
+      "cities": [
+        "Winter Park"
+      ]
+    },
+    {
       "name": "The Nest",
       "count": 13,
       "cities": [
@@ -1157,24 +1171,10 @@
       ]
     },
     {
-      "name": "Cranes Landing Apartments",
-      "count": 12,
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Ocoee Village",
       "count": 12,
       "cities": [
         "Ocoee"
-      ]
-    },
-    {
-      "name": "Timber Pointe Apartments",
-      "count": 11,
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -1241,13 +1241,6 @@
       ]
     },
     {
-      "name": "The Hammocks by Butler",
-      "count": 3,
-      "cities": [
-        "Gainesville"
-      ]
-    },
-    {
       "name": "Champions Village",
       "count": 3,
       "cities": [
@@ -1276,24 +1269,10 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
-      "count": 3,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Champions Chase",
       "count": 2,
       "cities": [
         "Davenport"
-      ]
-    },
-    {
-      "name": "Keys at Wildwood",
-      "count": 2,
-      "cities": [
-        "Oxford"
       ]
     },
     {
@@ -1318,6 +1297,13 @@
       ]
     },
     {
+      "name": "The Hammocks by Butler",
+      "count": 2,
+      "cities": [
+        "Gainesville"
+      ]
+    },
+    {
       "name": "The Hammocks on 20th",
       "count": 2,
       "cities": [
@@ -1329,6 +1315,20 @@
       "count": 1,
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Keys at Wildwood",
+      "count": 1,
+      "cities": [
+        "Oxford"
+      ]
+    },
+    {
+      "name": "Janie B Apartments",
+      "count": 1,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 538,
-  "total": 768,
+  "mfTotal": 562,
+  "total": 802,
   "groups": [
     {
       "key": "inicio",
