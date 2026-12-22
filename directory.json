@@ -90,15 +90,6 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Barber Park",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -109,11 +100,20 @@
     },
     {
       "name": "The Julian",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -403,15 +403,6 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Barber Park Apartments",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
@@ -422,11 +413,20 @@
     },
     {
       "name": "The Julian",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -787,16 +787,6 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 19,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Barber Park",
       "count": 19,
       "communities": [
@@ -804,6 +794,16 @@
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 17,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -882,12 +882,12 @@
   ],
   "cities": [
     {
-      "name": "Richmond",
+      "name": "Orlando",
       "count": 97
     },
     {
-      "name": "Orlando",
-      "count": 96
+      "name": "Richmond",
+      "count": 97
     },
     {
       "name": "Winter Garden",
@@ -943,11 +943,11 @@
     },
     {
       "name": "Nashville",
-      "count": 21
+      "count": 20
     },
     {
       "name": "Winter Springs",
-      "count": 19
+      "count": 17
     },
     {
       "name": "Ocoee",
@@ -1115,13 +1115,6 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 19,
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "Barber Park Apartments",
       "count": 19,
       "cities": [
@@ -1130,9 +1123,16 @@
     },
     {
       "name": "The Julian",
-      "count": 17,
+      "count": 18,
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 17,
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 539,
-  "total": 766,
+  "mfTotal": 538,
+  "total": 764,
   "groups": [
     {
       "key": "inicio",
