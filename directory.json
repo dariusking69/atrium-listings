@@ -2,9 +2,9 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 227,
+      "count": 231,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 428-8643",
+      "phone": "(407) 585-2721",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -300,9 +300,9 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 111,
+      "count": 115,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 428-8643",
+      "phone": "(407) 585-2721",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 227,
+      "count": 231,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 97
+      "count": 98
     },
     {
       "name": "Richmond",
@@ -895,15 +895,15 @@
     },
     {
       "name": "Lake Mary",
-      "count": 69
+      "count": 70
+    },
+    {
+      "name": "Winter Park",
+      "count": 35
     },
     {
       "name": "St. Petersburg",
       "count": 35
-    },
-    {
-      "name": "Winter Park",
-      "count": 34
     },
     {
       "name": "Antioch",
@@ -911,7 +911,7 @@
     },
     {
       "name": "Gainesville",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Kissimmee",
@@ -1033,19 +1033,19 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 37
+      "count": 38
     },
     {
       "name": "PG2",
-      "count": 6
+      "count": 7
     },
     {
       "name": "PG3",
-      "count": 8
+      "count": 9
     },
     {
       "name": "PG4",
-      "count": 8
+      "count": 9
     },
     {
       "name": "PG5",
@@ -1347,7 +1347,7 @@
     }
   ],
   "mfTotal": 538,
-  "total": 764,
+  "total": 768,
   "groups": [
     {
       "key": "inicio",
