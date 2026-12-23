@@ -90,15 +90,6 @@
       ]
     },
     {
-      "name": "Aston Square",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -108,19 +99,28 @@
       ]
     },
     {
-      "name": "The Julian",
+      "name": "Barber Park",
       "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park",
+      "name": "Aston Square",
       "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -171,15 +171,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -204,6 +195,15 @@
       "phone": "(352) 559-3304",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -403,15 +403,6 @@
       ]
     },
     {
-      "name": "Aston Square Apartments",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
-      "phone": "(689) 215-8516",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -421,19 +412,28 @@
       ]
     },
     {
-      "name": "The Julian",
+      "name": "Barber Park Apartments",
       "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park Apartments",
+      "name": "Aston Square Apartments",
       "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
+      "phone": "(689) 215-8516",
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -592,15 +592,6 @@
       ]
     },
     {
-      "name": "Case Residences",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 591-4130",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The William at Westshore",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -625,6 +616,15 @@
       "phone": "(863) 204-1180",
       "cities": [
         "Davenport"
+      ]
+    },
+    {
+      "name": "Case Residences",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 591-4130",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -787,16 +787,6 @@
       ]
     },
     {
-      "name": "Aston Square",
-      "count": 20,
-      "communities": [
-        "Aston Square Apartments"
-      ],
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "communities": [
@@ -814,6 +804,16 @@
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Aston Square",
+      "count": 19,
+      "communities": [
+        "Aston Square Apartments"
+      ],
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -847,18 +847,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 9,
-      "communities": [
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Marina Flats"
-      ],
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
       "count": 9,
       "communities": [
@@ -878,12 +866,24 @@
       "cities": [
         "Gainesville"
       ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 8,
+      "communities": [
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
+      ]
     }
   ],
   "cities": [
     {
       "name": "Orlando",
-      "count": 99
+      "count": 98
     },
     {
       "name": "Richmond",
@@ -927,7 +927,7 @@
     },
     {
       "name": "Kissimmee",
-      "count": 30
+      "count": 29
     },
     {
       "name": "Deltona",
@@ -990,10 +990,6 @@
       "count": 3
     },
     {
-      "name": "Daytona Beach",
-      "count": 2
-    },
-    {
       "name": "Belleview",
       "count": 2
     },
@@ -1018,6 +1014,10 @@
       "count": 1
     },
     {
+      "name": "Daytona Beach",
+      "count": 1
+    },
+    {
       "name": "Wesley Chapel",
       "count": 1
     },
@@ -1033,7 +1033,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 39
+      "count": 38
     },
     {
       "name": "PG2",
@@ -1049,7 +1049,7 @@
     },
     {
       "name": "PG5",
-      "count": 11
+      "count": 12
     },
     {
       "name": "PG7",
@@ -1115,13 +1115,6 @@
       ]
     },
     {
-      "name": "Aston Square Apartments",
-      "count": 20,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
       "count": 19,
       "cities": [
@@ -1129,15 +1122,22 @@
       ]
     },
     {
-      "name": "The Julian",
+      "name": "Barber Park Apartments",
       "count": 19,
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park Apartments",
+      "name": "Aston Square Apartments",
       "count": 19,
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
+      "name": "The Julian",
+      "count": 18,
       "cities": [
         "Orlando"
       ]
@@ -1255,13 +1255,6 @@
       ]
     },
     {
-      "name": "Case Residences",
-      "count": 3,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The William at Westshore",
       "count": 3,
       "cities": [
@@ -1280,6 +1273,13 @@
       "count": 2,
       "cities": [
         "Davenport"
+      ]
+    },
+    {
+      "name": "Case Residences",
+      "count": 2,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 565,
-  "total": 820,
+  "mfTotal": 562,
+  "total": 817,
   "groups": [
     {
       "key": "inicio",
@@ -1362,7 +1362,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 9
+      "listings": 8
     }
   ]
 }
