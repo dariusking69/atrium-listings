@@ -82,7 +82,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -395,7 +395,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 22,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -778,7 +778,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 22,
+      "count": 21,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -935,7 +935,7 @@
     },
     {
       "name": "Casselberry",
-      "count": 25
+      "count": 24
     },
     {
       "name": "Sandston",
@@ -1109,7 +1109,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 22,
+      "count": 21,
       "cities": [
         "Casselberry"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 566,
-  "total": 821,
+  "mfTotal": 565,
+  "total": 820,
   "groups": [
     {
       "key": "inicio",
