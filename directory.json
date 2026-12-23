@@ -4,7 +4,7 @@
       "name": "Atrium Management Company",
       "count": 230,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(407) 391-5092",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -99,15 +99,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -135,8 +126,17 @@
       ]
     },
     {
+      "name": "Barber Park",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Baldwin Park",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -150,15 +150,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 13,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -180,12 +171,12 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
+      "name": "The Nest",
       "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
       "cities": [
-        "Jacksonville"
+        "Richmond"
       ]
     },
     {
@@ -207,8 +198,17 @@
       ]
     },
     {
-      "name": "Coliseum Lofts",
+      "name": "Renaissance at Strawberry Creek",
       "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "name": "Coliseum Lofts",
+      "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
       "cities": [
@@ -302,7 +302,7 @@
       "name": "Atrium Management Company",
       "count": 117,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(407) 391-5092",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -412,15 +412,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -448,8 +439,17 @@
       ]
     },
     {
+      "name": "Barber Park Apartments",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Avenues of Baldwin Park",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
@@ -463,15 +463,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 13,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -493,8 +484,17 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
+      "name": "The Nest",
       "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 8,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
@@ -503,7 +503,7 @@
     },
     {
       "name": "Coliseum Lofts",
-      "count": 8,
+      "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
       "cities": [
@@ -797,16 +797,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 19,
-      "communities": [
-        "Barber Park Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 19,
       "communities": [
@@ -827,8 +817,18 @@
       ]
     },
     {
+      "name": "Barber Park",
+      "count": 17,
+      "communities": [
+        "Barber Park Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Baldwin Park",
-      "count": 16,
+      "count": 15,
       "communities": [
         "Avenues of Baldwin Park"
       ],
@@ -844,16 +844,6 @@
       ],
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 9,
-      "communities": [
-        "Renaissance at Strawberry Creek Apartments"
-      ],
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -878,20 +868,30 @@
       "cities": [
         "Tampa"
       ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 8,
+      "communities": [
+        "Renaissance at Strawberry Creek Apartments"
+      ],
+      "cities": [
+        "Jacksonville"
+      ]
     }
   ],
   "cities": [
     {
       "name": "Orlando",
-      "count": 98
+      "count": 94
     },
     {
       "name": "Richmond",
-      "count": 97
+      "count": 92
     },
     {
       "name": "Winter Garden",
-      "count": 89
+      "count": 90
     },
     {
       "name": "Lake Mary",
@@ -907,7 +907,7 @@
     },
     {
       "name": "Nashville",
-      "count": 34
+      "count": 33
     },
     {
       "name": "Macon",
@@ -943,7 +943,7 @@
     },
     {
       "name": "Jacksonville",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Tampa",
@@ -1053,7 +1053,7 @@
     },
     {
       "name": "PG7",
-      "count": 7
+      "count": 6
     },
     {
       "name": "PG8",
@@ -1122,13 +1122,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 19,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 19,
       "cities": [
@@ -1150,8 +1143,15 @@
       ]
     },
     {
+      "name": "Barber Park Apartments",
+      "count": 17,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Avenues of Baldwin Park",
-      "count": 16,
+      "count": 15,
       "cities": [
         "Orlando"
       ]
@@ -1161,13 +1161,6 @@
       "count": 14,
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 13,
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -1185,15 +1178,22 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek Apartments",
+      "name": "The Nest",
       "count": 9,
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 8,
       "cities": [
         "Jacksonville"
       ]
     },
     {
       "name": "Coliseum Lofts",
-      "count": 8,
+      "count": 7,
       "cities": [
         "Richmond"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 562,
-  "total": 817,
+  "mfTotal": 553,
+  "total": 807,
   "groups": [
     {
       "key": "inicio",
