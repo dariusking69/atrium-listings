@@ -171,15 +171,6 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Camelot Properties",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
@@ -211,6 +202,15 @@
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
       "cities": [
         "Richmond"
       ]
@@ -484,15 +484,6 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek Apartments",
       "count": 8,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
@@ -506,6 +497,15 @@
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
       "cities": [
         "Richmond"
       ]
@@ -886,11 +886,11 @@
       "count": 93
     },
     {
-      "name": "Richmond",
-      "count": 92
+      "name": "Winter Garden",
+      "count": 90
     },
     {
-      "name": "Winter Garden",
+      "name": "Richmond",
       "count": 90
     },
     {
@@ -1178,13 +1178,6 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek Apartments",
       "count": 8,
       "cities": [
@@ -1193,6 +1186,13 @@
     },
     {
       "name": "Coliseum Lofts",
+      "count": 7,
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
+      "name": "The Nest",
       "count": 7,
       "cities": [
         "Richmond"
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 820,
+  "mfTotal": 549,
+  "total": 818,
   "groups": [
     {
       "key": "inicio",
