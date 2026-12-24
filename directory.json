@@ -55,7 +55,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 33,
+      "count": 43,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -109,7 +109,7 @@
     },
     {
       "name": "The Julian",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -358,21 +358,21 @@
       ]
     },
     {
+      "name": "Preakness Apartments",
+      "count": 43,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(629) 222-9366",
+      "cities": [
+        "Antioch"
+      ]
+    },
+    {
       "name": "Timber Pointe Apartments",
       "count": 33,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
         "Macon"
-      ]
-    },
-    {
-      "name": "Preakness Apartments",
-      "count": 33,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(629) 222-9366",
-      "cities": [
-        "Antioch"
       ]
     },
     {
@@ -422,7 +422,7 @@
     },
     {
       "name": "The Julian",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 94
+      "count": 93
     },
     {
       "name": "Richmond",
@@ -898,6 +898,14 @@
       "count": 70
     },
     {
+      "name": "Antioch",
+      "count": 43
+    },
+    {
+      "name": "Nashville",
+      "count": 38
+    },
+    {
       "name": "Winter Park",
       "count": 37
     },
@@ -906,19 +914,11 @@
       "count": 35
     },
     {
-      "name": "Nashville",
-      "count": 33
-    },
-    {
       "name": "Macon",
       "count": 33
     },
     {
       "name": "Gainesville",
-      "count": 33
-    },
-    {
-      "name": "Antioch",
       "count": 33
     },
     {
@@ -1130,7 +1130,7 @@
     },
     {
       "name": "The Julian",
-      "count": 18,
+      "count": 17,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 553,
-  "total": 807,
+  "mfTotal": 552,
+  "total": 821,
   "groups": [
     {
       "key": "inicio",
