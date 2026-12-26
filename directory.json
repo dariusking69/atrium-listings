@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -82,7 +82,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 21,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 116,
+      "count": 115,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -395,7 +395,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 21,
+      "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -778,7 +778,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 21,
+      "count": 20,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -887,7 +887,7 @@
     },
     {
       "name": "Richmond",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Winter Garden",
@@ -902,12 +902,12 @@
       "count": 43
     },
     {
-      "name": "Nashville",
+      "name": "Winter Park",
       "count": 37
     },
     {
-      "name": "Winter Park",
-      "count": 37
+      "name": "Nashville",
+      "count": 35
     },
     {
       "name": "St. Petersburg",
@@ -923,7 +923,7 @@
     },
     {
       "name": "Peachtree Corners",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Deltona",
@@ -935,7 +935,7 @@
     },
     {
       "name": "Casselberry",
-      "count": 24
+      "count": 23
     },
     {
       "name": "Sandston",
@@ -1109,7 +1109,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 21,
+      "count": 20,
       "cities": [
         "Casselberry"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 548,
-  "total": 815,
+  "mfTotal": 547,
+  "total": 810,
   "groups": [
     {
       "key": "inicio",
