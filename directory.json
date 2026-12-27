@@ -91,7 +91,7 @@
     },
     {
       "name": "Aston Square",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
@@ -100,7 +100,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -404,7 +404,7 @@
     },
     {
       "name": "Aston Square Apartments",
-      "count": 19,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
@@ -413,7 +413,7 @@
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 18,
+      "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -788,7 +788,7 @@
     },
     {
       "name": "Aston Square",
-      "count": 19,
+      "count": 18,
       "communities": [
         "Aston Square Apartments"
       ],
@@ -798,7 +798,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 18,
+      "count": 17,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -931,7 +931,7 @@
     },
     {
       "name": "Kissimmee",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Casselberry",
@@ -951,7 +951,7 @@
     },
     {
       "name": "Winter Springs",
-      "count": 18
+      "count": 17
     },
     {
       "name": "Ocoee",
@@ -1116,14 +1116,14 @@
     },
     {
       "name": "Aston Square Apartments",
-      "count": 19,
+      "count": 18,
       "cities": [
         "Kissimmee"
       ]
     },
     {
       "name": "The Avenues at Winter Springs",
-      "count": 18,
+      "count": 17,
       "cities": [
         "Winter Springs"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 546,
-  "total": 808,
+  "mfTotal": 544,
+  "total": 806,
   "groups": [
     {
       "key": "inicio",
