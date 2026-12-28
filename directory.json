@@ -99,6 +99,15 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -126,12 +135,12 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "name": "Cranes Landing",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
       "cities": [
-        "Orlando"
+        "Winter Park"
       ]
     },
     {
@@ -141,15 +150,6 @@
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing",
-      "count": 14,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -412,6 +412,15 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -439,12 +448,12 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "name": "Cranes Landing Apartments",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
       "cities": [
-        "Orlando"
+        "Winter Park"
       ]
     },
     {
@@ -454,15 +463,6 @@
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing Apartments",
-      "count": 14,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -787,6 +787,16 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 19,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 18,
       "communities": [
@@ -817,13 +827,13 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 16,
+      "name": "Cranes Landing",
+      "count": 15,
       "communities": [
-        "Mission Club Apartments"
+        "Cranes Landing Apartments"
       ],
       "cities": [
-        "Orlando"
+        "Winter Park"
       ]
     },
     {
@@ -834,16 +844,6 @@
       ],
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing",
-      "count": 14,
-      "communities": [
-        "Cranes Landing Apartments"
-      ],
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 93
+      "count": 96
     },
     {
       "name": "Richmond",
@@ -903,7 +903,7 @@
     },
     {
       "name": "Winter Park",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Nashville",
@@ -1122,6 +1122,13 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 19,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "cities": [
@@ -1143,10 +1150,10 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 16,
+      "name": "Cranes Landing Apartments",
+      "count": 15,
       "cities": [
-        "Orlando"
+        "Winter Park"
       ]
     },
     {
@@ -1154,13 +1161,6 @@
       "count": 15,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Cranes Landing Apartments",
-      "count": 14,
-      "cities": [
-        "Winter Park"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 546,
-  "total": 807,
+  "mfTotal": 550,
+  "total": 811,
   "groups": [
     {
       "key": "inicio",
