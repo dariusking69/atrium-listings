@@ -81,8 +81,17 @@
       ]
     },
     {
-      "name": "Lake Irene",
+      "name": "Ave. at Winter Springs",
       "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -114,15 +123,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -394,8 +394,17 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
+      "name": "The Avenues at Winter Springs",
       "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -427,15 +436,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -777,8 +777,18 @@
       ]
     },
     {
-      "name": "Lake Irene",
+      "name": "Ave. at Winter Springs",
       "count": 20,
+      "communities": [
+        "The Avenues at Winter Springs"
+      ],
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 19,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -804,16 +814,6 @@
       ],
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Ave. at Winter Springs",
-      "count": 17,
-      "communities": [
-        "The Avenues at Winter Springs"
-      ],
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -934,24 +934,24 @@
       "count": 27
     },
     {
-      "name": "Casselberry",
+      "name": "Sandston",
       "count": 23
     },
     {
-      "name": "Sandston",
-      "count": 23
+      "name": "Casselberry",
+      "count": 22
     },
     {
       "name": "Jacksonville",
       "count": 21
     },
     {
-      "name": "Tampa",
+      "name": "Winter Springs",
       "count": 20
     },
     {
-      "name": "Winter Springs",
-      "count": 17
+      "name": "Tampa",
+      "count": 20
     },
     {
       "name": "Ocoee",
@@ -1108,8 +1108,15 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
+      "name": "The Avenues at Winter Springs",
       "count": 20,
+      "cities": [
+        "Winter Springs"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 19,
       "cities": [
         "Casselberry"
       ]
@@ -1133,13 +1140,6 @@
       "count": 18,
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "The Avenues at Winter Springs",
-      "count": 17,
-      "cities": [
-        "Winter Springs"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 550,
-  "total": 811,
+  "mfTotal": 552,
+  "total": 813,
   "groups": [
     {
       "key": "inicio",
