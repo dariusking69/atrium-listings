@@ -99,15 +99,6 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -126,10 +117,28 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -141,15 +150,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -412,15 +412,6 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -439,10 +430,28 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
       "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 16,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -454,15 +463,6 @@
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -787,16 +787,6 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 18,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 18,
       "communities": [
@@ -817,10 +807,30 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 17,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park",
       "count": 16,
       "communities": [
         "Barber Park Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 16,
+      "communities": [
+        "Avenues of Baldwin Park"
       ],
       "cities": [
         "Orlando"
@@ -834,16 +844,6 @@
       ],
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 15,
-      "communities": [
-        "Avenues of Baldwin Park"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -915,7 +915,7 @@
     },
     {
       "name": "St. Petersburg",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Gainesville",
@@ -1122,13 +1122,6 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 18,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 18,
       "cities": [
@@ -1143,7 +1136,21 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 17,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Barber Park Apartments",
+      "count": 16,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
       "count": 16,
       "cities": [
         "Orlando"
@@ -1154,13 +1161,6 @@
       "count": 15,
       "cities": [
         "Winter Park"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 15,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1347,7 +1347,7 @@
     }
   ],
   "mfTotal": 550,
-  "total": 811,
+  "total": 810,
   "groups": [
     {
       "key": "inicio",

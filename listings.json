@@ -4039,48 +4039,6 @@
     "community": ""
   },
   {
-    "id": 7549,
-    "uuid": "848a7600-3de7-4f19-a55e-c79c794f923c",
-    "address": "5242 65th Street North, Apt 17, St. Petersburg, FL 33709",
-    "street": "5242 65th Street North",
-    "city": "St. Petersburg",
-    "rent": "$1,500",
-    "rent_val": 1500,
-    "specs": "2 bd, 1.5 ba, 890 Sq. Ft.",
-    "beds": 2.0,
-    "baths": 1.5,
-    "sqft": 890,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/9e68a307-f72c-4080-a8d4-4c4d2e26625c/large.png",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/848a7600-3de7-4f19-a55e-c79c794f923c",
-    "lat": 27.8197353,
-    "lng": -82.7266783,
-    "title": "Sycamore | 2 Bed, 1.5 Bath | 890 Sq. Ft.",
-    "description": "The Sycamore is an 890-square-foot two-bedroom, one-and-a-half-bathroom apartment at Crossings at 66th in St. Petersburg, FL. The primary bedroom has its own half bath, and the full bathroom sits in the hall. The living room opens to a dining area and a private patio or balcony, with the kitchen just off the dining space.\n\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,500 \n\n\n\n\n\n Application Fee: $95",
-    "terms": [
-      "Rent: $1,500",
-      "Application Fee: $95"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/9e68a307-f72c-4080-a8d4-4c4d2e26625c/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=848a7600-3de7-4f19-a55e-c79c794f923c&source=Website",
-    "property": "",
-    "logo": "",
-    "phone": "",
-    "available": "NOW",
-    "zip": "33709",
-    "state": "FL",
-    "unit": "",
-    "pg": "",
-    "mf": false,
-    "cg": [],
-    "community": ""
-  },
-  {
     "id": 7548,
     "uuid": "23282708-25b9-42c4-9859-211554d58781",
     "address": "5210 65th Street North, Apt 12, St. Petersburg, FL 33709",
@@ -7839,49 +7797,6 @@
     "mf": true,
     "cg": [],
     "community": "Avenues of Baldwin Park"
-  },
-  {
-    "id": 7398,
-    "uuid": "3f4363aa-1037-4577-b758-54507a6fbfe4",
-    "address": "6648 Mission Club Blvd # 08-109, Orlando, FL 32821",
-    "street": "6648 Mission Club Blvd # 08-109",
-    "city": "Orlando",
-    "rent": "$1,956 - $2,004",
-    "rent_val": 1956,
-    "specs": "3 bd, 2 ba, 1,126 Sq. Ft.",
-    "beds": 3.0,
-    "baths": 2.0,
-    "sqft": 1126,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/26766dba-ea55-4fbe-b1a5-397acd1af191/large.jpg",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/3f4363aa-1037-4577-b758-54507a6fbfe4",
-    "lat": 28.3868055,
-    "lng": -81.4715016,
-    "title": "The Catalina \u2013 3 Bedroom, 2 Bathroom | 1,126 sq.ft",
-    "description": "Welcome home to The Catalina \u2014 where spacious design meets modern comfort! With 1,126 sq. ft. of beautifully designed living space, this 3-bedroom, 2-bathroom floor plan is perfect for families, roommates, or anyone who loves to spread out, relax, and enjoy life in style.\r\n\r\nGather in the open-concept living and dining area, complete with a fully equipped kitchen that\u2019s ideal for both entertaining and quiet nights in. The primary suite offers a peaceful retreat with its own private bathroom and ample closet space, while two additional bedrooms and a second full bath add the flexibility you need \u2014 whether for guests, a home office, or creative space. Plus, having a washer and dryer right in your home makes everyday living a breeze.\r\n\r\nStep outside and enjoy Mission Club\u2019s resort-style amenities \u2014 take a dip in the sparkling pool, unwind in the hot tub, swing in the hammock hangout, or treat your furry friend to some pampering at the dog wash center.\r\n\r\nHome Highlights:\r\n\u2728 1,126 sq.ft. | 3 Bedrooms | 2 Bathrooms\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,956 - $2,004 \n\n\n\n\n\n Application Fee: $79",
-    "terms": [
-      "Rent: $1,956 - $2,004",
-      "Application Fee: $79"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/26766dba-ea55-4fbe-b1a5-397acd1af191/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=3f4363aa-1037-4577-b758-54507a6fbfe4&source=Website",
-    "property": "Mission Club",
-    "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-    "phone": "(689) 215-0812",
-    "available": "NOW",
-    "zip": "32821",
-    "state": "FL",
-    "unit": "",
-    "pg": "",
-    "mf": true,
-    "cg": [],
-    "community": "Mission Club Apartments"
   },
   {
     "id": 7396,
@@ -32340,6 +32255,61 @@
     "mf": true,
     "cg": [],
     "community": "Cranes Landing Apartments"
+  },
+  {
+    "id": 4449,
+    "uuid": "9d6fc2ef-8af8-4160-8e1d-adf39727e591",
+    "address": "2111 Gachet Ct #105, Orlando, FL 32807",
+    "street": "2111 Gachet Ct #105",
+    "city": "Orlando",
+    "rent": "$1,561 - $2,538",
+    "rent_val": 1561,
+    "specs": "2 bd, 2 ba, 1,030 Sq. Ft.",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1030,
+    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/6ea7045f-6c2f-4b0d-b7d2-e1689106f86d/large.png",
+    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/9d6fc2ef-8af8-4160-8e1d-adf39727e591",
+    "lat": 28.5742273,
+    "lng": -81.3066233,
+    "property": "Baldwin Park",
+    "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+    "phone": "(689) 215-9531",
+    "title": "Spacious 2-Bedroom Apartment in Baldwin Park \u2013 Pet Friendly!",
+    "description": "Welcome home to The Avenue at Baldwin Park, where comfort and convenience meet style! This beautiful 2-bedroom, 2-bathroom apartment features a split floor plan for added privacy, perfect for roommates or families. Enjoy the ease of having your washer and dryer in-unit, plus modern finishes throughout.\r\n\r\nStep outside and take advantage of the incredible community amenities \u2014 relax by the resort-style pool, shoot hoops on the basketball court, let the kids play at the playground, or spend quality time with your furry friends at the dog park.\r\n\r\nLocated in the desirable Baldwin Park area of Orlando, you\u2019ll be just minutes from shopping, dining, and entertainment, with easy access to major highways.\r\n\r\nHighlights:\r\n\r\n2 Bedrooms / 2 Bathrooms\r\nSplit Floor Plan\r\nHigh speed Internet\r\nWasher & Dryer in Unit\r\nPet Friendly\r\nPool, Basketball Court, Playground & Dog Park\r\n\r\nDon\u2019t miss your chance to call this stunning apartment home \u2014 schedule your tour today (407) 917-7786!\r\n\r\nRental Terms\r\nAdmin Fee: $250\r\nApplication Fee: $95\r\nAvailable Now\r\nPet Policy\r\nCats allowed\r\nDogs allowed\r\nAmenities\r\nValet Trash\r\nClubhouse\r\nOutdoor deck\r\nHigh Speed Internet\r\n24 Hour Fitness Center\r\nCommunity Grill\r\nbasketball court\r\nplayground\r\ncommunity pool\r\nCommunity Dog Park\r\n1st Floor\r\nWasherDryer\r\nBlack Appliances\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,561 - $2,538 \n\n\n\n\n\n Application Fee: $95 \n\n Security Deposit: $1,588 \n\n\n Available 4/9/27",
+    "terms": [
+      "Rent: $1,561 - $2,538",
+      "Application Fee: $95",
+      "Security Deposit: $1,588",
+      "Available 4/9/27"
+    ],
+    "pets": [
+      "Cats allowed",
+      "Dogs allowed"
+    ],
+    "photos": [
+      "https://images.cdn.appfolio.com/atriummanagement/images/6ea7045f-6c2f-4b0d-b7d2-e1689106f86d/large.png",
+      "https://images.cdn.appfolio.com/atriummanagement/images/05e74dec-8639-463b-a341-e1dfca339902/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/539fe314-e09a-43f1-ba1f-eaa2c370a6d0/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/d708842c-d604-4b90-a864-91e6a69801a0/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/85dfc10c-809a-4796-9b33-87cd563c0895/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/88a85442-c30d-4665-8549-5409acc99bdb/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/c541ce2a-442f-40c6-858a-fef8c047c144/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/484d1796-50f3-480c-ab35-7e3d17d3ec58/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/81352627-93b0-48e2-b1de-d10e03ffff88/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/b933e6a9-91f3-47e1-8c81-f283a261e883/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/a6754711-36ca-415f-b175-36c6e65faa80/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png"
+    ],
+    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=9d6fc2ef-8af8-4160-8e1d-adf39727e591&source=Website",
+    "available": "4/9/27",
+    "zip": "32807",
+    "state": "FL",
+    "unit": "",
+    "pg": "",
+    "mf": true,
+    "cg": [],
+    "community": "Avenues of Baldwin Park"
   },
   {
     "id": 4448,
