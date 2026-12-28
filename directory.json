@@ -64,7 +64,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 30,
+      "count": 33,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -368,7 +368,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 33,
+      "count": 36,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -768,7 +768,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 30,
+      "count": 33,
       "communities": [
         "Timber Pointe Apartments"
       ],
@@ -906,16 +906,16 @@
       "count": 38
     },
     {
+      "name": "Macon",
+      "count": 36
+    },
+    {
       "name": "Nashville",
       "count": 35
     },
     {
       "name": "St. Petersburg",
       "count": 35
-    },
-    {
-      "name": "Macon",
-      "count": 33
     },
     {
       "name": "Gainesville",
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 33,
+      "count": 36,
       "cities": [
         "Macon"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 550,
-  "total": 811,
+  "mfTotal": 553,
+  "total": 814,
   "groups": [
     {
       "key": "inicio",
