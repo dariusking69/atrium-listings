@@ -99,6 +99,15 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -118,20 +127,11 @@
     },
     {
       "name": "Lake Irene",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -162,6 +162,15 @@
       ]
     },
     {
+      "name": "The Nest",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -186,15 +195,6 @@
       "phone": "(813) 531-9129",
       "cities": [
         "Tampa"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 8,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -412,6 +412,15 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -431,20 +440,11 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -475,21 +475,21 @@
       ]
     },
     {
+      "name": "The Nest",
+      "count": 9,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
       "phone": "(904) 527-2336",
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 8,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -787,6 +787,16 @@
       ]
     },
     {
+      "name": "Mission Club",
+      "count": 19,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 18,
       "communities": [
@@ -808,22 +818,12 @@
     },
     {
       "name": "Lake Irene",
-      "count": 17,
+      "count": 16,
       "communities": [
         "Reserve at Lake Irene"
       ],
       "cities": [
         "Casselberry"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 17,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -883,11 +883,11 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 95
+      "count": 97
     },
     {
       "name": "Richmond",
-      "count": 89
+      "count": 90
     },
     {
       "name": "Winter Garden",
@@ -942,16 +942,16 @@
       "count": 21
     },
     {
-      "name": "Casselberry",
-      "count": 20
-    },
-    {
       "name": "Winter Springs",
       "count": 20
     },
     {
       "name": "Tampa",
       "count": 20
+    },
+    {
+      "name": "Casselberry",
+      "count": 19
     },
     {
       "name": "Ocoee",
@@ -1122,6 +1122,13 @@
       ]
     },
     {
+      "name": "Mission Club Apartments",
+      "count": 19,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "cities": [
@@ -1137,16 +1144,9 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 17,
+      "count": 16,
       "cities": [
         "Casselberry"
-      ]
-    },
-    {
-      "name": "Mission Club Apartments",
-      "count": 17,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1171,17 +1171,17 @@
       ]
     },
     {
+      "name": "The Nest",
+      "count": 9,
+      "cities": [
+        "Richmond"
+      ]
+    },
+    {
       "name": "Oasis at San Marco",
       "count": 9,
       "cities": [
         "Jacksonville"
-      ]
-    },
-    {
-      "name": "The Nest",
-      "count": 8,
-      "cities": [
-        "Richmond"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 550,
-  "total": 808,
+  "mfTotal": 552,
+  "total": 810,
   "groups": [
     {
       "key": "inicio",
