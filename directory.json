@@ -90,15 +90,6 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -117,6 +108,15 @@
       ]
     },
     {
+      "name": "Lake Irene",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -127,7 +127,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -403,15 +403,6 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
@@ -430,6 +421,15 @@
       ]
     },
     {
+      "name": "Reserve at Lake Irene",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
@@ -440,7 +440,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -787,16 +787,6 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 19,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Mission Club",
       "count": 19,
       "communities": [
@@ -804,6 +794,16 @@
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 18,
+      "communities": [
+        "Reserve at Lake Irene"
+      ],
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -818,7 +818,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 17,
+      "count": 16,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 96
+      "count": 95
     },
     {
       "name": "Richmond",
@@ -939,7 +939,7 @@
     },
     {
       "name": "Casselberry",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Jacksonville",
@@ -1115,13 +1115,6 @@
       ]
     },
     {
-      "name": "Reserve at Lake Irene",
-      "count": 19,
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 19,
       "cities": [
@@ -1136,6 +1129,13 @@
       ]
     },
     {
+      "name": "Reserve at Lake Irene",
+      "count": 18,
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 18,
       "cities": [
@@ -1144,7 +1144,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 17,
+      "count": 16,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 552,
-  "total": 813,
+  "mfTotal": 550,
+  "total": 811,
   "groups": [
     {
       "key": "inicio",
