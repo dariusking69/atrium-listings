@@ -81,6 +81,15 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -90,21 +99,21 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -126,30 +135,21 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Barber Park",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -270,15 +270,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Six Hundred West Main",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/08452386-1292-4c79-b616-940555606fce/large.png",
@@ -294,6 +285,15 @@
       "phone": "(804) 977-2457",
       "cities": [
         "Richmond"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     }
   ],
@@ -394,6 +394,15 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -403,21 +412,21 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -439,30 +448,21 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Barber Park Apartments",
+      "count": 15,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -610,15 +610,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 2,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
-      "phone": "(321) 395-8432",
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Case Residences",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -688,6 +679,15 @@
       "phone": "(352) 268-6987",
       "cities": [
         "Oxford"
+      ]
+    },
+    {
+      "name": "Champions Village",
+      "count": 1,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
+      "phone": "(321) 395-8432",
+      "cities": [
+        "Kissimmee"
       ]
     },
     {
@@ -797,6 +797,16 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 17,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Lake Irene",
       "count": 17,
       "communities": [
@@ -817,26 +827,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 16,
-      "communities": [
-        "Barber Park Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 16,
-      "communities": [
-        "Avenues of Baldwin Park"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing",
       "count": 15,
       "communities": [
@@ -844,6 +834,16 @@
       ],
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Barber Park",
+      "count": 15,
+      "communities": [
+        "Barber Park Apartments"
+      ],
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 94
+      "count": 95
     },
     {
       "name": "Richmond",
@@ -922,16 +922,16 @@
       "count": 33
     },
     {
-      "name": "Peachtree Corners",
-      "count": 30
-    },
-    {
       "name": "Deltona",
       "count": 29
     },
     {
+      "name": "Peachtree Corners",
+      "count": 28
+    },
+    {
       "name": "Kissimmee",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Sandston",
@@ -1108,6 +1108,13 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 20,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 20,
       "cities": [
@@ -1115,17 +1122,17 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 19,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Aston Square Apartments",
       "count": 18,
       "cities": [
         "Kissimmee"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 17,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1143,24 +1150,17 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 16,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 16,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Cranes Landing Apartments",
       "count": 15,
       "cities": [
         "Winter Park"
+      ]
+    },
+    {
+      "name": "Barber Park Apartments",
+      "count": 15,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1269,13 +1269,6 @@
       ]
     },
     {
-      "name": "Champions Village",
-      "count": 2,
-      "cities": [
-        "Kissimmee"
-      ]
-    },
-    {
       "name": "Case Residences",
       "count": 2,
       "cities": [
@@ -1332,6 +1325,13 @@
       ]
     },
     {
+      "name": "Champions Village",
+      "count": 1,
+      "cities": [
+        "Kissimmee"
+      ]
+    },
+    {
       "name": "Janie B Apartments",
       "count": 1,
       "cities": [
@@ -1347,7 +1347,7 @@
     }
   ],
   "mfTotal": 550,
-  "total": 810,
+  "total": 808,
   "groups": [
     {
       "key": "inicio",
