@@ -46,7 +46,7 @@
     },
     {
       "name": "The Hub",
-      "count": 66,
+      "count": 67,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -350,7 +350,7 @@
     },
     {
       "name": "The Hub",
-      "count": 66,
+      "count": 67,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -887,7 +887,7 @@
     },
     {
       "name": "Richmond",
-      "count": 89
+      "count": 90
     },
     {
       "name": "Winter Garden",
@@ -903,7 +903,7 @@
     },
     {
       "name": "Nashville",
-      "count": 35
+      "count": 36
     },
     {
       "name": "St. Petersburg",
@@ -1081,7 +1081,7 @@
     },
     {
       "name": "The Hub",
-      "count": 66,
+      "count": 67,
       "cities": [
         "Richmond"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 552,
-  "total": 804,
+  "mfTotal": 553,
+  "total": 806,
   "groups": [
     {
       "key": "inicio",
