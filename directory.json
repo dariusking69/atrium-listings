@@ -136,7 +136,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 15,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -449,7 +449,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 15,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -828,7 +828,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 15,
+      "count": 16,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 97
+      "count": 98
     },
     {
       "name": "Richmond",
@@ -902,15 +902,15 @@
       "count": 42
     },
     {
+      "name": "Nashville",
+      "count": 35
+    },
+    {
       "name": "St. Petersburg",
       "count": 34
     },
     {
       "name": "Macon",
-      "count": 34
-    },
-    {
-      "name": "Nashville",
       "count": 34
     },
     {
@@ -1151,7 +1151,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 15,
+      "count": 16,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 802,
+  "mfTotal": 552,
+  "total": 804,
   "groups": [
     {
       "key": "inicio",
