@@ -10,9 +10,9 @@
 <url><loc>https://listings.meetatrium.com/browse/fl/gainesville.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/deltona.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/kissimmee.html</loc></url>
-<url><loc>https://listings.meetatrium.com/browse/fl/jacksonville.html</loc></url>
-<url><loc>https://listings.meetatrium.com/browse/fl/tampa.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/casselberry.html</loc></url>
+<url><loc>https://listings.meetatrium.com/browse/fl/tampa.html</loc></url>
+<url><loc>https://listings.meetatrium.com/browse/fl/jacksonville.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/winter-springs.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/ocoee.html</loc></url>
 <url><loc>https://listings.meetatrium.com/browse/fl/lakeland.html</loc></url>
@@ -215,6 +215,7 @@
 <url><loc>https://listings.meetatrium.com/homes/7324.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/7319.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/7318.html</loc></url>
+<url><loc>https://listings.meetatrium.com/homes/7312.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/7310.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/7304.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/7302.html</loc></url>
@@ -550,8 +551,6 @@
 <url><loc>https://listings.meetatrium.com/homes/6539.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6538.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6536.html</loc></url>
-<url><loc>https://listings.meetatrium.com/homes/6534.html</loc></url>
-<url><loc>https://listings.meetatrium.com/homes/6532.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6522.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6506.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6505.html</loc></url>
@@ -576,6 +575,7 @@
 <url><loc>https://listings.meetatrium.com/homes/6233.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6229.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6227.html</loc></url>
+<url><loc>https://listings.meetatrium.com/homes/6192.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6172.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6166.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/6144.html</loc></url>
@@ -658,7 +658,6 @@
 <url><loc>https://listings.meetatrium.com/homes/5355.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5340.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5334.html</loc></url>
-<url><loc>https://listings.meetatrium.com/homes/5330.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5310.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5297.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5296.html</loc></url>
@@ -670,6 +669,7 @@
 <url><loc>https://listings.meetatrium.com/homes/5170.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5118.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5108.html</loc></url>
+<url><loc>https://listings.meetatrium.com/homes/5087.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5074.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5063.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/5057.html</loc></url>
@@ -739,6 +739,7 @@
 <url><loc>https://listings.meetatrium.com/homes/3881.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/3860.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/3829.html</loc></url>
+<url><loc>https://listings.meetatrium.com/homes/3812.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/3808.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/3784.html</loc></url>
 <url><loc>https://listings.meetatrium.com/homes/3776.html</loc></url>
