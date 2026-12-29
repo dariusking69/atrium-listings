@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -162,15 +162,6 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -186,6 +177,15 @@
       "phone": "(352) 559-3304",
       "cities": [
         "Gainesville"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 115,
+      "count": 114,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -475,21 +475,21 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
-      "phone": "(804) 409-4983",
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
       "phone": "(904) 527-2336",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/47df631c-9314-432e-937b-ec443f03d7a7/large.png",
+      "phone": "(804) 409-4983",
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 229,
+      "count": 228,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -887,7 +887,7 @@
     },
     {
       "name": "Richmond",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Winter Garden",
@@ -927,7 +927,7 @@
     },
     {
       "name": "Peachtree Corners",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Kissimmee",
@@ -974,12 +974,12 @@
       "count": 5
     },
     {
-      "name": "Davenport",
+      "name": "Sanford",
       "count": 4
     },
     {
-      "name": "Sanford",
-      "count": 4
+      "name": "Davenport",
+      "count": 3
     },
     {
       "name": "DeLand",
@@ -1061,7 +1061,7 @@
     },
     {
       "name": "PG9",
-      "count": 8
+      "count": 7
     }
   ],
   "mfProperties": [
@@ -1171,17 +1171,17 @@
       ]
     },
     {
-      "name": "The Nest",
-      "count": 9,
-      "cities": [
-        "Richmond"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "The Nest",
+      "count": 8,
+      "cities": [
+        "Richmond"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 550,
-  "total": 806,
+  "mfTotal": 549,
+  "total": 803,
   "groups": [
     {
       "key": "inicio",
