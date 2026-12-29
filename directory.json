@@ -81,17 +81,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
-      "count": 20,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -99,10 +90,10 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "name": "The Julian",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -127,9 +118,18 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -394,17 +394,8 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
-      "count": 20,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
       "phone": "(689) 300-4121",
       "cities": [
@@ -412,10 +403,10 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "name": "The Julian",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
       ]
@@ -440,9 +431,18 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -778,22 +778,12 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 20,
+      "count": 21,
       "communities": [
         "The Avenues at Winter Springs"
       ],
       "cities": [
         "Winter Springs"
-      ]
-    },
-    {
-      "name": "Mission Club",
-      "count": 19,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -818,9 +808,19 @@
     },
     {
       "name": "Baldwin Park",
-      "count": 17,
+      "count": 18,
       "communities": [
         "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 18,
+      "communities": [
+        "Mission Club Apartments"
       ],
       "cities": [
         "Orlando"
@@ -942,12 +942,12 @@
       "count": 21
     },
     {
-      "name": "Tampa",
+      "name": "Winter Springs",
       "count": 21
     },
     {
-      "name": "Winter Springs",
-      "count": 20
+      "name": "Tampa",
+      "count": 21
     },
     {
       "name": "Jacksonville",
@@ -1108,22 +1108,15 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
-      "count": 20,
+      "count": 21,
       "cities": [
         "Winter Springs"
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 19,
+      "name": "The Julian",
+      "count": 20,
       "cities": [
         "Orlando"
       ]
@@ -1144,7 +1137,14 @@
     },
     {
       "name": "Avenues of Baldwin Park",
-      "count": 17,
+      "count": 18,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 18,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 805,
+  "mfTotal": 552,
+  "total": 806,
   "groups": [
     {
       "key": "inicio",
