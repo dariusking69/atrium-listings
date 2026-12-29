@@ -189,21 +189,21 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 8,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(813) 531-9129",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
       "count": 8,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
       "phone": "(904) 664-2823",
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(813) 531-9129",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -583,15 +583,6 @@
       ]
     },
     {
-      "name": "The William at Westshore",
-      "count": 3,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-      "phone": "(727) 513-0814",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -625,6 +616,15 @@
       "phone": "(434) 231-4999",
       "cities": [
         "Charlottesville"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
+      "phone": "(727) 513-0814",
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -858,18 +858,6 @@
       ]
     },
     {
-      "name": "Inicio Tampa",
-      "count": 8,
-      "communities": [
-        "Case Residences",
-        "The William at Westshore",
-        "Westshore Marina Flats"
-      ],
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Renaissance at Strawberry Creek",
       "count": 8,
       "communities": [
@@ -877,6 +865,18 @@
       ],
       "cities": [
         "Jacksonville"
+      ]
+    },
+    {
+      "name": "Inicio Tampa",
+      "count": 7,
+      "communities": [
+        "Case Residences",
+        "The William at Westshore",
+        "Westshore Marina Flats"
+      ],
+      "cities": [
+        "Tampa"
       ]
     }
   ],
@@ -946,11 +946,11 @@
       "count": 20
     },
     {
-      "name": "Tampa",
-      "count": 20
+      "name": "Casselberry",
+      "count": 19
     },
     {
-      "name": "Casselberry",
+      "name": "Tampa",
       "count": 19
     },
     {
@@ -1248,13 +1248,6 @@
       ]
     },
     {
-      "name": "The William at Westshore",
-      "count": 3,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "Hammocks off Newberry",
       "count": 3,
       "cities": [
@@ -1280,6 +1273,13 @@
       "count": 2,
       "cities": [
         "Charlottesville"
+      ]
+    },
+    {
+      "name": "The William at Westshore",
+      "count": 2,
+      "cities": [
+        "Tampa"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 807,
+  "mfTotal": 550,
+  "total": 806,
   "groups": [
     {
       "key": "inicio",
@@ -1362,7 +1362,7 @@
         "Westshore Marina Flats"
       ],
       "units": 197,
-      "listings": 8
+      "listings": 7
     }
   ]
 }

@@ -25852,49 +25852,6 @@
     "community": "The William at Westshore"
   },
   {
-    "id": 6228,
-    "uuid": "4ed10922-35b4-41f1-8759-9fa0856478af",
-    "address": "6822 S Shamrock Rd Unit 211, Tampa, FL 33616",
-    "street": "6822 S Shamrock Rd Unit 211",
-    "city": "Tampa",
-    "rent": "$1,450",
-    "rent_val": 1450,
-    "specs": "1 bd, 1 ba, 561 Sq. Ft.",
-    "beds": 1.0,
-    "baths": 1.0,
-    "sqft": 561,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/d860561b-efbd-4aca-a84c-94f2feb40d8d/large.jpg",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/4ed10922-35b4-41f1-8759-9fa0856478af",
-    "lat": 27.8662145,
-    "lng": -82.5232444,
-    "title": "The William at Westshore | 1-Bedroom Flat, Port Tampa City, Tampa",
-    "description": "Discover restored charm at The William at Westshore, where each 561-square-foot one-bedroom home features a private entry and hardwood-style flooring. Upgraded homes add granite- or quartz-style countertops and stainless steel appliances, with select units offering a balcony or screened-in patio. Just outside, residents enjoy a resort-style pool, 24/7 fitness center, fire pit lounge, and outdoor grill kitchen in a quiet, secluded corner of Port Tampa City \u2014 20 minutes from downtown Tampa with HART bus access nearby. Pet-friendly and smoke-free. Schedule a private tour today to experience it for yourself.\n\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,450 \n\n\n\n\n\n Application Fee: $95 \n\n\n\n Available 1/15/27",
-    "terms": [
-      "Rent: $1,450",
-      "Application Fee: $95",
-      "Available 1/15/27"
-    ],
-    "pets": [],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/d860561b-efbd-4aca-a84c-94f2feb40d8d/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=4ed10922-35b4-41f1-8759-9fa0856478af&source=Website",
-    "property": "Inicio Tampa",
-    "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
-    "phone": "(727) 513-0814",
-    "available": "1/15/27",
-    "zip": "33616",
-    "state": "FL",
-    "unit": "211",
-    "pg": "",
-    "mf": true,
-    "cg": [
-      "inicio"
-    ],
-    "community": "The William at Westshore"
-  },
-  {
     "id": 6227,
     "uuid": "4ae3b6e8-9863-44b2-893f-2eb72136631a",
     "address": "6822 S Shamrock Rd Unit 210, Tampa, FL 33616",
