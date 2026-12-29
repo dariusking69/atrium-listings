@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 225,
+      "count": 227,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -46,7 +46,7 @@
     },
     {
       "name": "The Hub",
-      "count": 67,
+      "count": 66,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -136,7 +136,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -300,7 +300,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 111,
+      "count": 113,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -350,7 +350,7 @@
     },
     {
       "name": "The Hub",
-      "count": 67,
+      "count": 66,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -449,7 +449,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 16,
+      "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 225,
+      "count": 227,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -828,7 +828,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 16,
+      "count": 15,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -887,7 +887,7 @@
     },
     {
       "name": "Richmond",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Winter Garden",
@@ -903,7 +903,7 @@
     },
     {
       "name": "Nashville",
-      "count": 36
+      "count": 35
     },
     {
       "name": "St. Petersburg",
@@ -975,7 +975,7 @@
     },
     {
       "name": "Sanford",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Davenport",
@@ -1033,7 +1033,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 35
+      "count": 36
     },
     {
       "name": "PG2",
@@ -1053,7 +1053,7 @@
     },
     {
       "name": "PG7",
-      "count": 6
+      "count": 7
     },
     {
       "name": "PG8",
@@ -1081,7 +1081,7 @@
     },
     {
       "name": "The Hub",
-      "count": 67,
+      "count": 66,
       "cities": [
         "Richmond"
       ]
@@ -1151,7 +1151,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 16,
+      "count": 15,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 553,
-  "total": 806,
+  "mfTotal": 551,
+  "total": 805,
   "groups": [
     {
       "key": "inicio",
