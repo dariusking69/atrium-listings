@@ -135,21 +135,21 @@
       ]
     },
     {
-      "name": "Cranes Landing",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Barber Park",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Cranes Landing",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
+      "cities": [
+        "Winter Park"
       ]
     },
     {
@@ -448,21 +448,21 @@
       ]
     },
     {
-      "name": "Cranes Landing Apartments",
-      "count": 15,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
-      "phone": "(689) 300-6288",
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Barber Park Apartments",
       "count": 15,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Cranes Landing Apartments",
+      "count": 14,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
+      "phone": "(689) 300-6288",
+      "cities": [
+        "Winter Park"
       ]
     },
     {
@@ -827,16 +827,6 @@
       ]
     },
     {
-      "name": "Cranes Landing",
-      "count": 15,
-      "communities": [
-        "Cranes Landing Apartments"
-      ],
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Barber Park",
       "count": 15,
       "communities": [
@@ -844,6 +834,16 @@
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Cranes Landing",
+      "count": 14,
+      "communities": [
+        "Cranes Landing Apartments"
+      ],
+      "cities": [
+        "Winter Park"
       ]
     },
     {
@@ -903,7 +903,7 @@
     },
     {
       "name": "Winter Park",
-      "count": 38
+      "count": 37
     },
     {
       "name": "Macon",
@@ -1150,17 +1150,17 @@
       ]
     },
     {
-      "name": "Cranes Landing Apartments",
-      "count": 15,
-      "cities": [
-        "Winter Park"
-      ]
-    },
-    {
       "name": "Barber Park Apartments",
       "count": 15,
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Cranes Landing Apartments",
+      "count": 14,
+      "cities": [
+        "Winter Park"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 552,
-  "total": 810,
+  "mfTotal": 551,
+  "total": 809,
   "groups": [
     {
       "key": "inicio",
