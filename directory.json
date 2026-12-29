@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 228,
+      "count": 229,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -117,21 +117,21 @@
       ]
     },
     {
+      "name": "Lake Irene",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Baldwin Park",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Lake Irene",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -430,21 +430,21 @@
       ]
     },
     {
+      "name": "Reserve at Lake Irene",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Avenues of Baldwin Park",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Reserve at Lake Irene",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -637,6 +637,15 @@
       ]
     },
     {
+      "name": "Janie B Apartments",
+      "count": 2,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
+      "phone": "(813) 355-9968",
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks on 34th",
       "count": 2,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -691,15 +700,6 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(813) 355-9968",
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks off 6th",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
@@ -712,7 +712,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 228,
+      "count": 229,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -807,6 +807,16 @@
       ]
     },
     {
+      "name": "Lake Irene",
+      "count": 17,
+      "communities": [
+        "Reserve at Lake Irene"
+      ],
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Baldwin Park",
       "count": 17,
       "communities": [
@@ -814,16 +824,6 @@
       ],
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Lake Irene",
-      "count": 16,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -927,7 +927,7 @@
     },
     {
       "name": "Peachtree Corners",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Kissimmee",
@@ -938,16 +938,16 @@
       "count": 23
     },
     {
+      "name": "Tampa",
+      "count": 21
+    },
+    {
       "name": "Jacksonville",
       "count": 21
     },
     {
-      "name": "Tampa",
-      "count": 20
-    },
-    {
       "name": "Casselberry",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Winter Springs",
@@ -1049,7 +1049,7 @@
     },
     {
       "name": "PG5",
-      "count": 13
+      "count": 14
     },
     {
       "name": "PG7",
@@ -1136,17 +1136,17 @@
       ]
     },
     {
+      "name": "Reserve at Lake Irene",
+      "count": 17,
+      "cities": [
+        "Casselberry"
+      ]
+    },
+    {
       "name": "Avenues of Baldwin Park",
       "count": 17,
       "cities": [
         "Orlando"
-      ]
-    },
-    {
-      "name": "Reserve at Lake Irene",
-      "count": 16,
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -1290,6 +1290,13 @@
       ]
     },
     {
+      "name": "Janie B Apartments",
+      "count": 2,
+      "cities": [
+        "Tampa"
+      ]
+    },
+    {
       "name": "The Hammocks on 34th",
       "count": 2,
       "cities": [
@@ -1332,13 +1339,6 @@
       ]
     },
     {
-      "name": "Janie B Apartments",
-      "count": 1,
-      "cities": [
-        "Tampa"
-      ]
-    },
-    {
       "name": "The Hammocks off 6th",
       "count": 1,
       "cities": [
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 548,
-  "total": 805,
+  "mfTotal": 550,
+  "total": 806,
   "groups": [
     {
       "key": "inicio",
