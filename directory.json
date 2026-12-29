@@ -81,21 +81,21 @@
       ]
     },
     {
-      "name": "Ave. at Winter Springs",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Ave. at Winter Springs",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -394,21 +394,21 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 21,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
-      "phone": "(689) 300-4121",
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 20,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
+      "phone": "(689) 300-4121",
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -778,7 +778,7 @@
     },
     {
       "name": "Ave. at Winter Springs",
-      "count": 21,
+      "count": 20,
       "communities": [
         "The Avenues at Winter Springs"
       ],
@@ -902,15 +902,15 @@
       "count": 42
     },
     {
-      "name": "Nashville",
-      "count": 35
-    },
-    {
       "name": "St. Petersburg",
       "count": 34
     },
     {
       "name": "Macon",
+      "count": 34
+    },
+    {
+      "name": "Nashville",
       "count": 34
     },
     {
@@ -942,12 +942,12 @@
       "count": 21
     },
     {
-      "name": "Winter Springs",
+      "name": "Tampa",
       "count": 21
     },
     {
-      "name": "Tampa",
-      "count": 21
+      "name": "Winter Springs",
+      "count": 20
     },
     {
       "name": "Jacksonville",
@@ -1108,17 +1108,17 @@
       ]
     },
     {
-      "name": "The Avenues at Winter Springs",
-      "count": 21,
-      "cities": [
-        "Winter Springs"
-      ]
-    },
-    {
       "name": "The Julian",
       "count": 20,
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "The Avenues at Winter Springs",
+      "count": 20,
+      "cities": [
+        "Winter Springs"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 552,
-  "total": 806,
+  "mfTotal": 551,
+  "total": 804,
   "groups": [
     {
       "key": "inicio",
