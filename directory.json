@@ -117,7 +117,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -430,7 +430,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 17,
+      "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
@@ -796,7 +796,7 @@
     },
     {
       "name": "Lake Irene",
-      "count": 17,
+      "count": 18,
       "communities": [
         "Reserve at Lake Irene"
       ],
@@ -927,7 +927,7 @@
     },
     {
       "name": "Casselberry",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Tampa",
@@ -1121,7 +1121,7 @@
     },
     {
       "name": "Reserve at Lake Irene",
-      "count": 17,
+      "count": 18,
       "cities": [
         "Casselberry"
       ]
@@ -1323,8 +1323,8 @@
       ]
     }
   ],
-  "mfTotal": 542,
-  "total": 791,
+  "mfTotal": 543,
+  "total": 792,
   "groups": [
     {
       "key": "inicio",
