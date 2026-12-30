@@ -4105,48 +4105,6 @@
     "community": ""
   },
   {
-    "id": 7559,
-    "uuid": "63a8ee03-a0c0-42db-8cd4-8f1b2c3236fd",
-    "address": "6521 53rd Avenue North, Apt 53, St. Petersburg, FL 33709",
-    "street": "6521 53rd Avenue North",
-    "city": "St. Petersburg",
-    "rent": "$1,460",
-    "rent_val": 1460,
-    "specs": "2 bd, 1 ba, 840 Sq. Ft.",
-    "beds": 2.0,
-    "baths": 1.0,
-    "sqft": 840,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/2e9237be-6a71-46c6-80fb-fb674abc8d46/large.png",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/63a8ee03-a0c0-42db-8cd4-8f1b2c3236fd",
-    "lat": 27.8204851,
-    "lng": -82.7267326,
-    "title": "Laurel Oak Upgraded | 2 Bed, 1 Bath | 840 Sq. Ft.",
-    "description": "The Laurel Oak is an 840-square-foot two-bedroom, one-bathroom apartment at Crossings at 66th in St. Petersburg, FL. The living room flows into a dining area and a private patio or balcony, with the kitchen tucked just off the dining space. Both bedrooms sit on the other side of the home, each with its own closet, and the bathroom is close to both.\n\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,460 \n\n\n\n\n\n Application Fee: $95",
-    "terms": [
-      "Rent: $1,460",
-      "Application Fee: $95"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/2e9237be-6a71-46c6-80fb-fb674abc8d46/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=63a8ee03-a0c0-42db-8cd4-8f1b2c3236fd&source=Website",
-    "property": "",
-    "logo": "",
-    "phone": "",
-    "available": "NOW",
-    "zip": "33709",
-    "state": "FL",
-    "unit": "",
-    "pg": "",
-    "mf": false,
-    "cg": [],
-    "community": ""
-  },
-  {
     "id": 7558,
     "uuid": "cf5fa927-449f-422c-bbce-ed9f0b9e34df",
     "address": "6551 53rd Avenue North, Apt 47, St. Petersburg, FL 33709",

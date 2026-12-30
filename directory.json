@@ -902,10 +902,6 @@
       "count": 41
     },
     {
-      "name": "St. Petersburg",
-      "count": 34
-    },
-    {
       "name": "Macon",
       "count": 34
     },
@@ -916,6 +912,10 @@
     {
       "name": "Winter Park",
       "count": 34
+    },
+    {
+      "name": "St. Petersburg",
+      "count": 33
     },
     {
       "name": "Gainesville",
@@ -1347,7 +1347,7 @@
     }
   ],
   "mfTotal": 548,
-  "total": 800,
+  "total": 799,
   "groups": [
     {
       "key": "inicio",
