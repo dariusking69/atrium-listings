@@ -46,7 +46,7 @@
     },
     {
       "name": "The Hub",
-      "count": 65,
+      "count": 64,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -350,7 +350,7 @@
     },
     {
       "name": "The Hub",
-      "count": 65,
+      "count": 64,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/51a42c5e-f62c-4243-9564-74191de4e001/large.png",
       "phone": "(804) 409-2858",
       "cities": [
@@ -891,7 +891,7 @@
     },
     {
       "name": "Richmond",
-      "count": 87
+      "count": 86
     },
     {
       "name": "Lake Mary",
@@ -1081,7 +1081,7 @@
     },
     {
       "name": "The Hub",
-      "count": 65,
+      "count": 64,
       "cities": [
         "Richmond"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 542,
-  "total": 791,
+  "mfTotal": 541,
+  "total": 790,
   "groups": [
     {
       "key": "inicio",
