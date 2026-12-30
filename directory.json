@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 224,
+      "count": 223,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 585-2721",
       "cities": [
@@ -23,7 +23,6 @@
         "Ocala",
         "Orlando",
         "Oviedo",
-        "Oxford",
         "Richmond",
         "Saint Cloud",
         "Sanford",
@@ -55,7 +54,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 42,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -207,21 +206,21 @@
       ]
     },
     {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
       "name": "Sutton Fields",
       "count": 6,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 6,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -359,7 +358,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 42,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -502,6 +501,15 @@
       ]
     },
     {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 7,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
       "name": "Camelot Apartments",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/71609a82-2a14-49c8-94ca-38312f6f60aa/large.png",
@@ -517,15 +525,6 @@
       "phone": "(689) 210-4518",
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 6,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -682,15 +681,6 @@
       ]
     },
     {
-      "name": "Keys at Wildwood",
-      "count": 1,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(352) 268-6987",
-      "cities": [
-        "Oxford"
-      ]
-    },
-    {
       "name": "Champions Village",
       "count": 1,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/309eb1e6-744f-496d-97fa-d4da81fe0800/large.png",
@@ -712,13 +702,12 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 224,
+      "count": 223,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
         "Hammocks off Newberry",
         "Janie B Apartments",
-        "Keys at Wildwood",
         "Proxi  Lake Mary",
         "The Hammocks by Butler",
         "The Hammocks off 6th",
@@ -744,7 +733,6 @@
         "Ocala",
         "Orlando",
         "Oviedo",
-        "Oxford",
         "Richmond",
         "Saint Cloud",
         "Sanford",
@@ -871,7 +859,7 @@
     },
     {
       "name": "Renaissance at Strawberry Creek",
-      "count": 6,
+      "count": 7,
       "communities": [
         "Renaissance at Strawberry Creek Apartments"
       ],
@@ -899,18 +887,18 @@
     },
     {
       "name": "Antioch",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Winter Park",
       "count": 35
     },
     {
-      "name": "Nashville",
-      "count": 34
+      "name": "St. Petersburg",
+      "count": 33
     },
     {
-      "name": "St. Petersburg",
+      "name": "Nashville",
       "count": 33
     },
     {
@@ -946,11 +934,11 @@
       "count": 20
     },
     {
-      "name": "Winter Springs",
-      "count": 19
+      "name": "Jacksonville",
+      "count": 20
     },
     {
-      "name": "Jacksonville",
+      "name": "Winter Springs",
       "count": 19
     },
     {
@@ -995,10 +983,6 @@
     },
     {
       "name": "Saint Cloud",
-      "count": 1
-    },
-    {
-      "name": "Oxford",
       "count": 1
     },
     {
@@ -1192,6 +1176,13 @@
       ]
     },
     {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 7,
+      "cities": [
+        "Jacksonville"
+      ]
+    },
+    {
       "name": "Camelot Apartments",
       "count": 7,
       "cities": [
@@ -1203,13 +1194,6 @@
       "count": 6,
       "cities": [
         "St. Cloud"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 6,
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -1322,13 +1306,6 @@
       "count": 1,
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Keys at Wildwood",
-      "count": 1,
-      "cities": [
-        "Oxford"
       ]
     },
     {

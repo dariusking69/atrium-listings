@@ -49,7 +49,7 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Kissimmee, FL](https://listings.meetatrium.com/browse/fl/kissimmee.html): 27 rentals
 - [Tampa, FL](https://listings.meetatrium.com/browse/fl/tampa.html): 21 rentals
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 20 rentals
-- [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 19 rentals
+- [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 20 rentals
 - [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 19 rentals
 - [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 11 rentals
 - [Lakeland, FL](https://listings.meetatrium.com/browse/fl/lakeland.html): 7 rentals
@@ -63,7 +63,6 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Daytona Beach, FL](https://listings.meetatrium.com/browse/fl/daytona-beach.html): 1 rental
 - [Ocala, FL](https://listings.meetatrium.com/browse/fl/ocala.html): 1 rental
 - [Oviedo, FL](https://listings.meetatrium.com/browse/fl/oviedo.html): 1 rental
-- [Oxford, FL](https://listings.meetatrium.com/browse/fl/oxford.html): 1 rental
 - [Saint Cloud, FL](https://listings.meetatrium.com/browse/fl/saint-cloud.html): 1 rental
 - [Titusville, FL](https://listings.meetatrium.com/browse/fl/titusville.html): 1 rental
 - [Wesley Chapel, FL](https://listings.meetatrium.com/browse/fl/wesley-chapel.html): 1 rental
@@ -80,8 +79,8 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 ## Tennessee
 
 - [Tennessee](https://listings.meetatrium.com/browse/tn/): 75 rentals
-- [Antioch, TN](https://listings.meetatrium.com/browse/tn/antioch.html): 41 rentals
-- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 34 rentals
+- [Antioch, TN](https://listings.meetatrium.com/browse/tn/antioch.html): 42 rentals
+- [Nashville, TN](https://listings.meetatrium.com/browse/tn/nashville.html): 33 rentals
 
 ## Georgia
 
