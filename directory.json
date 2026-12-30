@@ -117,21 +117,21 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Lake Irene",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -430,21 +430,21 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Reserve at Lake Irene",
       "count": 17,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -807,16 +807,6 @@
       ]
     },
     {
-      "name": "Mission Club",
-      "count": 18,
-      "communities": [
-        "Mission Club Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Lake Irene",
       "count": 17,
       "communities": [
@@ -824,6 +814,16 @@
       ],
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Mission Club",
+      "count": 17,
+      "communities": [
+        "Mission Club Apartments"
+      ],
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 97
+      "count": 96
     },
     {
       "name": "Richmond",
@@ -1136,17 +1136,17 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
-      "count": 18,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Reserve at Lake Irene",
       "count": 17,
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Mission Club Apartments",
+      "count": 17,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 549,
-  "total": 801,
+  "mfTotal": 548,
+  "total": 800,
   "groups": [
     {
       "key": "inicio",
