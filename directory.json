@@ -64,7 +64,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 31,
+      "count": 27,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -82,7 +82,7 @@
     },
     {
       "name": "The Julian",
-      "count": 19,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -368,7 +368,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 34,
+      "count": 30,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
       "phone": "(478) 330-3584",
       "cities": [
@@ -395,7 +395,7 @@
     },
     {
       "name": "The Julian",
-      "count": 19,
+      "count": 21,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
       "cities": [
@@ -768,7 +768,7 @@
     },
     {
       "name": "Timber Pointe",
-      "count": 31,
+      "count": 27,
       "communities": [
         "Timber Pointe Apartments"
       ],
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 96
+      "count": 98
     },
     {
       "name": "Winter Garden",
@@ -906,10 +906,6 @@
       "count": 35
     },
     {
-      "name": "Macon",
-      "count": 34
-    },
-    {
       "name": "Nashville",
       "count": 34
     },
@@ -920,6 +916,10 @@
     {
       "name": "Gainesville",
       "count": 33
+    },
+    {
+      "name": "Macon",
+      "count": 30
     },
     {
       "name": "Deltona",
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "Timber Pointe Apartments",
-      "count": 34,
+      "count": 30,
       "cities": [
         "Macon"
       ]
@@ -1109,7 +1109,7 @@
     },
     {
       "name": "The Julian",
-      "count": 19,
+      "count": 21,
       "cities": [
         "Orlando"
       ]
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 544,
-  "total": 793,
+  "mfTotal": 542,
+  "total": 791,
   "groups": [
     {
       "key": "inicio",
