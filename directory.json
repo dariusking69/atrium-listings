@@ -4,7 +4,7 @@
       "name": "Atrium Management Company",
       "count": 223,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(407) 391-5092",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -89,6 +89,15 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -104,15 +113,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -301,7 +301,7 @@
       "name": "Atrium Management Company",
       "count": 111,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
-      "phone": "(407) 585-2721",
+      "phone": "(407) 391-5092",
       "cities": [
         "Belleview",
         "Casselberry",
@@ -402,6 +402,15 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -417,15 +426,6 @@
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -765,6 +765,16 @@
       ]
     },
     {
+      "name": "Baldwin Park",
+      "count": 19,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "communities": [
@@ -782,16 +792,6 @@
       ],
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 18,
-      "communities": [
-        "Avenues of Baldwin Park"
-      ],
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -871,11 +871,11 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 98
+      "count": 100
     },
     {
       "name": "Winter Garden",
-      "count": 89
+      "count": 90
     },
     {
       "name": "Richmond",
@@ -926,11 +926,11 @@
       "count": 23
     },
     {
-      "name": "Tampa",
-      "count": 21
+      "name": "Casselberry",
+      "count": 20
     },
     {
-      "name": "Casselberry",
+      "name": "Tampa",
       "count": 20
     },
     {
@@ -947,7 +947,7 @@
     },
     {
       "name": "Lakeland",
-      "count": 7
+      "count": 6
     },
     {
       "name": "St. Cloud",
@@ -1033,7 +1033,7 @@
     },
     {
       "name": "PG5",
-      "count": 14
+      "count": 13
     },
     {
       "name": "PG7",
@@ -1045,7 +1045,7 @@
     },
     {
       "name": "PG9",
-      "count": 7
+      "count": 6
     }
   ],
   "mfProperties": [
@@ -1099,6 +1099,13 @@
       ]
     },
     {
+      "name": "Avenues of Baldwin Park",
+      "count": 19,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "The Avenues at Winter Springs",
       "count": 19,
       "cities": [
@@ -1110,13 +1117,6 @@
       "count": 19,
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 18,
-      "cities": [
-        "Orlando"
       ]
     },
     {
@@ -1323,8 +1323,8 @@
       ]
     }
   ],
-  "mfTotal": 541,
-  "total": 790,
+  "mfTotal": 542,
+  "total": 791,
   "groups": [
     {
       "key": "inicio",
