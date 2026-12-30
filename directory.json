@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 223,
+      "count": 222,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -54,7 +54,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 42,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -81,18 +81,9 @@
     },
     {
       "name": "The Julian",
-      "count": 21,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Baldwin Park",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -122,6 +113,15 @@
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -340,7 +340,7 @@
     },
     {
       "name": "Proxi  Lake Mary",
-      "count": 68,
+      "count": 67,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(386) 204-3046",
       "cities": [
@@ -358,7 +358,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 42,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -394,18 +394,9 @@
     },
     {
       "name": "The Julian",
-      "count": 21,
+      "count": 22,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
       "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 19,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
-      "phone": "(689) 215-9531",
       "cities": [
         "Orlando"
       ]
@@ -435,6 +426,15 @@
       "phone": "(689) 300-5868",
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 18,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
+      "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -702,7 +702,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 223,
+      "count": 222,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -765,16 +765,6 @@
       ]
     },
     {
-      "name": "Baldwin Park",
-      "count": 19,
-      "communities": [
-        "Avenues of Baldwin Park"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "communities": [
@@ -802,6 +792,16 @@
       ],
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Baldwin Park",
+      "count": 18,
+      "communities": [
+        "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -883,11 +883,11 @@
     },
     {
       "name": "Lake Mary",
-      "count": 70
+      "count": 69
     },
     {
       "name": "Antioch",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Winter Park",
@@ -1058,7 +1058,7 @@
     },
     {
       "name": "Proxi  Lake Mary",
-      "count": 68,
+      "count": 67,
       "cities": [
         "Lake Mary"
       ]
@@ -1093,14 +1093,7 @@
     },
     {
       "name": "The Julian",
-      "count": 21,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
-      "name": "Avenues of Baldwin Park",
-      "count": 19,
+      "count": 22,
       "cities": [
         "Orlando"
       ]
@@ -1124,6 +1117,13 @@
       "count": 18,
       "cities": [
         "Casselberry"
+      ]
+    },
+    {
+      "name": "Avenues of Baldwin Park",
+      "count": 18,
+      "cities": [
+        "Orlando"
       ]
     },
     {
@@ -1323,8 +1323,8 @@
       ]
     }
   ],
-  "mfTotal": 543,
-  "total": 792,
+  "mfTotal": 542,
+  "total": 790,
   "groups": [
     {
       "key": "inicio",
