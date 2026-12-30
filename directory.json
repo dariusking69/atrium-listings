@@ -145,7 +145,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -154,7 +154,7 @@
     },
     {
       "name": "Ocoee Village",
-      "count": 12,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
@@ -458,7 +458,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 14,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -467,7 +467,7 @@
     },
     {
       "name": "Ocoee Village",
-      "count": 12,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
       "phone": "(689) 407-7964",
       "cities": [
@@ -838,7 +838,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 14,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -902,15 +902,15 @@
       "count": 41
     },
     {
+      "name": "Winter Park",
+      "count": 35
+    },
+    {
       "name": "Macon",
       "count": 34
     },
     {
       "name": "Nashville",
-      "count": 34
-    },
-    {
-      "name": "Winter Park",
       "count": 34
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "name": "Ocoee",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Lakeland",
@@ -1158,14 +1158,14 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 14,
       "cities": [
         "Winter Park"
       ]
     },
     {
       "name": "Ocoee Village",
-      "count": 12,
+      "count": 11,
       "cities": [
         "Ocoee"
       ]

@@ -42,7 +42,7 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Orlando, FL](https://listings.meetatrium.com/browse/fl/orlando.html): 96 rentals
 - [Winter Garden, FL](https://listings.meetatrium.com/browse/fl/winter-garden.html): 89 rentals
 - [Lake Mary, FL](https://listings.meetatrium.com/browse/fl/lake-mary.html): 70 rentals
-- [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 34 rentals
+- [Winter Park, FL](https://listings.meetatrium.com/browse/fl/winter-park.html): 35 rentals
 - [Gainesville, FL](https://listings.meetatrium.com/browse/fl/gainesville.html): 33 rentals
 - [St. Petersburg, FL](https://listings.meetatrium.com/browse/fl/st-petersburg.html): 33 rentals
 - [Deltona, FL](https://listings.meetatrium.com/browse/fl/deltona.html): 29 rentals
@@ -51,7 +51,7 @@ Example: https://listings.meetatrium.com/widget.html?city=Orlando&beds=2&max=200
 - [Casselberry, FL](https://listings.meetatrium.com/browse/fl/casselberry.html): 20 rentals
 - [Jacksonville, FL](https://listings.meetatrium.com/browse/fl/jacksonville.html): 19 rentals
 - [Winter Springs, FL](https://listings.meetatrium.com/browse/fl/winter-springs.html): 19 rentals
-- [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 12 rentals
+- [Ocoee, FL](https://listings.meetatrium.com/browse/fl/ocoee.html): 11 rentals
 - [Lakeland, FL](https://listings.meetatrium.com/browse/fl/lakeland.html): 7 rentals
 - [St. Cloud, FL](https://listings.meetatrium.com/browse/fl/st-cloud.html): 6 rentals
 - [Sanford, FL](https://listings.meetatrium.com/browse/fl/sanford.html): 5 rentals
