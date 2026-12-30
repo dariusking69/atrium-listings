@@ -55,7 +55,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 42,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -81,15 +81,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -99,21 +90,21 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Lake Irene",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -132,6 +123,15 @@
       "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 42,
+      "count": 41,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -394,15 +394,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
-      "phone": "(689) 220-0831",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
       "count": 20,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/435e5c84-ef0c-40e4-8389-b5037a0841fc/large.png",
@@ -412,21 +403,21 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 19,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png",
+      "phone": "(689) 220-0831",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 19,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/50cc472d-e637-4ae6-a538-82368e13f295/large.png",
       "phone": "(689) 215-8516",
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Reserve at Lake Irene",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
-      "phone": "(689) 300-5868",
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -445,6 +436,15 @@
       "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
+      "phone": "(689) 300-5868",
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -797,16 +797,6 @@
       ]
     },
     {
-      "name": "Lake Irene",
-      "count": 18,
-      "communities": [
-        "Reserve at Lake Irene"
-      ],
-      "cities": [
-        "Casselberry"
-      ]
-    },
-    {
       "name": "Baldwin Park",
       "count": 18,
       "communities": [
@@ -824,6 +814,16 @@
       ],
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Lake Irene",
+      "count": 17,
+      "communities": [
+        "Reserve at Lake Irene"
+      ],
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -883,7 +883,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 98
+      "count": 97
     },
     {
       "name": "Richmond",
@@ -899,7 +899,7 @@
     },
     {
       "name": "Antioch",
-      "count": 42
+      "count": 41
     },
     {
       "name": "St. Petersburg",
@@ -938,12 +938,12 @@
       "count": 23
     },
     {
-      "name": "Casselberry",
+      "name": "Tampa",
       "count": 21
     },
     {
-      "name": "Tampa",
-      "count": 21
+      "name": "Casselberry",
+      "count": 20
     },
     {
       "name": "Winter Springs",
@@ -1108,13 +1108,6 @@
       ]
     },
     {
-      "name": "The Julian",
-      "count": 20,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "The Avenues at Winter Springs",
       "count": 20,
       "cities": [
@@ -1122,17 +1115,17 @@
       ]
     },
     {
+      "name": "The Julian",
+      "count": 19,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
       "name": "Aston Square Apartments",
       "count": 19,
       "cities": [
         "Kissimmee"
-      ]
-    },
-    {
-      "name": "Reserve at Lake Irene",
-      "count": 18,
-      "cities": [
-        "Casselberry"
       ]
     },
     {
@@ -1147,6 +1140,13 @@
       "count": 18,
       "cities": [
         "Orlando"
+      ]
+    },
+    {
+      "name": "Reserve at Lake Irene",
+      "count": 17,
+      "cities": [
+        "Casselberry"
       ]
     },
     {
@@ -1346,8 +1346,8 @@
       ]
     }
   ],
-  "mfTotal": 551,
-  "total": 804,
+  "mfTotal": 549,
+  "total": 801,
   "groups": [
     {
       "key": "inicio",
