@@ -61,15 +61,6 @@
       ]
     },
     {
-      "name": "Timber Pointe",
-      "count": 27,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
-      ]
-    },
-    {
       "name": "Gerwyn Manor",
       "count": 23,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7268efcb-600f-4dbd-bf79-9d77bc6fcf6d/large.png",
@@ -361,15 +352,6 @@
       "phone": "(629) 222-9366",
       "cities": [
         "Antioch"
-      ]
-    },
-    {
-      "name": "Timber Pointe Apartments",
-      "count": 30,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/91212c4b-5020-4d5e-a123-14b022b30c3c/large.png",
-      "phone": "(478) 330-3584",
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -752,16 +734,6 @@
       ]
     },
     {
-      "name": "Timber Pointe",
-      "count": 27,
-      "communities": [
-        "Timber Pointe Apartments"
-      ],
-      "cities": [
-        "Macon"
-      ]
-    },
-    {
       "name": "Ave. at Winter Springs",
       "count": 19,
       "communities": [
@@ -901,10 +873,6 @@
     {
       "name": "Winter Park",
       "count": 32
-    },
-    {
-      "name": "Macon",
-      "count": 30
     },
     {
       "name": "Deltona",
@@ -1061,13 +1029,6 @@
       "count": 64,
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Timber Pointe Apartments",
-      "count": 30,
-      "cities": [
-        "Macon"
       ]
     },
     {
@@ -1316,8 +1277,8 @@
       ]
     }
   ],
-  "mfTotal": 537,
-  "total": 780,
+  "mfTotal": 507,
+  "total": 750,
   "groups": [
     {
       "key": "inicio",
