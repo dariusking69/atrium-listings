@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 221,
+      "count": 220,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -135,7 +135,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 15,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -299,7 +299,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 110,
+      "count": 109,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -448,7 +448,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 15,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
       "phone": "(689) 215-6283",
       "cities": [
@@ -702,7 +702,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 221,
+      "count": 220,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -816,7 +816,7 @@
     },
     {
       "name": "Barber Park",
-      "count": 15,
+      "count": 16,
       "communities": [
         "Barber Park Apartments"
       ],
@@ -871,7 +871,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 100
+      "count": 101
     },
     {
       "name": "Winter Garden",
@@ -978,10 +978,6 @@
       "count": 2
     },
     {
-      "name": "Melbourne",
-      "count": 2
-    },
-    {
       "name": "Saint Cloud",
       "count": 1
     },
@@ -1003,6 +999,10 @@
     },
     {
       "name": "Wesley Chapel",
+      "count": 1
+    },
+    {
+      "name": "Melbourne",
       "count": 1
     },
     {
@@ -1041,7 +1041,7 @@
     },
     {
       "name": "PG8",
-      "count": 3
+      "count": 2
     },
     {
       "name": "PG9",
@@ -1135,7 +1135,7 @@
     },
     {
       "name": "Barber Park Apartments",
-      "count": 15,
+      "count": 16,
       "cities": [
         "Orlando"
       ]
@@ -1323,7 +1323,7 @@
       ]
     }
   ],
-  "mfTotal": 539,
+  "mfTotal": 540,
   "total": 783,
   "groups": [
     {
