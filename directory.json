@@ -11,7 +11,6 @@
         "Charlottesville",
         "Clearwater",
         "Davenport",
-        "Daytona Beach",
         "DeLand",
         "Deltona",
         "Gainesville",
@@ -152,15 +151,6 @@
       ]
     },
     {
-      "name": "Ocoee Village",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
-      "phone": "(689) 407-7964",
-      "cities": [
-        "Ocoee"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -188,6 +178,15 @@
       ]
     },
     {
+      "name": "Ocoee Village",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
+      "phone": "(689) 407-7964",
+      "cities": [
+        "Ocoee"
+      ]
+    },
+    {
       "name": "Inicio Tampa",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/7900367a-82a5-47a4-bbf2-a32ade9b11cd/large.png",
@@ -206,15 +205,6 @@
       ]
     },
     {
-      "name": "Renaissance at Strawberry Creek",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
-      ]
-    },
-    {
       "name": "Sutton Fields",
       "count": 6,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/30018874-25b7-4832-ba9b-f02a0f4c23b4/large.png",
@@ -230,6 +220,15 @@
       "phone": "(703) 420-3619",
       "cities": [
         "Triangle"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -307,7 +306,6 @@
         "Casselberry",
         "Clearwater",
         "Davenport",
-        "Daytona Beach",
         "DeLand",
         "Gainesville",
         "Jacksonville",
@@ -465,15 +463,6 @@
       ]
     },
     {
-      "name": "Ocoee Village",
-      "count": 10,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
-      "phone": "(689) 407-7964",
-      "cities": [
-        "Ocoee"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/804f9870-de7b-465d-ae88-b8f3d1be6f27/large.png",
@@ -492,21 +481,21 @@
       ]
     },
     {
+      "name": "Ocoee Village",
+      "count": 8,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/78e87719-722a-4f91-8d03-023128dda87a/large.png",
+      "phone": "(689) 407-7964",
+      "cities": [
+        "Ocoee"
+      ]
+    },
+    {
       "name": "Coliseum Lofts",
       "count": 7,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/66efa439-6dc5-4e6f-b5be-536259bcac71/large.png",
       "phone": "(804) 977-1161",
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 7,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
-      "phone": "(904) 664-2823",
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -534,6 +523,15 @@
       "phone": "(703) 420-3619",
       "cities": [
         "Triangle"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 5,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8c3ebd29-bfce-4527-a646-f78570dab8b3/large.png",
+      "phone": "(904) 664-2823",
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -721,7 +719,6 @@
         "Charlottesville",
         "Clearwater",
         "Davenport",
-        "Daytona Beach",
         "DeLand",
         "Deltona",
         "Gainesville",
@@ -859,7 +856,7 @@
     },
     {
       "name": "Renaissance at Strawberry Creek",
-      "count": 7,
+      "count": 5,
       "communities": [
         "Renaissance at Strawberry Creek Apartments"
       ],
@@ -871,7 +868,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 101
+      "count": 102
     },
     {
       "name": "Winter Garden",
@@ -934,16 +931,16 @@
       "count": 20
     },
     {
-      "name": "Jacksonville",
-      "count": 20
-    },
-    {
       "name": "Winter Springs",
       "count": 19
     },
     {
+      "name": "Jacksonville",
+      "count": 18
+    },
+    {
       "name": "Ocoee",
-      "count": 10
+      "count": 8
     },
     {
       "name": "Lakeland",
@@ -994,10 +991,6 @@
       "count": 1
     },
     {
-      "name": "Daytona Beach",
-      "count": 1
-    },
-    {
       "name": "Wesley Chapel",
       "count": 1
     },
@@ -1017,7 +1010,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 35
+      "count": 34
     },
     {
       "name": "PG2",
@@ -1037,7 +1030,7 @@
     },
     {
       "name": "PG7",
-      "count": 7
+      "count": 8
     },
     {
       "name": "PG8",
@@ -1148,13 +1141,6 @@
       ]
     },
     {
-      "name": "Ocoee Village",
-      "count": 10,
-      "cities": [
-        "Ocoee"
-      ]
-    },
-    {
       "name": "Oasis at San Marco",
       "count": 9,
       "cities": [
@@ -1169,17 +1155,17 @@
       ]
     },
     {
+      "name": "Ocoee Village",
+      "count": 8,
+      "cities": [
+        "Ocoee"
+      ]
+    },
+    {
       "name": "Coliseum Lofts",
       "count": 7,
       "cities": [
         "Richmond"
-      ]
-    },
-    {
-      "name": "Renaissance at Strawberry Creek Apartments",
-      "count": 7,
-      "cities": [
-        "Jacksonville"
       ]
     },
     {
@@ -1201,6 +1187,13 @@
       "count": 5,
       "cities": [
         "Triangle"
+      ]
+    },
+    {
+      "name": "Renaissance at Strawberry Creek Apartments",
+      "count": 5,
+      "cities": [
+        "Jacksonville"
       ]
     },
     {
@@ -1323,8 +1316,8 @@
       ]
     }
   ],
-  "mfTotal": 540,
-  "total": 783,
+  "mfTotal": 536,
+  "total": 779,
   "groups": [
     {
       "key": "inicio",
