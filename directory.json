@@ -54,7 +54,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 40,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -358,7 +358,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 41,
+      "count": 40,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -887,7 +887,7 @@
     },
     {
       "name": "Antioch",
-      "count": 41
+      "count": 40
     },
     {
       "name": "Winter Park",
@@ -1324,7 +1324,7 @@
     }
   ],
   "mfTotal": 542,
-  "total": 790,
+  "total": 789,
   "groups": [
     {
       "key": "inicio",
