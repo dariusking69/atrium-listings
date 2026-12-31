@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 222,
+      "count": 221,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -299,7 +299,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 111,
+      "count": 110,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -702,7 +702,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 222,
+      "count": 221,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -898,12 +898,12 @@
       "count": 33
     },
     {
-      "name": "Winter Park",
+      "name": "Gainesville",
       "count": 33
     },
     {
-      "name": "Gainesville",
-      "count": 33
+      "name": "Winter Park",
+      "count": 32
     },
     {
       "name": "Macon",
@@ -1017,7 +1017,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 36
+      "count": 35
     },
     {
       "name": "PG2",
@@ -1324,7 +1324,7 @@
     }
   ],
   "mfTotal": 540,
-  "total": 786,
+  "total": 785,
   "groups": [
     {
       "key": "inicio",
