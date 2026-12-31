@@ -54,7 +54,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 40,
+      "count": 39,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -144,7 +144,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -358,7 +358,7 @@
     },
     {
       "name": "Preakness Apartments",
-      "count": 40,
+      "count": 39,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(629) 222-9366",
       "cities": [
@@ -457,7 +457,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 12,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -826,7 +826,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 13,
+      "count": 12,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -887,11 +887,7 @@
     },
     {
       "name": "Antioch",
-      "count": 40
-    },
-    {
-      "name": "Winter Park",
-      "count": 34
+      "count": 39
     },
     {
       "name": "St. Petersburg",
@@ -899,6 +895,10 @@
     },
     {
       "name": "Nashville",
+      "count": 33
+    },
+    {
+      "name": "Winter Park",
       "count": 33
     },
     {
@@ -1142,7 +1142,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 13,
+      "count": 12,
       "cities": [
         "Winter Park"
       ]
@@ -1323,8 +1323,8 @@
       ]
     }
   ],
-  "mfTotal": 541,
-  "total": 788,
+  "mfTotal": 540,
+  "total": 786,
   "groups": [
     {
       "key": "inicio",
