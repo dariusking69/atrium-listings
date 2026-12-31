@@ -144,7 +144,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 14,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -457,7 +457,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 14,
+      "count": 13,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -826,7 +826,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 14,
+      "count": 13,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -891,7 +891,7 @@
     },
     {
       "name": "Winter Park",
-      "count": 35
+      "count": 34
     },
     {
       "name": "St. Petersburg",
@@ -1142,7 +1142,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 14,
+      "count": 13,
       "cities": [
         "Winter Park"
       ]
@@ -1323,8 +1323,8 @@
       ]
     }
   ],
-  "mfTotal": 542,
-  "total": 789,
+  "mfTotal": 541,
+  "total": 788,
   "groups": [
     {
       "key": "inicio",
