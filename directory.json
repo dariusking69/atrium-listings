@@ -124,19 +124,19 @@
       ]
     },
     {
-      "name": "Mission Club",
+      "name": "Barber Park",
       "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
+      "name": "Mission Club",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -436,19 +436,19 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
+      "name": "Barber Park Apartments",
       "count": 17,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
-      "phone": "(689) 215-0812",
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 16,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
+      "name": "Mission Club Apartments",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
+      "phone": "(689) 215-0812",
       "cities": [
         "Orlando"
       ]
@@ -802,20 +802,20 @@
       ]
     },
     {
-      "name": "Mission Club",
+      "name": "Barber Park",
       "count": 17,
       "communities": [
-        "Mission Club Apartments"
+        "Barber Park Apartments"
       ],
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 16,
+      "name": "Mission Club",
+      "count": 17,
       "communities": [
-        "Barber Park Apartments"
+        "Mission Club Apartments"
       ],
       "cities": [
         "Orlando"
@@ -868,7 +868,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 102
+      "count": 103
     },
     {
       "name": "Winter Garden",
@@ -1120,15 +1120,15 @@
       ]
     },
     {
-      "name": "Mission Club Apartments",
+      "name": "Barber Park Apartments",
       "count": 17,
       "cities": [
         "Orlando"
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 16,
+      "name": "Mission Club Apartments",
+      "count": 17,
       "cities": [
         "Orlando"
       ]
@@ -1316,8 +1316,8 @@
       ]
     }
   ],
-  "mfTotal": 536,
-  "total": 779,
+  "mfTotal": 537,
+  "total": 780,
   "groups": [
     {
       "key": "inicio",
