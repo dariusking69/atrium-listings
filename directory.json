@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 220,
+      "count": 219,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -289,7 +289,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 109,
+      "count": 108,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -682,7 +682,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 220,
+      "count": 219,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -848,7 +848,7 @@
     },
     {
       "name": "Richmond",
-      "count": 86
+      "count": 85
     },
     {
       "name": "Lake Mary",
@@ -1278,7 +1278,7 @@
     }
   ],
   "mfTotal": 507,
-  "total": 750,
+  "total": 749,
   "groups": [
     {
       "key": "inicio",
