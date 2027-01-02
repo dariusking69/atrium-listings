@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 218,
+      "count": 217,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -134,7 +134,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 12,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -289,7 +289,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 107,
+      "count": 106,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -437,7 +437,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 12,
+      "count": 11,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8437f848-15eb-4e13-aaa7-ba654b444edc/large.png",
       "phone": "(689) 300-6288",
       "cities": [
@@ -682,7 +682,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 218,
+      "count": 217,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -795,7 +795,7 @@
     },
     {
       "name": "Cranes Landing",
-      "count": 12,
+      "count": 11,
       "communities": [
         "Cranes Landing Apartments"
       ],
@@ -868,11 +868,11 @@
     },
     {
       "name": "Nashville",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Winter Park",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Deltona",
@@ -911,12 +911,12 @@
       "count": 8
     },
     {
-      "name": "Lakeland",
+      "name": "St. Cloud",
       "count": 6
     },
     {
-      "name": "St. Cloud",
-      "count": 6
+      "name": "Lakeland",
+      "count": 5
     },
     {
       "name": "Triangle",
@@ -1006,7 +1006,7 @@
     },
     {
       "name": "PG9",
-      "count": 6
+      "count": 5
     }
   ],
   "mfProperties": [
@@ -1096,7 +1096,7 @@
     },
     {
       "name": "Cranes Landing Apartments",
-      "count": 12,
+      "count": 11,
       "cities": [
         "Winter Park"
       ]
@@ -1277,8 +1277,8 @@
       ]
     }
   ],
-  "mfTotal": 507,
-  "total": 748,
+  "mfTotal": 506,
+  "total": 745,
   "groups": [
     {
       "key": "inicio",
