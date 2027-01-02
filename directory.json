@@ -125,7 +125,7 @@
     },
     {
       "name": "Mission Club",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
       "cities": [
@@ -428,7 +428,7 @@
     },
     {
       "name": "Mission Club Apartments",
-      "count": 17,
+      "count": 16,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/d9e5d679-3d9f-443a-a782-5f4c7fc02475/large.png",
       "phone": "(689) 215-0812",
       "cities": [
@@ -785,7 +785,7 @@
     },
     {
       "name": "Mission Club",
-      "count": 17,
+      "count": 16,
       "communities": [
         "Mission Club Apartments"
       ],
@@ -840,7 +840,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 104
+      "count": 103
     },
     {
       "name": "Winter Garden",
@@ -1089,7 +1089,7 @@
     },
     {
       "name": "Mission Club Apartments",
-      "count": 17,
+      "count": 16,
       "cities": [
         "Orlando"
       ]
@@ -1277,8 +1277,8 @@
       ]
     }
   ],
-  "mfTotal": 508,
-  "total": 750,
+  "mfTotal": 507,
+  "total": 749,
   "groups": [
     {
       "key": "inicio",
