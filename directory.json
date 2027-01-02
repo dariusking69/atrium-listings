@@ -2,7 +2,7 @@
   "properties": [
     {
       "name": "Atrium Management Company",
-      "count": 219,
+      "count": 218,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -289,7 +289,7 @@
   "communities": [
     {
       "name": "Atrium Management Company",
-      "count": 108,
+      "count": 107,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/6a24b2ff-9682-4274-bcaf-60b40cdf0cf7/large.png",
       "phone": "(407) 391-5092",
       "cities": [
@@ -682,7 +682,7 @@
   "portfolios": [
     {
       "name": "Atrium Management Company",
-      "count": 219,
+      "count": 218,
       "communities": [
         "Atrium Management Company",
         "Cardinal Village",
@@ -840,7 +840,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 103
+      "count": 102
     },
     {
       "name": "Winter Garden",
@@ -978,7 +978,7 @@
   "pgs": [
     {
       "name": "PG1",
-      "count": 34
+      "count": 33
     },
     {
       "name": "PG2",
@@ -1278,7 +1278,7 @@
     }
   ],
   "mfTotal": 507,
-  "total": 749,
+  "total": 748,
   "groups": [
     {
       "key": "inicio",
