@@ -97,15 +97,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Lake Irene",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
@@ -119,6 +110,15 @@
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Barber Park",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
@@ -400,15 +400,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 18,
-      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
-      "phone": "(689) 215-6283",
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Reserve at Lake Irene",
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/8ab8add5-aa91-46b7-bc9d-ebbb105f00e6/large.png",
@@ -422,6 +413,15 @@
       "count": 18,
       "logo": "https://images.cdn.appfolio.com/atriummanagement/images/5ffad584-3e83-431e-b36d-cfe29feedb6f/large.png",
       "phone": "(689) 215-9531",
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Barber Park Apartments",
+      "count": 17,
+      "logo": "https://images.cdn.appfolio.com/atriummanagement/images/2dd9bc73-c2f4-43e4-9a45-3103706e490d/large.png",
+      "phone": "(689) 215-6283",
       "cities": [
         "Orlando"
       ]
@@ -754,16 +754,6 @@
       ]
     },
     {
-      "name": "Barber Park",
-      "count": 18,
-      "communities": [
-        "Barber Park Apartments"
-      ],
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Lake Irene",
       "count": 18,
       "communities": [
@@ -778,6 +768,16 @@
       "count": 18,
       "communities": [
         "Avenues of Baldwin Park"
+      ],
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Barber Park",
+      "count": 17,
+      "communities": [
+        "Barber Park Apartments"
       ],
       "cities": [
         "Orlando"
@@ -840,7 +840,7 @@
   "cities": [
     {
       "name": "Orlando",
-      "count": 102
+      "count": 101
     },
     {
       "name": "Winter Garden",
@@ -1067,13 +1067,6 @@
       ]
     },
     {
-      "name": "Barber Park Apartments",
-      "count": 18,
-      "cities": [
-        "Orlando"
-      ]
-    },
-    {
       "name": "Reserve at Lake Irene",
       "count": 18,
       "cities": [
@@ -1083,6 +1076,13 @@
     {
       "name": "Avenues of Baldwin Park",
       "count": 18,
+      "cities": [
+        "Orlando"
+      ]
+    },
+    {
+      "name": "Barber Park Apartments",
+      "count": 17,
       "cities": [
         "Orlando"
       ]
@@ -1277,8 +1277,8 @@
       ]
     }
   ],
-  "mfTotal": 506,
-  "total": 745,
+  "mfTotal": 505,
+  "total": 744,
   "groups": [
     {
       "key": "inicio",
